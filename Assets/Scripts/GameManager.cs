@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class GameManager : MonoBehaviour
@@ -12,6 +13,7 @@ public class GameManager : MonoBehaviour
 
     private FoodManager foodManager;
     private UIManager uiManager;
+    private GameObject pauseMenu;
     private bool foodSpawning = true;
     // Start is called before the first frame update
     void Start()
@@ -19,6 +21,8 @@ public class GameManager : MonoBehaviour
         gameRunning = true;
         foodManager = GameObject.FindGameObjectWithTag("FoodManager").GetComponent<FoodManager>();
         uiManager = GameObject.FindGameObjectWithTag("UIManager").GetComponent<UIManager>();
+        pauseMenu = GameObject.FindGameObjectWithTag("PauseMenu");
+        pauseMenu.SetActive(false);
         StartCoroutine(SpawnFood());
         StartCoroutine(IncrementTime());
     }
@@ -26,24 +30,37 @@ public class GameManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            if (gameRunning)
+            {
+                PauseGame();
+            }
+            else
+            {
+                ResumeGame();
+            }
+        }
     }
 
     public void PauseGame()
     {
+        pauseMenu.SetActive(true);
         gameRunning = false;
     }
 
     public void ResumeGame()
     {
+        pauseMenu.SetActive(false);
         gameRunning = true;
+        Debug.Log("Resume Pressed");
     }
 
     IEnumerator SpawnFood()
     {
-        while (gameRunning && foodSpawning)
+        while  (gameRunning && foodSpawning)
         {
-            foodManager.SpawnFood();
+            foodManager.SpawnFood(); 
             yield return new WaitForSeconds(foodSpawnInterval);
         }
     }

@@ -9,9 +9,14 @@ public class UIManager : MonoBehaviour
     [Tooltip("This UIDocument should display timer, score and PoopMeter")]
     [SerializeField] private UIDocument statsUIDocument;
 
+    [SerializeField] private UIDocument pauseMenuDocument;
+
     private VisualElement poopMeter;
     private Label score;
     private Label time;
+    
+    private GameManager gameManager;
+    private Button resumeButton;
     
     // Start is called before the first frame update
     void Start()
@@ -19,6 +24,10 @@ public class UIManager : MonoBehaviour
         poopMeter = statsUIDocument.rootVisualElement.Q<VisualElement>("Filling");
         score = statsUIDocument.rootVisualElement.Q<Label>("ScoreText");
         time = statsUIDocument.rootVisualElement.Q<Label>("TimeText");
+        
+        gameManager = GameObject.FindGameObjectWithTag("GameManager").GetComponent<GameManager>();
+        resumeButton = pauseMenuDocument.rootVisualElement.Q<Button>("Resume");
+        resumeButton.clicked += gameManager.ResumeGame;
     }
 
     // Update is called once per frame

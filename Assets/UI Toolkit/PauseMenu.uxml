@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="MenuContainer" style="align-items: center; flex-grow: 1;">
+        <ui:VisualElement name="PausedTextContainer" style="flex-grow: 1; width: 100%; align-items: center; justify-content: flex-end;">
+            <ui:Label text="Game Paused" display-tooltip-when-elided="true" name="GamePausedText" style="font-size: 100px;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="ButtonsContainer" style="height: 70%; width: 100%; align-items: center;">
+            <ui:Button text="Resume Game" display-tooltip-when-elided="true" name="Resume" style="width: 40%; height: 15%; font-size: 50px;" />
+            <ui:Button text="Main Menu" display-tooltip-when-elided="true" name="Menu" style="width: 40%; height: 15%; font-size: 50px;" />
+            <ui:Button text="Settings" display-tooltip-when-elided="true" name="Settings" style="width: 40%; height: 15%; font-size: 50px;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

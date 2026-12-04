@@ -9,6 +9,8 @@ TagManager:
   - Food
   - UIManager
   - FoodManager
+  - PauseMenu
+  - GameManager
   layers:
   - Default
   - TransparentFX
