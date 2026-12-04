@@ -7,6 +7,8 @@ TagManager:
   - PoopMeter
   - Poop
   - Food
+  - UIManager
+  - FoodManager
   layers:
   - Default
   - TransparentFX

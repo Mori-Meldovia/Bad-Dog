@@ -12,18 +12,13 @@
   <component name="ChangeListManager">
     <list default="true" id="1c331a75-f80e-450b-ba70-e639801711b7" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Bad-Dog/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Bad-Dog/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/DogController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/DogController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/FoodController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/FoodController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Burger.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Burger.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/AvaTestScene(Dog, Food, Block).unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/AvaTestScene(Dog, Food, Block).unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/FoodManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/FoodManager.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/PoopMeterController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/PoopMeterController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Packages/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/manifest.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Packages/packages-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/packages-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.testtools.codecoverage/Settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.testtools.codecoverage/Settings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/UI Toolkit/StatsUI.uxml" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI Toolkit/StatsUI.uxml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ProjectSettings/RiderScriptEditorPersistedState.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/RiderScriptEditorPersistedState.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/ShaderGraphSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ShaderGraphSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/URPProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/URPProjectSettings.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,6 +32,7 @@
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/DogController.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/GameManager.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/PoopMeterController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/UIManager.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="McpProjectServerCommands">
     <commands />
@@ -45,61 +41,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.1156552190914222" />
-      <entry key="MS500" value="2.2024216694065677" />
-      <entry key="S2" value="3.770607402898207" />
-      <entry key="S5" value="6.416773769790739" />
-      <entry key="S10" value="10.866269392836388" />
-      <entry key="S30" value="21.738260525914246" />
-      <entry key="S60" value="29.55332286328579" />
-      <entry key="M2" value="40.05716716471723" />
-      <entry key="M5" value="72.68833745730585" />
-      <entry key="M10" value="122.74633947457146" />
-      <entry key="M15" value="167.92080005933354" />
-      <entry key="M30" value="284.07627565808446" />
-      <entry key="H1" value="433.89342324628814" />
-      <entry key="H2" value="571.8368978400363" />
-      <entry key="H4" value="669.6949374796103" />
-      <entry key="D1" value="772.5744541568471" />
-      <entry key="W1" value="792.589181788131" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0001006754965336" />
+      <entry key="S2" value="1.1118694887994014" />
+      <entry key="S5" value="2.1420562114302752" />
+      <entry key="S10" value="4.614358977146907" />
+      <entry key="S30" value="9.400796633620788" />
+      <entry key="S60" value="11.45277677414519" />
+      <entry key="M2" value="13.375482729152093" />
+      <entry key="M5" value="29.02246907730092" />
+      <entry key="M10" value="77.68807024527287" />
+      <entry key="M15" value="131.111549005142" />
+      <entry key="M30" value="275.09744940578497" />
+      <entry key="H1" value="472.96427737185087" />
+      <entry key="H2" value="668.7059993007807" />
+      <entry key="H4" value="814.9642865100677" />
+      <entry key="D1" value="974.790233205961" />
+      <entry key="W1" value="1006.5639100436845" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.1834236584046987E-70" />
-      <entry key="S2" value="3.298277128293173E-18" />
-      <entry key="S5" value="1.0255259478115582E-7" />
-      <entry key="S10" value="3.5667709887097436E-4" />
-      <entry key="S30" value="0.1291385676929632" />
-      <entry key="S60" value="0.7209555221105908" />
-      <entry key="M2" value="2.084998237021136" />
-      <entry key="M5" value="5.9892637458663645" />
-      <entry key="M10" value="11.607179149063024" />
-      <entry key="M15" value="17.010519889514363" />
-      <entry key="M30" value="31.19263564215864" />
-      <entry key="H1" value="48.5412960262431" />
-      <entry key="H2" value="63.452735764144364" />
-      <entry key="H4" value="73.52013835182477" />
-      <entry key="D1" value="83.72469310479815" />
-      <entry key="W1" value="85.66975497945148" />
+      <entry key="MS100" value="8.032865673103947E-29" />
+      <entry key="MS500" value="2.4053771939416017E-6" />
+      <entry key="S2" value="0.04521026840328542" />
+      <entry key="S5" value="0.4019693416038202" />
+      <entry key="S10" value="0.8810810754307045" />
+      <entry key="S30" value="1.5157039352322625" />
+      <entry key="S60" value="1.7413878904313056" />
+      <entry key="M2" value="1.9415178423002548" />
+      <entry key="M5" value="3.5822206266328376" />
+      <entry key="M10" value="8.770479825700571" />
+      <entry key="M15" value="14.681106760040246" />
+      <entry key="M30" value="31.294587449643505" />
+      <entry key="H1" value="54.11024536790008" />
+      <entry key="H2" value="75.85731134519703" />
+      <entry key="H4" value="91.54247705309365" />
+      <entry key="D1" value="108.19092576981964" />
+      <entry key="W1" value="111.44501252236827" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0090813550867888" />
-      <entry key="MS500" value="2.005988634621117" />
-      <entry key="S2" value="3.35818280431906" />
-      <entry key="S5" value="6.102951804923668" />
-      <entry key="S10" value="10.625085964291422" />
-      <entry key="S30" value="21.709101073672187" />
-      <entry key="S60" value="30.151485336607035" />
-      <entry key="M2" value="42.04152629063188" />
-      <entry key="M5" value="78.58212942634779" />
-      <entry key="M10" value="134.26197772091683" />
-      <entry key="M15" value="184.84167918512503" />
-      <entry key="M30" value="315.1839399408141" />
-      <entry key="H1" value="482.36412820170256" />
-      <entry key="H2" value="635.2405338413162" />
-      <entry key="H4" value="743.1854173195529" />
-      <entry key="D1" value="856.2932816407591" />
-      <entry key="W1" value="878.258072756655" />
+      <entry key="MS100" value="4.321609059508508E-6" />
+      <entry key="MS500" value="0.08459896820795476" />
+      <entry key="S2" value="0.6460945841181214" />
+      <entry key="S5" value="2.1265904449114457" />
+      <entry key="S10" value="5.135490392784772" />
+      <entry key="S30" value="10.720912363318826" />
+      <entry key="S60" value="13.081858894333404" />
+      <entry key="M2" value="15.253946438052637" />
+      <entry key="M5" value="32.552050608852895" />
+      <entry key="M10" value="86.39039651241582" />
+      <entry key="M15" value="145.71649383610585" />
+      <entry key="M30" value="306.30978713378636" />
+      <entry key="H1" value="526.9999205030774" />
+      <entry key="H2" value="744.5080907698131" />
+      <entry key="H4" value="906.4721145524352" />
+      <entry key="D1" value="1082.9740560153732" />
+      <entry key="W1" value="1118.0078694110557" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -122,7 +118,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "ava/dog-player-system",
+    "git-widget-placeholder": "Hanning-UI",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",

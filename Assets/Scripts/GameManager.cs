@@ -6,13 +6,14 @@ public class GameManager : MonoBehaviour
 {
     [Header("Food Spawning")]
     [SerializeField] private float foodSpawnInterval = 3f;
-    [SerializeField] private FoodManager foodManager;
-    
+
+    private FoodManager foodManager;
     private bool _foodSpawning = true;
     // Start is called before the first frame update
     void Start()
     {
         StartCoroutine(SpawnFood());
+        foodManager = GameObject.FindGameObjectWithTag("FoodManager").GetComponent<FoodManager>();
     }
 
     // Update is called once per frame
