@@ -4,7 +4,7 @@ using UnityEngine;
 public class PoopMeterController : MonoBehaviour
 {
     public float poopMeterValue = 0f;
-    public float maxPoopMeterValue = 100f;
+    public float maxPoopMeterValue = 50f;
 
     private UIManager uiManager;
 

@@ -7,13 +7,20 @@ public class GameManager : MonoBehaviour
     [Header("Food Spawning")]
     [SerializeField] private float foodSpawnInterval = 3f;
 
+    public float timeElapsed;
+    public bool gameRunning;
+
     private FoodManager foodManager;
-    private bool _foodSpawning = true;
+    private UIManager uiManager;
+    private bool foodSpawning = true;
     // Start is called before the first frame update
     void Start()
     {
-        StartCoroutine(SpawnFood());
+        gameRunning = true;
         foodManager = GameObject.FindGameObjectWithTag("FoodManager").GetComponent<FoodManager>();
+        uiManager = GameObject.FindGameObjectWithTag("UIManager").GetComponent<UIManager>();
+        StartCoroutine(SpawnFood());
+        StartCoroutine(IncrementTime());
     }
 
     // Update is called once per frame
@@ -22,12 +29,32 @@ public class GameManager : MonoBehaviour
         
     }
 
+    public void PauseGame()
+    {
+        gameRunning = false;
+    }
+
+    public void ResumeGame()
+    {
+        gameRunning = true;
+    }
+
     IEnumerator SpawnFood()
     {
-        while (_foodSpawning)
+        while (gameRunning && foodSpawning)
         {
             foodManager.SpawnFood();
             yield return new WaitForSeconds(foodSpawnInterval);
+        }
+    }
+
+    IEnumerator IncrementTime()
+    {
+        while (gameRunning)
+        {
+            timeElapsed += 1;
+            uiManager.setTime(timeElapsed);
+            yield return new WaitForSeconds(1f);
         }
     }
 }
