@@ -13,6 +13,16 @@ public class DogController : MonoBehaviour
     [SerializeField] private float turnSpeed = 360f;
     [SerializeField] private float acceleration = 12f;
 
+    [Header("Jumping")]
+    [SerializeField] private float minimumJumpMoveSpeed = 3f;
+
+    [Header("Footsteps")]
+    [SerializeField] private AudioClip walkSound;
+    [SerializeField] private AudioClip runSound;
+    [SerializeField] private float walkStepInterval = 0.45f;
+    [SerializeField] private float walkStartTime = 0.2f; // Seconds to skip at the start
+    [SerializeField, Range(0f, 1f)] private float walkVolume = 0.4f;
+
     [Header("Eating")]
     [SerializeField] private float eatingDistance = 1.5f;
     [SerializeField] private float eatingInterval = 0.3f;
@@ -23,12 +33,21 @@ public class DogController : MonoBehaviour
     [SerializeField] private GameObject goldenPoopPrefab;
     [SerializeField] private Transform poopSpawnPoint;
     [SerializeField] private float poopCost = 5f;
+
+    [SerializeField] private LayerMask groundLayers;
+
     [SerializeField, Range(0f, 1f)]
     private float goldenPoopChance = 0.1f;
 
-    // Adjust this if the poop model is still sideways.
     [SerializeField] private Vector3 poopRotationOffset =
         new Vector3(90f, 0f, 0f);
+
+    [SerializeField] private float poopSpawnDelay = 0.6f;
+
+    // This should match the shortened poop animation duration.
+    [SerializeField] private float poopActionDuration = 1.3f;
+
+    [SerializeField] private float poopGroundOffset = 0.03f;
 
     [Header("Components")]
     [SerializeField] private CharacterController characterController;
@@ -40,8 +59,12 @@ public class DogController : MonoBehaviour
     [SerializeField] private AudioClip jumpSound;
     [SerializeField] private AudioClip eatSound;
     [SerializeField] private AudioClip poopSound;
+    [SerializeField] private AudioClip barkSound;
 
-    // Animator parameters.
+    [SerializeField, Range(0f, 1f)]
+    private float soundVolume = 1f;
+
+    // Animator parameter hashes.
     private static readonly int IsWalking =
         Animator.StringToHash("IsWalking");
 
@@ -61,9 +84,21 @@ public class DogController : MonoBehaviour
     private FoodController foodController;
     private Coroutine eatingRoutine;
 
-    // Movement variables.
+    // General movement variables.
     private float verticalVelocity;
     private float currentSpeed;
+
+    // Jump variables.
+    private bool isJumping;
+    private Vector3 jumpDirection;
+    private float jumpSpeed;
+
+    // Pooping variables.
+    private bool isPooping;
+    private Coroutine poopRoutine;
+
+    // Footstep variables.
+    private float footstepTimer;
 
     private void Start()
     {
@@ -101,6 +136,11 @@ public class DogController : MonoBehaviour
         {
             Debug.LogWarning("Poop meter is missing!");
         }
+
+        if (audioSource == null)
+        {
+            Debug.LogWarning("Dog AudioSource is missing!");
+        }
     }
 
     private void Update()
@@ -108,7 +148,12 @@ public class DogController : MonoBehaviour
         HandleMovement();
         DetectFood();
         HandlePooping();
+        HandleBarking();
     }
+
+    // --------------------------------------------------
+    // MOVEMENT AND JUMPING
+    // --------------------------------------------------
 
     private void HandleMovement()
     {
@@ -122,20 +167,90 @@ public class DogController : MonoBehaviour
         float horizontal = Input.GetAxisRaw("Horizontal");
         float vertical = Input.GetAxisRaw("Vertical");
 
-        // Turn the dog left and right.
-        transform.Rotate(
-            Vector3.up,
-            horizontal * turnSpeed * Time.deltaTime
-        );
+        // --------------------------------------------------
+        // POOPING MOVEMENT LOCK
+        // --------------------------------------------------
 
-        // Move forward and backward.
-        Vector3 movement = transform.forward * vertical;
+        // The dog must remain completely still while pooping.
+        if (isPooping)
+        {
+            currentSpeed = 0f;
+            footstepTimer = 0f;
+
+            if (grounded && verticalVelocity < 0f)
+            {
+                verticalVelocity = -2f;
+            }
+            else if (!grounded)
+            {
+                verticalVelocity += gravity * Time.deltaTime;
+            }
+
+            characterController.Move(
+                Vector3.up * verticalVelocity * Time.deltaTime
+            );
+
+            UpdateMovementAnimations(false, false);
+
+            return;
+        }
+
+        // --------------------------------------------------
+        // JUMP MOVEMENT LOCK
+        // --------------------------------------------------
+
+        // While in the air, use the direction and speed
+        // captured at takeoff. Ignore new movement input.
+        if (isJumping)
+        {
+            verticalVelocity += gravity * Time.deltaTime;
+
+            Vector3 jumpVelocity =
+                jumpDirection * jumpSpeed;
+
+            jumpVelocity.y = verticalVelocity;
+
+            characterController.Move(
+                jumpVelocity * Time.deltaTime
+            );
+
+            // Check whether the dog has landed.
+            if (characterController.isGrounded &&
+                verticalVelocity <= 0f)
+            {
+                isJumping = false;
+                verticalVelocity = -2f;
+                jumpSpeed = 0f;
+            }
+
+            UpdateMovementAnimations(false, false);
+
+            if (animator != null)
+            {
+                animator.SetBool(IsJumping, isJumping);
+            }
+
+            return;
+        }
+
+        // --------------------------------------------------
+        // NORMAL GROUND MOVEMENT
+        // --------------------------------------------------
+
+        // Only rotate when the dog is on the ground.
+        if (grounded)
+        {
+            transform.Rotate(
+                Vector3.up,
+                horizontal * turnSpeed * Time.deltaTime
+            );
+        }
 
         bool isMoving = Mathf.Abs(vertical) > 0.1f;
 
-        // Run only while moving and holding Left Shift.
         bool running =
-            isMoving && Input.GetKey(KeyCode.LeftShift);
+            isMoving &&
+            Input.GetKey(KeyCode.LeftShift);
 
         float targetSpeed = 0f;
 
@@ -150,55 +265,163 @@ public class DogController : MonoBehaviour
             acceleration * Time.deltaTime
         );
 
+        // Keep the dog on the ground.
         if (grounded && verticalVelocity < 0f)
         {
             verticalVelocity = -2f;
         }
 
-        // Jump with Space.
-        if (grounded && Input.GetKeyDown(KeyCode.Space))
+        // --------------------------------------------------
+        // JUMP INPUT
+        // --------------------------------------------------
+
+        if (grounded &&
+            Input.GetKeyDown(KeyCode.Space))
         {
+            // Capture the direction at takeoff.
+            // Pressing movement keys in midair will not
+            // change this direction.
+            if (isMoving)
+            {
+                jumpDirection =
+                    transform.forward * Mathf.Sign(vertical);
+
+                jumpSpeed = Mathf.Max(
+                    currentSpeed,
+                    minimumJumpMoveSpeed
+                );
+            }
+            else
+            {
+                // Jumping while standing still.
+                jumpDirection = Vector3.zero;
+                jumpSpeed = 0f;
+            }
+
+            isJumping = true;
+
             verticalVelocity = Mathf.Sqrt(
                 jumpHeight * -2f * gravity
             );
 
+            // Start the animation immediately.
+            if (animator != null)
+            {
+                animator.SetBool(IsWalking, false);
+                animator.SetBool(IsRunning, false);
+                animator.SetBool(IsJumping, true);
+            }
+
+            footstepTimer = 0f;
+
             PlaySound(jumpSound);
         }
 
+        // --------------------------------------------------
+        // APPLY MOVEMENT
+        // --------------------------------------------------
+
         verticalVelocity += gravity * Time.deltaTime;
 
-        Vector3 velocity = movement * currentSpeed;
+        Vector3 velocity =
+            transform.forward * vertical * currentSpeed;
+
         velocity.y = verticalVelocity;
 
         characterController.Move(
             velocity * Time.deltaTime
         );
 
-        // Update animations.
-        if (animator != null)
+        // Update movement animations.
+        UpdateMovementAnimations(
+            isMoving && !running,
+            running
+        );
+
+        // Play walking and running sounds.
+        HandleFootsteps(isMoving, running, grounded);
+    }
+
+    private void UpdateMovementAnimations(
+        bool walking,
+        bool running)
+    {
+        if (animator == null)
         {
-            animator.SetBool(
-                IsWalking,
-                isMoving && !running
-            );
+            return;
+        }
 
-            animator.SetBool(
-                IsRunning,
-                running
-            );
+        animator.SetBool(IsWalking, walking);
+        animator.SetBool(IsRunning, running);
+    }
 
-            animator.SetBool(
-                IsJumping,
-                !characterController.isGrounded
-            );
+    // --------------------------------------------------
+    // FOOTSTEP SOUNDS
+    // --------------------------------------------------
+
+    private void HandleFootsteps(
+        bool isMoving,
+        bool running,
+        bool grounded)
+    {
+        if (!isMoving || !grounded || isJumping || isPooping)
+        {
+            footstepTimer = 0f;
+
+            if (audioSource != null &&
+                audioSource.isPlaying &&
+                (audioSource.clip == walkSound || audioSource.clip == runSound))
+            {
+                audioSource.loop = false;
+                audioSource.Stop();
+            }
+
+            return;
+        }
+
+        if (running)
+        {
+            // Only start the panting sound if it isn't already playing
+            if (audioSource != null &&
+                (audioSource.clip != runSound || !audioSource.isPlaying))
+            {
+                PlaySound(runSound, soundVolume, 0f, true);
+            }
+
+            footstepTimer = 0f;
+            return;
+        }
+
+        // Switching from running to walking: stop the panting loop immediately
+        if (audioSource != null &&
+            audioSource.isPlaying &&
+            audioSource.clip == runSound)
+        {
+            audioSource.loop = false;
+            audioSource.Stop();
+            footstepTimer = 0f;
+        }
+
+        footstepTimer -= Time.deltaTime;
+
+        if (footstepTimer <= 0f)
+        {
+            PlaySound(walkSound, walkVolume, walkStartTime, false);
+            footstepTimer = walkStepInterval;
         }
     }
+
+    // --------------------------------------------------
+    // EATING
+    // --------------------------------------------------
 
     private void DetectFood()
     {
         if (Input.GetKeyDown(KeyCode.E))
         {
-            if (eatingRoutine == null)
+            if (eatingRoutine == null &&
+                !isPooping &&
+                !isJumping)
             {
                 Vector3 detectionCenter =
                     transform.position + Vector3.up * 0.5f;
@@ -210,11 +433,6 @@ public class DogController : MonoBehaviour
                     QueryTriggerInteraction.Collide
                 );
 
-                Debug.Log(
-                    "Food detection found " + hits.Length +
-                    " colliders."
-                );
-
                 foreach (Collider hit in hits)
                 {
                     FoodController food =
@@ -222,8 +440,6 @@ public class DogController : MonoBehaviour
 
                     if (food != null)
                     {
-                        Debug.Log("FOOD FOUND: " + hit.name);
-
                         foodController = food;
                         foodController.setEating(true);
 
@@ -254,29 +470,28 @@ public class DogController : MonoBehaviour
             animator.SetBool(IsEating, true);
         }
 
-        // Keep eating while E is held and the food still exists.
         while (Input.GetKey(KeyCode.E) &&
-               foodController != null)
+               foodController != null &&
+               foodController.gameObject.activeInHierarchy)
         {
-            foodController.eatFood(biteSize);
+            // Stop if the dog walked away from the food
+            float distance = Vector3.Distance(
+                transform.position,
+                foodController.transform.position
+            );
 
+            if (distance > eatingDistance + 0.5f)
+            {
+                break;
+            }
+
+            foodController.eatFood(biteSize);
             PlaySound(eatSound);
 
             yield return new WaitForSeconds(eatingInterval);
         }
 
-        if (foodController != null)
-        {
-            foodController.setEating(false);
-        }
-
-        foodController = null;
-        eatingRoutine = null;
-
-        if (animator != null)
-        {
-            animator.SetBool(IsEating, false);
-        }
+        StopEating();
     }
 
     private void StopEating()
@@ -297,7 +512,19 @@ public class DogController : MonoBehaviour
         {
             animator.SetBool(IsEating, false);
         }
+
+        // Cut off the eating sound immediately when eating stops
+        if (audioSource != null &&
+            audioSource.isPlaying &&
+            audioSource.clip == eatSound)
+        {
+            audioSource.Stop();
+        }
     }
+
+    // --------------------------------------------------
+    // POOPING
+    // --------------------------------------------------
 
     private void HandlePooping()
     {
@@ -309,6 +536,11 @@ public class DogController : MonoBehaviour
 
     private void TryPoop()
     {
+        if (isPooping || isJumping)
+        {
+            return;
+        }
+
         if (poopMeter == null)
         {
             Debug.LogWarning("Poop meter is missing!");
@@ -321,17 +553,12 @@ public class DogController : MonoBehaviour
             return;
         }
 
-        // Check whether enough food has been eaten.
         if (poopMeter.poopMeterValue < poopCost)
         {
-            Debug.Log(
-                "Not enough food eaten to poop! Current meter: " +
-                poopMeter.poopMeterValue
-            );
+            Debug.Log("Not enough food eaten to poop!");
             return;
         }
 
-        // Randomly choose golden or normal poop.
         bool isGolden =
             goldenPoopPrefab != null &&
             Random.value < goldenPoopChance;
@@ -340,37 +567,44 @@ public class DogController : MonoBehaviour
             ? goldenPoopPrefab
             : normalPoopPrefab;
 
-        // Determine the spawn position.
-        Vector3 spawnPosition;
-
-        if (poopSpawnPoint != null)
-        {
-            spawnPosition = poopSpawnPoint.position + Vector3.up * 0.05f;
-        }
-        else
-        {
-            spawnPosition =
-                transform.position - transform.forward * 0.7f;
-        }
-
-        // Apply the rotation correction to the poop model.
-        Quaternion spawnRotation =
-            Quaternion.Euler(poopRotationOffset);
-
-        Instantiate(
-            poopPrefab,
-            spawnPosition,
-            spawnRotation
+        poopRoutine = StartCoroutine(
+            PoopRoutine(poopPrefab, isGolden)
         );
+    }
 
-        // Spend 5 food points for each poop.
-        poopMeter.decrementMeter(poopCost);
+    private IEnumerator PoopRoutine(
+        GameObject poopPrefab,
+        bool isGolden)
+    {
+        isPooping = true;
 
+        // Stop any ongoing eating.
+        StopEating();
+
+        // Immediately stop the dog's movement.
+        currentSpeed = 0f;
+        footstepTimer = 0f;
+
+        // Reset movement animations.
         if (animator != null)
         {
+            animator.SetBool(IsWalking, false);
+            animator.SetBool(IsRunning, false);
+            animator.SetBool(IsJumping, false);
+
+            // Play the poop animation.
             animator.SetTrigger(Poop);
         }
 
+        // Spend the food points.
+        poopMeter.decrementMeter(poopCost);
+
+        // Wait until the correct point in the animation.
+        yield return new WaitForSeconds(poopSpawnDelay);
+
+        SpawnPoop(poopPrefab);
+
+        // Play the poop sound when the poop appears.
         PlaySound(poopSound);
 
         Debug.Log(
@@ -383,18 +617,123 @@ public class DogController : MonoBehaviour
             "Remaining food points: " +
             poopMeter.poopMeterValue
         );
+
+        // Keep the dog locked until the animation ends.
+        float remainingTime = Mathf.Max(
+            0f,
+            poopActionDuration - poopSpawnDelay
+        );
+
+        yield return new WaitForSeconds(remainingTime);
+
+        isPooping = false;
+        poopRoutine = null;
     }
 
-    private void PlaySound(AudioClip clip)
+    private void SpawnPoop(GameObject poopPrefab)
+    {
+        if (poopPrefab == null)
+        {
+            Debug.LogWarning("Poop prefab is missing!");
+            return;
+        }
+
+        Vector3 spawnPosition;
+
+        if (poopSpawnPoint != null)
+        {
+            spawnPosition = poopSpawnPoint.position;
+        }
+        else
+        {
+            spawnPosition =
+                transform.position - transform.forward * 0.7f;
+        }
+
+        // Find the ground below the spawn point.
+        Vector3 rayOrigin =
+            spawnPosition + Vector3.up * 2f;
+
+        RaycastHit hit;
+
+        if (Physics.Raycast(
+            rayOrigin,
+            Vector3.down,
+            out hit,
+            10f,
+            groundLayers,
+            QueryTriggerInteraction.Ignore))
+        {
+            spawnPosition =
+                hit.point + Vector3.up * poopGroundOffset;
+        }
+        else
+        {
+            Debug.LogWarning(
+                "Could not find ground below the poop spawn point!"
+            );
+
+            return;
+        }
+
+        Quaternion spawnRotation =
+            Quaternion.Euler(poopRotationOffset);
+
+        Instantiate(
+            poopPrefab,
+            spawnPosition,
+            spawnRotation
+        );
+    }
+
+    // --------------------------------------------------
+    // BARKING
+    // --------------------------------------------------
+
+    private void HandleBarking()
+    {
+        if (Input.GetKeyDown(KeyCode.B) &&
+            !isPooping)
+        {
+            PlaySound(barkSound);
+        }
+    }
+
+    // --------------------------------------------------
+    // AUDIO
+    // --------------------------------------------------
+
+    private void PlaySound(
+        AudioClip clip,
+        float volume = -1f,
+        float startTime = 0f,
+        bool loop = false)
     {
         if (audioSource != null && clip != null)
         {
-            audioSource.PlayOneShot(clip);
+            audioSource.Stop();
+            audioSource.loop = loop;
+            audioSource.clip = clip;
+            audioSource.volume = volume >= 0f ? volume : soundVolume;
+            audioSource.time = Mathf.Clamp(startTime, 0f, Mathf.Max(0f, clip.length - 0.01f));
+            audioSource.Play();
         }
     }
+
+    // --------------------------------------------------
+    // CLEANUP
+    // --------------------------------------------------
 
     private void OnDisable()
     {
         StopEating();
+
+        if (poopRoutine != null)
+        {
+            StopCoroutine(poopRoutine);
+            poopRoutine = null;
+        }
+
+        isPooping = false;
     }
 }
