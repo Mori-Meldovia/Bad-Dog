@@ -12,7 +12,18 @@
   <component name="ChangeListManager">
     <list default="true" id="1c331a75-f80e-450b-ba70-e639801711b7" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Bad-Dog/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Bad-Dog/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/DogController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/DogController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/FoodController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/FoodController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/PoopMeterController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/PoopMeterController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/manifest.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/packages-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/packages-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.testtools.codecoverage/Settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.testtools.codecoverage/Settings.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ProjectSettings/RiderScriptEditorPersistedState.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/RiderScriptEditorPersistedState.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/ShaderGraphSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ShaderGraphSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/URPProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/URPProjectSettings.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -26,74 +37,70 @@
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/DogController.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/GameManager.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/PoopMeterController.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Scripts/PoopScorer.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Scripts/ScoreManager.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
+  <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000033945165974" />
-      <entry key="MS500" value="1.1139499220486853" />
-      <entry key="S2" value="2.5084281908864527" />
-      <entry key="S5" value="4.8974700503539434" />
-      <entry key="S10" value="8.617681818994681" />
-      <entry key="S30" value="15.045648765512878" />
-      <entry key="S60" value="17.759924960614555" />
-      <entry key="M2" value="20.162804863292067" />
-      <entry key="M5" value="32.23552581048473" />
-      <entry key="M10" value="68.85749771940436" />
-      <entry key="M15" value="110.60201244093895" />
-      <entry key="M30" value="229.22413527178935" />
-      <entry key="H1" value="394.78143274608107" />
-      <entry key="H2" value="555.7468469824142" />
-      <entry key="H4" value="673.7730149456468" />
-      <entry key="D1" value="800.7233456756389" />
-      <entry key="W1" value="825.7291456274471" />
+      <entry key="MS100" value="1.1156552190914222" />
+      <entry key="MS500" value="2.2024216694065677" />
+      <entry key="S2" value="3.770607402898207" />
+      <entry key="S5" value="6.416773769790739" />
+      <entry key="S10" value="10.866269392836388" />
+      <entry key="S30" value="21.738260525914246" />
+      <entry key="S60" value="29.55332286328579" />
+      <entry key="M2" value="40.05716716471723" />
+      <entry key="M5" value="72.68833745730585" />
+      <entry key="M10" value="122.74633947457146" />
+      <entry key="M15" value="167.92080005933354" />
+      <entry key="M30" value="284.07627565808446" />
+      <entry key="H1" value="433.89342324628814" />
+      <entry key="H2" value="571.8368978400363" />
+      <entry key="H4" value="669.6949374796103" />
+      <entry key="D1" value="772.5744541568471" />
+      <entry key="W1" value="792.589181788131" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="4.1860429142743034E-117" />
-      <entry key="MS500" value="5.301035776338887E-24" />
-      <entry key="S2" value="1.5173654246424059E-6" />
-      <entry key="S5" value="0.004703661645435219" />
-      <entry key="S10" value="0.0685832460989038" />
-      <entry key="S30" value="0.4093877404099324" />
-      <entry key="S60" value="0.6474568590642634" />
-      <entry key="M2" value="0.8966683783643248" />
-      <entry key="M5" value="1.9795759764935374" />
-      <entry key="M10" value="5.5036207376864414" />
-      <entry key="M15" value="9.960950160534656" />
-      <entry key="M30" value="23.581541790944815" />
-      <entry key="H1" value="42.44465430328308" />
-      <entry key="H2" value="59.937178707029645" />
-      <entry key="H4" value="72.25659610627174" />
-      <entry key="D1" value="85.09413498281074" />
-      <entry key="W1" value="87.5772986756817" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.1834236584046987E-70" />
+      <entry key="S2" value="3.298277128293173E-18" />
+      <entry key="S5" value="1.0255259478115582E-7" />
+      <entry key="S10" value="3.5667709887097436E-4" />
+      <entry key="S30" value="0.1291385676929632" />
+      <entry key="S60" value="0.7209555221105908" />
+      <entry key="M2" value="2.084998237021136" />
+      <entry key="M5" value="5.9892637458663645" />
+      <entry key="M10" value="11.607179149063024" />
+      <entry key="M15" value="17.010519889514363" />
+      <entry key="M30" value="31.19263564215864" />
+      <entry key="H1" value="48.5412960262431" />
+      <entry key="H2" value="63.452735764144364" />
+      <entry key="H4" value="73.52013835182477" />
+      <entry key="D1" value="83.72469310479815" />
+      <entry key="W1" value="85.66975497945148" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="3.155426812037264E-4" />
-      <entry key="MS500" value="0.2498975813763008" />
-      <entry key="S2" value="1.9084457577520457" />
-      <entry key="S5" value="4.508061317368992" />
-      <entry key="S10" value="8.390860779222807" />
-      <entry key="S30" value="15.278679179250842" />
-      <entry key="S60" value="18.297903796048256" />
-      <entry key="M2" value="20.994771625332078" />
-      <entry key="M5" value="34.17204093316031" />
-      <entry key="M10" value="74.3115326421361" />
-      <entry key="M15" value="120.50620437418226" />
-      <entry key="M30" value="252.7393439548809" />
-      <entry key="H1" value="437.16345233717436" />
-      <entry key="H2" value="615.6372733858614" />
-      <entry key="H4" value="746.0003064196568" />
-      <entry key="D1" value="885.8114985079437" />
-      <entry key="W1" value="913.3055582615413" />
+      <entry key="MS100" value="1.0090813550867888" />
+      <entry key="MS500" value="2.005988634621117" />
+      <entry key="S2" value="3.35818280431906" />
+      <entry key="S5" value="6.102951804923668" />
+      <entry key="S10" value="10.625085964291422" />
+      <entry key="S30" value="21.709101073672187" />
+      <entry key="S60" value="30.151485336607035" />
+      <entry key="M2" value="42.04152629063188" />
+      <entry key="M5" value="78.58212942634779" />
+      <entry key="M10" value="134.26197772091683" />
+      <entry key="M15" value="184.84167918512503" />
+      <entry key="M30" value="315.1839399408141" />
+      <entry key="H1" value="482.36412820170256" />
+      <entry key="H2" value="635.2405338413162" />
+      <entry key="H4" value="743.1854173195529" />
+      <entry key="D1" value="856.2932816407591" />
+      <entry key="W1" value="878.258072756655" />
     </decayedShown>
-  </component>
-  <component name="ProblemsViewState">
-    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6,
@@ -115,7 +122,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "yoni-scoring",
+    "git-widget-placeholder": "ava/dog-player-system",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -126,9 +133,9 @@
 }]]></component>
   <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
     <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
-      <option name="EXE_PATH" value="/Applications/Unity/Hub/Editor/2021.3.1f1/Unity.app/Contents/MacOS/Unity" />
-      <option name="PROGRAM_PARAMETERS" value="-projectPath C:\Users\Hanning\Unity\Bad-Dog -debugCodeOptimization" />
-      <option name="WORKING_DIRECTORY" value="C:\Users\Hanning\Unity\Bad-Dog" />
+      <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\2021.3.1f1\Editor\Unity.exe" />
+      <option name="PROGRAM_PARAMETERS" value="-projectPath C:\Users\norrisrh\Downloads\Bad-Dog -debugCodeOptimization" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\norrisrh\Downloads\Bad-Dog" />
       <option name="PASS_PARENT_ENVS" value="1" />
       <option name="ENV_FILE_PATHS" value="" />
       <option name="REDIRECT_INPUT_PATH" value="" />
@@ -136,9 +143,9 @@
       <method v="2" />
     </configuration>
     <configuration name="Unit Tests (batch mode)" type="RunUnityExe" factoryName="Unity Executable">
-      <option name="EXE_PATH" value="/Applications/Unity/Hub/Editor/2021.3.1f1/Unity.app/Contents/MacOS/Unity" />
-      <option name="PROGRAM_PARAMETERS" value="-runTests -batchmode -projectPath C:\Users\Hanning\Unity\Bad-Dog -testResults Logs/results.xml -logFile Logs/Editor.log -testPlatform EditMode -debugCodeOptimization" />
-      <option name="WORKING_DIRECTORY" value="C:\Users\Hanning\Unity\Bad-Dog" />
+      <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\2021.3.1f1\Editor\Unity.exe" />
+      <option name="PROGRAM_PARAMETERS" value="-runTests -batchmode -projectPath C:\Users\norrisrh\Downloads\Bad-Dog -testResults Logs/results.xml -logFile Logs/Editor.log -testPlatform EditMode -debugCodeOptimization" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\norrisrh\Downloads\Bad-Dog" />
       <option name="PASS_PARENT_ENVS" value="1" />
       <option name="ENV_FILE_PATHS" value="" />
       <option name="REDIRECT_INPUT_PATH" value="" />
@@ -147,12 +154,10 @@
     </configuration>
     <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false">
       <option name="allowRunningInParallel" value="false" />
+      <option name="coreClr" value="false" />
       <option name="listenPortForConnections" value="false" />
       <option name="pid" />
       <option name="projectPathOnTarget" />
-      <option name="runtimes">
-        <list />
-      </option>
       <option name="selectedOptions">
         <list />
       </option>
@@ -175,6 +180,7 @@
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="UnityCheckinConfiguration" checkUnsavedScenes="true" />
   <component name="UnityProjectConfiguration" hasMinimizedUI="true" />
   <component name="UnityProjectDiscoverer">
     <option name="hasUnityReference" value="true" />
