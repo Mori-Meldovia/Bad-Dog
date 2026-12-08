@@ -1,6 +1,5 @@
 using System.Collections;
 using System.Collections.Generic;
-using UnityEditor.Animations;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -20,13 +19,13 @@ public class OwnerController : MonoBehaviour
     private Transform tracked;
 
     [SerializeField]
-    private float currSpeed = 1.0f;
+    private float currSpeed;
 
-    private float startSpeed = 1.0f;
+    private float startSpeed = 0.8f;
 
     private float maxSpeed = 10.0f;
 
-    private float timeInterval = 15.0f;
+    private float timeInterval = 10.0f;
     private float timeClock = 0.0f;
 
     private float speedIncrement = 0.5f;
@@ -38,6 +37,7 @@ public class OwnerController : MonoBehaviour
     public float updateInterval = 0.2f;
 
     private bool isOnPoop;
+
 
     private NavMeshAgent agent;
     private float trackDogTimer;
@@ -58,7 +58,7 @@ public class OwnerController : MonoBehaviour
         timeClock += Time.deltaTime;
         trackDogTimer += Time.deltaTime;
 
-        if (trackDogTimer >= updateInterval)
+        if (!isOnPoop && trackDogTimer >= updateInterval)
         {
             agent.SetDestination(tracked.position);
             trackDogTimer = 0f;
@@ -70,20 +70,26 @@ public class OwnerController : MonoBehaviour
         UpdateSpeed();
     }
 
-    public IEnumerable activatePoopAnimation()
+    public IEnumerator activatePoopAnimation(GameObject poopObject)
     {
         ownerAnimator.SetBool("isOnPoop", true);
         isOnPoop = true;
-        // Wait one frame for the Animator to enter the new state
+        agent.isStopped = true; // Pauses the Owner while stepping in poop
+
         yield return null;
 
         float duration = ownerAnimator.GetCurrentAnimatorStateInfo(0).length;
-        yield return new WaitForSeconds(duration);
+        yield return new WaitForSeconds(duration + 1);
 
         ownerAnimator.SetBool("isOnPoop", false);
         isOnPoop = false;
+        agent.isStopped = false; // Resumes chasing the player
 
-        // needs method to know when its not on poop
+        // Destroy the poop object if it still exists
+        if (poopObject != null)
+        {
+            Destroy(poopObject);
+        }
     }
 
     private void UpdateAnimator(float movement)
@@ -122,6 +128,7 @@ public class OwnerController : MonoBehaviour
         {
             timeClock = 0;
             currSpeed += speedIncrement;
+            agent.speed = currSpeed;
         }
     }
 
@@ -130,5 +137,15 @@ public class OwnerController : MonoBehaviour
     private float getPlayerProximity()
     {
         return Vector3.Distance(controller.transform.position, tracked.position);
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.CompareTag("Poop") && !isOnPoop)
+        {
+            Debug.Log("ah! poop!");
+            StartCoroutine(activatePoopAnimation(other.gameObject));
+        }
+
     }
 }
