@@ -1,8 +1,9 @@
 using System.Collections;
 using System.Collections.Generic;
-using UnityEditor.Animations;
 using UnityEngine;
+using UnityEngine.AI;
 
+[RequireComponent(typeof(NavMeshAgent))]
 public class OwnerController : MonoBehaviour
 {
     [SerializeField]
@@ -18,28 +19,36 @@ public class OwnerController : MonoBehaviour
     private Transform tracked;
 
     [SerializeField]
-    private float currSpeed = 2.0f;
+    private float currSpeed;
 
-    private float startSpeed = 2.0f;
+    private float startSpeed = 0.8f;
 
     private float maxSpeed = 10.0f;
 
-    private float timeInterval = 15.0f;
+    private float timeInterval = 10.0f;
     private float timeClock = 0.0f;
 
-    private float speedIncrement = 1.0f;
+    private float speedIncrement = 0.5f;
 
     private float speedToRun = 4.0f;
 
-    private float swipeDistance = 2.0f;
+    private float swipeDistance = 1.5f;
+
+    public float updateInterval = 0.2f;
 
     private bool isOnPoop;
+
+
+    private NavMeshAgent agent;
+    private float trackDogTimer;
 
     // Start is called before the first frame update
     void Start()
     {
+        agent = GetComponent<NavMeshAgent>();
         currSpeed = startSpeed;
         timeClock = 0.0f;
+        trackDogTimer = 0.0f;
         isOnPoop = false;
     }
 
@@ -47,38 +56,44 @@ public class OwnerController : MonoBehaviour
     void Update()
     {
         timeClock += Time.deltaTime;
-        // VERY BASIC TEST IMPLEMENTATION
+        trackDogTimer += Time.deltaTime;
 
-        Transform playerTransform = transform;
-        // Ground Movement
-        float x = Input.GetAxis("Horizontal");
-        float z = Input.GetAxis("Vertical");
-        Vector3 movement = (playerTransform.right * x) + (playerTransform.forward * z);
-        controller.Move(movement * Time.deltaTime * currSpeed);
+        if (!isOnPoop && trackDogTimer >= updateInterval)
+        {
+            agent.SetDestination(tracked.position);
+            trackDogTimer = 0f;
+        }
 
-        UpdateAnimator(movement);
+        float playerSpeed = agent.velocity.magnitude;
+
+        UpdateAnimator(playerSpeed);
         UpdateSpeed();
     }
 
-    public IEnumerable activatePoopAnimation()
+    public IEnumerator activatePoopAnimation(GameObject poopObject)
     {
         ownerAnimator.SetBool("isOnPoop", true);
         isOnPoop = true;
-        // Wait one frame for the Animator to enter the new state
+        agent.isStopped = true; // Pauses the Owner while stepping in poop
+
         yield return null;
 
         float duration = ownerAnimator.GetCurrentAnimatorStateInfo(0).length;
-        yield return new WaitForSeconds(duration);
+        yield return new WaitForSeconds(duration + 1);
 
         ownerAnimator.SetBool("isOnPoop", false);
         isOnPoop = false;
+        agent.isStopped = false; // Resumes chasing the player
 
-        // needs method to know when its not on poop
+        // Destroy the poop object if it still exists
+        if (poopObject != null)
+        {
+            Destroy(poopObject);
+        }
     }
 
-    private void UpdateAnimator(Vector3 movement)
+    private void UpdateAnimator(float movement)
     {
-        print(getPlayerProximity());
         // Priority of Animations: Poop (Not in this animator), Swipe, Movement: run, walk
         if (!isOnPoop && getPlayerProximity() <= swipeDistance)
         {
@@ -86,14 +101,14 @@ public class OwnerController : MonoBehaviour
             ownerAnimator.SetBool("isMoving", false);
         }
 
-        else if (!isOnPoop && movement.magnitude > 0 && currSpeed > speedToRun)
+        else if (!isOnPoop && movement > 0 && currSpeed > speedToRun)
         {
             ownerAnimator.SetBool("isNearPlayer", false);
             ownerAnimator.SetBool("isMoving", true);
             ownerAnimator.SetBool("isFast", true);
         }
 
-        else if (!isOnPoop && movement.magnitude > 0 && currSpeed > 0)
+        else if (!isOnPoop && movement > 0 && currSpeed > 0)
         {
             ownerAnimator.SetBool("isNearPlayer", false);
             ownerAnimator.SetBool("isMoving", true);
@@ -113,6 +128,7 @@ public class OwnerController : MonoBehaviour
         {
             timeClock = 0;
             currSpeed += speedIncrement;
+            agent.speed = currSpeed;
         }
     }
 
@@ -121,5 +137,15 @@ public class OwnerController : MonoBehaviour
     private float getPlayerProximity()
     {
         return Vector3.Distance(controller.transform.position, tracked.position);
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.CompareTag("Poop") && !isOnPoop)
+        {
+            Debug.Log("ah! poop!");
+            StartCoroutine(activatePoopAnimation(other.gameObject));
+        }
+
     }
 }
