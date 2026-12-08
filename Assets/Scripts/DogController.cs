@@ -602,7 +602,7 @@ public class DogController : MonoBehaviour
         // Wait until the correct point in the animation.
         yield return new WaitForSeconds(poopSpawnDelay);
 
-        SpawnPoop(poopPrefab);
+        SpawnPoop(poopPrefab, isGolden);
 
         // Play the poop sound when the poop appears.
         PlaySound(poopSound);
@@ -630,7 +630,7 @@ public class DogController : MonoBehaviour
         poopRoutine = null;
     }
 
-    private void SpawnPoop(GameObject poopPrefab)
+    private void SpawnPoop(GameObject poopPrefab, bool isGolden)
     {
         if (poopPrefab == null)
         {
@@ -684,6 +684,17 @@ public class DogController : MonoBehaviour
             spawnPosition,
             spawnRotation
         );
+
+        // Score the poop based on what it landed near.
+        PoopScorer scorer = FindObjectOfType<PoopScorer>();
+        if (scorer != null)
+        {
+            scorer.scorePoop(spawnPosition, isGolden);
+        }
+        else
+        {
+            Debug.LogWarning("No PoopScorer in the scene, poop was not scored!");
+        }
     }
 
     // --------------------------------------------------
