@@ -69,9 +69,9 @@ public class GameManager : MonoBehaviour
     {
         while (gameRunning)
         {
+            yield return new WaitForSeconds(1f);
             timeElapsed += 1;
             uiManager.setTime(timeElapsed);
-            yield return new WaitForSeconds(1f);
         }
     }
 }

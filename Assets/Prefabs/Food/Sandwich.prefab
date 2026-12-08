@@ -12,16 +12,28 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d3715c292c83d554aba20caca93e7774, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d3715c292c83d554aba20caca93e7774, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d3715c292c83d554aba20caca93e7774, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: d3715c292c83d554aba20caca93e7774, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0
+      value: 1.2478927
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d3715c292c83d554aba20caca93e7774, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 7.7304087
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d3715c292c83d554aba20caca93e7774, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: -0.5858133
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d3715c292c83d554aba20caca93e7774, type: 3}
       propertyPath: m_LocalRotation.w
@@ -53,7 +65,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: d3715c292c83d554aba20caca93e7774, type: 3}
       propertyPath: m_Name
-      value: Sandwich
+      value: Sandwich (1)
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d3715c292c83d554aba20caca93e7774, type: 3}
@@ -74,8 +86,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ebee33f130d456489e2742883a6a8c5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  poopValue: 8
   foodAmount: 10
   hoverAmplitude: 0.02
   hoverSpeed: 1.5
   rotateSpeed: 0.04
+--- !u!65 &9136109893122134933
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8235154880564712525}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.12942207, y: 0.045929518, z: 0.14244074}
+  m_Center: {x: -0.00014895201, y: 0.022964725, z: -0.018169727}

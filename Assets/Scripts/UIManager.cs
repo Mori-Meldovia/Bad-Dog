@@ -28,6 +28,8 @@ public class UIManager : MonoBehaviour
         gameManager = GameObject.FindGameObjectWithTag("GameManager").GetComponent<GameManager>();
         resumeButton = pauseMenuDocument.rootVisualElement.Q<Button>("Resume");
         resumeButton.clicked += gameManager.ResumeGame;
+
+        score.text = "Score: 0";
     }
 
     // Update is called once per frame
@@ -43,12 +45,15 @@ public class UIManager : MonoBehaviour
 
     public void setScore(int amount)
     {
-        score.text = amount.ToString();
+        score.text = "Score: " + amount.ToString();
     }
     
     public void setTime(float elapsedTime)
     {
-        string formattedTime = TimeSpan.FromSeconds(elapsedTime).ToString(@"mm\:ss");
-        time.text = formattedTime;
+        if (time != null)
+        {
+            string formattedTime = TimeSpan.FromSeconds(elapsedTime).ToString(@"mm\:ss");
+            time.text = formattedTime;
+        }
     }
 }
