@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using Unity.VisualScripting;
@@ -75,13 +76,13 @@ public class GameManager : MonoBehaviour
         gameRunning = true;
         Time.timeScale = 1f;
         Debug.Log("Resume Pressed");
-        Time.timeScale = 1f;
     }
 
     public void RestartGame()
     {
         uiManager.showPauseMenu(false);
         uiManager.showStatsUI(false);
+        uiManager.showEndMenu(false);
         uiManager.showStartMenu(true);
         Time.timeScale = 0f;
         gameRunning = false;

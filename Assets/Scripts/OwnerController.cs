@@ -19,6 +19,9 @@ public class OwnerController : MonoBehaviour
     private Transform tracked;
 
     [SerializeField]
+    private UIManager uiManager;
+
+    [SerializeField]
     private float currSpeed;
 
     private float startSpeed = 1.5f;
@@ -55,6 +58,7 @@ public class OwnerController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+
         timeClock += Time.deltaTime;
         trackDogTimer += Time.deltaTime;
 
@@ -99,6 +103,8 @@ public class OwnerController : MonoBehaviour
         {
             ownerAnimator.SetBool("isNearPlayer", true);
             ownerAnimator.SetBool("isMoving", false);
+
+            agent.isStopped = true;
         }
 
         else if (!isOnPoop && movement > 0 && currSpeed > speedToRun)
@@ -148,5 +154,13 @@ public class OwnerController : MonoBehaviour
             StartCoroutine(activatePoopAnimation(other.gameObject));
         }
 
+    }
+
+    public void OnSwipeAnimationFinished()
+    {
+        if (uiManager != null)
+        {
+            uiManager.ShowEndScreen();
+        }
     }
 }

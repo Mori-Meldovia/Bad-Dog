@@ -11,40 +11,47 @@ public class UIManager : MonoBehaviour
 
     [SerializeField] private UIDocument pauseMenuDocument;
     [SerializeField] private UIDocument startMenuDocument;
-    
+
+    [SerializeField] private UIDocument endMenuDocument;
+
     private VisualElement poopMeter;
     private Label score;
     private Label time;
-    
+
     private GameManager gameManager;
     private Button resumeButton;
     private Button restartButton;
-    
+
     private Label bestScoreMenuText;
     private Label bestScoreGameText;
     private Button startMenuButton;
-    
+    private Button endMenuButton;
+
     // Start is called before the first frame update
     void Start()
     {
         poopMeter = statsUIDocument.rootVisualElement.Q<VisualElement>("Filling");
         score = statsUIDocument.rootVisualElement.Q<Label>("ScoreText");
         time = statsUIDocument.rootVisualElement.Q<Label>("TimeText");
-        
+
         gameManager = GameObject.FindGameObjectWithTag("GameManager").GetComponent<GameManager>();
         resumeButton = pauseMenuDocument.rootVisualElement.Q<Button>("Resume");
         restartButton = pauseMenuDocument.rootVisualElement.Q<Button>("Restart");
         resumeButton.clicked += gameManager.ResumeGame;
         restartButton.clicked += gameManager.RestartGame;
-        
+
         bestScoreMenuText = startMenuDocument.rootVisualElement.Q<Label>("BestScoreText");
         bestScoreGameText = statsUIDocument.rootVisualElement.Q<Label>("BestScoreText");
         startMenuButton = startMenuDocument.rootVisualElement.Q<Button>("StartButton");
         startMenuButton.clicked += gameManager.StartGame;
-        
+
+        endMenuButton = endMenuDocument.rootVisualElement.Q<Button>("Restart");
+        endMenuButton.clicked += gameManager.RestartGame;
+
         showPauseMenu(false);
         showStatsUI(false);
         showStartMenu(true);
+        showEndMenu(false);
 
         score.text = "Score: 0";
 
@@ -62,23 +69,30 @@ public class UIManager : MonoBehaviour
         pauseMenuDocument.rootVisualElement.style.display =
             visible ? DisplayStyle.Flex : DisplayStyle.None;
     }
-    
+
     public void showStatsUI(bool visible)
     {
         statsUIDocument.rootVisualElement.style.display =
             visible ? DisplayStyle.Flex : DisplayStyle.None;
     }
-    
+
     public void showStartMenu(bool visible)
     {
         startMenuDocument.rootVisualElement.style.display =
             visible ? DisplayStyle.Flex : DisplayStyle.None;
     }
 
+    public void showEndMenu(bool visible)
+    {
+        endMenuDocument.rootVisualElement.style.display =
+            visible ? DisplayStyle.Flex : DisplayStyle.None;
+    }
+
+
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     public void setPoopMeter(float percentage)
@@ -90,7 +104,7 @@ public class UIManager : MonoBehaviour
     {
         score.text = "Score: " + amount;
     }
-    
+
     public void setTime(float elapsedTime)
     {
         if (time != null)
@@ -104,5 +118,11 @@ public class UIManager : MonoBehaviour
     {
         bestScoreGameText.text = "Best Score: " + bestScore;
         bestScoreMenuText.text = "Best Score: " + bestScore;
+    }
+
+    public void ShowEndScreen()
+    {
+        showStatsUI(false);
+        showEndMenu(true);
     }
 }
