@@ -6,6 +6,7 @@ public class PoopMeterController : MonoBehaviour
     public float poopMeterValue = 0f;
     public float maxPoopMeterValue = 50f;
 
+    private bool isFull = false;
     private UIManager uiManager;
 
     void Start()
@@ -13,11 +14,29 @@ public class PoopMeterController : MonoBehaviour
         uiManager = GameObject.FindGameObjectWithTag("UIManager").GetComponent<UIManager>();
     }
 
-    public void incrementMeter(float amount)
+    void Update()
     {
         if (poopMeterValue < maxPoopMeterValue)
         {
-            poopMeterValue = Math.Min(poopMeterValue + amount, maxPoopMeterValue);
+            isFull = false;
+        }
+        else
+        {
+            isFull = true;
+        }
+    }
+
+    public bool IsFull()
+    {
+        return isFull;
+    }
+
+    public void incrementMeter(float amount)
+    {
+        poopMeterValue = Math.Min(poopMeterValue + amount, maxPoopMeterValue);
+        if (isFull)
+        {
+            Debug.Log("Poop Meter is Full!");
         }
 
         Debug.Log("Poop meter: " + poopMeterValue);

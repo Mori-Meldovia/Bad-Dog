@@ -9,24 +9,44 @@ public class FoodController : MonoBehaviour
     [SerializeField] private ParticleSystem crumbsEffect;
 
     [Header("Food Hover")]
-    [SerializeField] private float hoverAmplitude = 0.02f;
-    [SerializeField] private float hoverSpeed = 1.5f;
-    [SerializeField] private float rotateSpeed = 0.04f;
+    [SerializeField] private float hoverAmplitude = 0.04f;
+    [SerializeField] private float hoverSpeed = 2.5f;
+    [Tooltip("Degrees per second")]
+    [SerializeField] private float rotateSpeed = 20f;
 
+    [Header("Spawn Drop")]
+    [SerializeField] private float dropHeight = 0.3f;
+    [SerializeField] private float dropGravity = 9.8f;
+
+    [Header("Audio")]
+    [SerializeField] private AudioSource foodDisappearSound;
     private PoopMeterController poopController;
+    private GameManager gameManager;
 
     private float startTime;
     private float initialY;
 
     private bool eating;
-    private bool foodFinished;
 
-    private ParticleSystem crumbs;
+    private bool landed;
+    private float fallSpeed;
+
+    private ParticleSystem crumbs = null;
+
+    private void Awake()
+    {
+        // The spawn point is where the food lands; start it up in the air.
+        // Awake runs right on Instantiate, so the food never shows at the landing spot first.
+        initialY = transform.position.y;
+        transform.position += Vector3.up * dropHeight;
+        landed = dropHeight <= 0f;
+        fallSpeed = 0f;
+    }
 
     private void Start()
     {
         poopController = FindObjectOfType<PoopMeterController>();
-        crumbs = Instantiate(crumbsEffect, transform.position, Quaternion.identity);
+        gameManager = FindObjectOfType<GameManager>();
 
         if (poopController == null)
         {
@@ -37,19 +57,34 @@ public class FoodController : MonoBehaviour
 
         startTime = Time.time;
         eating = false;
-        initialY = transform.position.y;
     }
 
     private void Update()
     {
-        // Destroy the food after all of it has been eaten.
-        if (foodAmount <= 0f && !foodFinished)
+        // Fall from the spawn height until reaching the landing point.
+        if (!landed)
         {
-            foodFinished = true;
+            fallSpeed += dropGravity * Time.deltaTime;
+            float y = transform.position.y - fallSpeed * Time.deltaTime;
 
-            Debug.Log("Food completely eaten!");
+            if (y <= initialY)
+            {
+                y = initialY;
+                landed = true;
+                // Start the hover from the landing height so there's no jump.
+                startTime = Time.time;
+            }
 
-            Destroy(gameObject);
+            transform.position = new Vector3(
+                transform.position.x,
+                y,
+                transform.position.z
+            );
+
+            transform.Rotate(
+                Vector3.up,
+                rotateSpeed * Time.deltaTime
+            );
             return;
         }
 
@@ -68,7 +103,7 @@ public class FoodController : MonoBehaviour
 
             transform.Rotate(
                 Vector3.up,
-                rotateSpeed
+                rotateSpeed * Time.deltaTime
             );
         }
     }
@@ -82,7 +117,14 @@ public class FoodController : MonoBehaviour
     {
         if (amount <= 0f || foodAmount <= 0f)
         {
-            return;
+            gameManager.RemoveFood();
+            foodDisappearSound.Play();
+            Destroy(transform.gameObject, 0.1f);
+        }
+
+        if (crumbs == null)
+        {
+            crumbs = Instantiate(crumbsEffect, transform.position, Quaternion.identity);
         }
 
         // Only count the amount of food that actually remains.
@@ -93,10 +135,7 @@ public class FoodController : MonoBehaviour
         crumbs.Play();
 
         // Add the actual food eaten to the poop meter.
-        if (poopController != null)
-        {
-            poopController.incrementMeter(amountEaten);
-        }
+        poopController.incrementMeter(amountEaten);
 
         Debug.Log("Food eaten: " + amountEaten);
         Debug.Log("Food remaining: " + foodAmount);

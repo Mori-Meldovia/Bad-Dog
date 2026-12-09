@@ -10,7 +10,13 @@ public class FoodManager : MonoBehaviour
     [SerializeField] private float spawnHeight = 0.1f;
 
     [SerializeField] private Terrain terrain;
-    
+
+    [Header("Surface Placement")]
+    [Tooltip("Food can land on top of objects (courts, benches, rocks) up to this high above the terrain. Spots higher than this (roofs, trees) are skipped.")]
+    [SerializeField] private float maxSurfaceHeight = 2f;
+    [Tooltip("How many random spots to try before falling back to the terrain height.")]
+    [SerializeField] private int maxSpawnAttempts = 10;
+
     private Vector3 _terrainPosition;
     private Vector3 _terrainSize;
     // Start is called before the first frame update
@@ -40,14 +46,48 @@ public class FoodManager : MonoBehaviour
         Instantiate(randomFood, hoverSpawn, Quaternion.identity);
     }
 
+    public void SpawnFood(int amount)
+    {
+        for (int i=0; i<amount; i++)
+        {
+            SpawnFood();
+        }
+    }
+
     private Vector3 GetRandomPosition()
     {
         if (terrain)
         {
-            float randomX = Random.Range(_terrainPosition.x, _terrainPosition.x + _terrainSize.x);
-            float randomZ = Random.Range(_terrainPosition.z, _terrainPosition.z + _terrainSize.z);
-            float randomY = terrain.SampleHeight(new Vector3(randomX, 0f, randomZ)) + _terrainPosition.y;
-            return new Vector3(randomX, randomY, randomZ);
+            Vector3 fallback = Vector3.zero;
+            float rayStartY = _terrainPosition.y + _terrainSize.y + 10f;
+
+            for (int attempt = 0; attempt < maxSpawnAttempts; attempt++)
+            {
+                float randomX = Random.Range(_terrainPosition.x, _terrainPosition.x + _terrainSize.x);
+                float randomZ = Random.Range(_terrainPosition.z, _terrainPosition.z + _terrainSize.z);
+                float groundY = terrain.SampleHeight(new Vector3(randomX, 0f, randomZ)) + _terrainPosition.y;
+                fallback = new Vector3(randomX, groundY, randomZ);
+
+                // Cast down from above everything so the food lands on the first solid
+                // surface: the terrain, or the top of a court, rock, etc.
+                // Triggers (like other food) are ignored.
+                Vector3 rayStart = new Vector3(randomX, rayStartY, randomZ);
+                if (Physics.Raycast(rayStart, Vector3.down, out RaycastHit hit, Mathf.Infinity,
+                                    Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore))
+                {
+                    // Skip spots that are too high (roofs, tree tops) and try again
+                    if (hit.point.y - groundY <= maxSurfaceHeight)
+                    {
+                        return hit.point;
+                    }
+                }
+                else
+                {
+                    return fallback;
+                }
+            }
+
+            return fallback;
         }
         else
         {

@@ -10,29 +10,7 @@
     <configurations />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1c331a75-f80e-450b-ba70-e639801711b7" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Bad-Dog/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Bad-Dog/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/DogAssets/Prefab/Dog Player.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/DogAssets/Prefab/Dog Player.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/PoopAssets/Prefab/Poop_Golden.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/PoopAssets/Prefab/Poop_Golden.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Bottle.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Bottle.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Burger.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Burger.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Cake.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Cake.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Chips.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Chips.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Donut.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Donut.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Ice_Cream.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Ice_Cream.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Sandwich.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Sandwich.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Shrimp.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Shrimp.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Snack_Bar.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Snack_Bar.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Watermelon.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Watermelon.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Main Scene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Main Scene.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/DogController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/DogController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/GameManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/GameManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/UIManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/UIManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI Toolkit/GameUI.uxml" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI Toolkit/GameUI.uxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI Toolkit/PauseMenu.uxml" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI Toolkit/PauseMenu.uxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/RiderScriptEditorPersistedState.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/RiderScriptEditorPersistedState.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
-    </list>
+    <list default="true" id="1c331a75-f80e-450b-ba70-e639801711b7" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -54,61 +32,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0010394240063232" />
-      <entry key="MS500" value="1.2557260488606854" />
-      <entry key="S2" value="2.6138502380748116" />
-      <entry key="S5" value="6.119536341360069" />
-      <entry key="S10" value="11.012698546209288" />
-      <entry key="S30" value="20.5368405067613" />
-      <entry key="S60" value="25.404076224922406" />
-      <entry key="M2" value="32.37530690223207" />
-      <entry key="M5" value="57.29599625491535" />
-      <entry key="M10" value="101.06121377942699" />
-      <entry key="M15" value="141.64604521190336" />
-      <entry key="M30" value="249.88595799454166" />
-      <entry key="H1" value="456.68974065546416" />
-      <entry key="H2" value="771.3561055395412" />
-      <entry key="H4" value="1090.0988761153412" />
-      <entry key="D1" value="1525.337263817671" />
-      <entry key="W1" value="1622.9315882823832" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000019636918707" />
+      <entry key="S2" value="1.0374341809699286" />
+      <entry key="S5" value="1.2687245437637757" />
+      <entry key="S10" value="1.5183864810773673" />
+      <entry key="S30" value="1.8033125570037498" />
+      <entry key="S60" value="1.8962770537081433" />
+      <entry key="M2" value="1.9467190996848767" />
+      <entry key="M5" value="1.9783369482802557" />
+      <entry key="M10" value="1.9891320509779735" />
+      <entry key="M15" value="1.9950057690204699" />
+      <entry key="M30" value="2.358515749547423" />
+      <entry key="H1" value="15.258777045454941" />
+      <entry key="H2" value="134.0793667861478" />
+      <entry key="H4" value="480.6182920001215" />
+      <entry key="D1" value="1506.1564403409334" />
+      <entry key="W1" value="1844.32104008242" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.4536102265074734E-5" />
-      <entry key="MS500" value="0.1077679431271995" />
-      <entry key="S2" value="0.5729574865171394" />
-      <entry key="S5" value="0.8002928915886384" />
-      <entry key="S10" value="0.8945909073966098" />
-      <entry key="S30" value="0.9639937445728163" />
-      <entry key="S60" value="1.0453345007328685" />
-      <entry key="M2" value="1.9843795417916794" />
-      <entry key="M5" value="7.231873584193294" />
-      <entry key="M10" value="14.061287626918512" />
-      <entry key="M15" value="19.055829724997572" />
-      <entry key="M30" value="31.384753590180605" />
-      <entry key="H1" value="54.751278450126904" />
-      <entry key="H2" value="90.03518880130639" />
-      <entry key="H4" value="125.2740104037116" />
-      <entry key="D1" value="172.64618796602463" />
-      <entry key="W1" value="183.16412664486216" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="4.224092833374993E-118" />
+      <entry key="S60" value="4.591499772425771E-59" />
+      <entry key="M2" value="1.822639414693154E-29" />
+      <entry key="M5" value="1.1592680527497718E-11" />
+      <entry key="M10" value="1.0169016534642557E-5" />
+      <entry key="M15" value="9.822304840580171E-4" />
+      <entry key="M30" value="0.11066317415156592" />
+      <entry key="H1" value="2.1520506454700703" />
+      <entry key="H2" value="16.62249296240353" />
+      <entry key="H4" value="56.108118150173404" />
+      <entry key="D1" value="169.8759594076334" />
+      <entry key="W1" value="207.01873235472283" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.004575847205387747" />
-      <entry key="MS500" value="0.51015347542022" />
-      <entry key="S2" value="2.5155501714771167" />
-      <entry key="S5" value="6.348494823118487" />
-      <entry key="S10" value="11.426165039698569" />
-      <entry key="S30" value="21.22166997388887" />
-      <entry key="S60" value="26.27912419967045" />
-      <entry key="M2" value="34.245841723554584" />
-      <entry key="M5" value="64.43052108943517" />
-      <entry key="M10" value="115.03093995657831" />
-      <entry key="M15" value="160.61608050274106" />
-      <entry key="M30" value="281.19528024459055" />
-      <entry key="H1" value="511.3710957537664" />
-      <entry key="H2" value="861.3304181278703" />
-      <entry key="H4" value="1215.3287240854772" />
-      <entry key="D1" value="1697.9728555798708" />
-      <entry key="W1" value="1806.0940955088927" />
+      <entry key="MS100" value="0.13212725507017256" />
+      <entry key="MS500" value="0.6671121464208726" />
+      <entry key="S2" value="0.9311276740969336" />
+      <entry key="S5" value="1.197433897537484" />
+      <entry key="S10" value="1.466898180249765" />
+      <entry key="S30" value="1.7800021649218956" />
+      <entry key="S60" value="1.883608178383017" />
+      <entry key="M2" value="1.9401086960374994" />
+      <entry key="M5" value="1.9756234646101272" />
+      <entry key="M10" value="1.9877736134738173" />
+      <entry key="M15" value="1.9950700690300567" />
+      <entry key="M30" value="2.4685363449119166" />
+      <entry key="H1" value="17.408228026281346" />
+      <entry key="H2" value="150.69097546112042" />
+      <entry key="H4" value="536.7068993168696" />
+      <entry key="D1" value="1676.0220291645865" />
+      <entry key="W1" value="2051.3379502803737" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -131,7 +109,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "Food-Spawning-Edits",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",

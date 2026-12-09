@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.44657844, g: 0.49641258, b: 0.57481694, a: 1}
+  m_IndirectSpecularColor: {r: 0.44657898, g: 0.4964133, b: 0.5748178, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -276,7 +276,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 7
+  m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &52762408
 GameObject:
@@ -1509,7 +1509,7 @@ MonoBehaviour:
     ModeOverride: 0
     LensShift: {x: 0, y: 0}
     GateFit: 2
-    m_SensorSize: {x: 2.1576705, y: 1}
+    m_SensorSize: {x: 1.7777778, y: 1}
   m_Transitions:
     m_BlendHint: 0
     m_InheritPosition: 0
@@ -1525,14 +1525,14 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 674672298}
-  m_LocalRotation: {x: 0.24253568, y: 0, z: 0, w: 0.9701425}
-  m_LocalPosition: {x: 0, y: 8.854, z: -1.5}
+  m_LocalRotation: {x: 0.2425357, y: -0, z: -0, w: 0.9701425}
+  m_LocalPosition: {x: 0, y: 1.0500002, z: -1.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 52762409}
-  m_Father: {fileID: 0}
-  m_RootOrder: 3
+  m_Father: {fileID: 1883547854}
+  m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &674970268 stripped
 GameObject:
@@ -2403,9 +2403,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   foodSpawnInterval: 1
+  maxFoodSpawned: 50
+  initialFoodAmount: 30
   timeElapsed: 0
   gameRunning: 0
   gamePaused: 0
+  currentFoodCount: 0
 --- !u!1 &1230102219 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332515021926, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2537,7 +2540,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   poopMeterValue: 0
-  maxPoopMeterValue: 50
+  maxPoopMeterValue: 20
 --- !u!1 &1265503646 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436333116670166, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2735,8 +2738,10 @@ MonoBehaviour:
   - {fileID: 3394800387709398583, guid: 2dfe8d92211056e4cae8db23ee4e539d, type: 3}
   - {fileID: 617894504041986320, guid: 362111ea9419e1e4fbc08329b3baa0b2, type: 3}
   - {fileID: 2438219044263745189, guid: ef17798761c9ba94b89f37da783f7bd2, type: 3}
-  spawnHeight: 0.1
+  spawnHeight: 0.2
   terrain: {fileID: 2025908127}
+  maxSurfaceHeight: 2
+  maxSpawnAttempts: 10
 --- !u!1 &1340658756 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436333356981025, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3350,103 +3355,6 @@ MonoBehaviour:
   - Son of a bench!
   - Sit, dog, sit!
   - This is the edge of my seat!
---- !u!1 &1719500738
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1719500742}
-  - component: {fileID: 1719500741}
-  - component: {fileID: 1719500740}
-  - component: {fileID: 1719500739}
-  m_Layer: 0
-  m_Name: Cube
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!65 &1719500739
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1719500738}
-  m_Material: {fileID: 0}
-  m_IsTrigger: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
---- !u!23 &1719500740
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1719500738}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &1719500741
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1719500738}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!4 &1719500742
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1719500738}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 7.66, y: 8.15, z: -34.1}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_RootOrder: 6
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1756160154 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7721443073237891557, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3657,6 +3565,11 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4102600389465316648, guid: 7b2a1c47d3c6e15458abfe9dccf8d995, type: 3}
+--- !u!4 &1883547854 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7715431879832912716, guid: 80176899373707b48b143249df3af666, type: 3}
+  m_PrefabInstance: {fileID: 1984532936}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1883677549 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436331912268020, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3877,7 +3790,7 @@ Transform:
   - {fileID: 267112167}
   - {fileID: 1417307893}
   m_Father: {fileID: 0}
-  m_RootOrder: 4
+  m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1984532936
 PrefabInstance:
@@ -3892,7 +3805,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7715431879832912716, guid: 80176899373707b48b143249df3af666, type: 3}
       propertyPath: m_RootOrder
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 7715431879832912716, guid: 80176899373707b48b143249df3af666, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3960,7 +3873,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7715431880253251258, guid: 80176899373707b48b143249df3af666, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.24253568
+      value: 0.2425357
       objectReference: {fileID: 0}
     - target: {fileID: 7715431880253251258, guid: 80176899373707b48b143249df3af666, type: 3}
       propertyPath: m_LocalRotation.y
