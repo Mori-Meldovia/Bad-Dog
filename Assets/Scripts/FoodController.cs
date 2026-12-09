@@ -9,9 +9,13 @@ public class FoodController : MonoBehaviour
     [SerializeField] private ParticleSystem crumbsEffect;
 
     [Header("Food Hover")]
-    [SerializeField] private float hoverAmplitude = 0.02f;
-    [SerializeField] private float hoverSpeed = 1.5f;
+    [SerializeField] private float hoverAmplitude = 0.04f;
+    [SerializeField] private float hoverSpeed = 2.5f;
     [SerializeField] private float rotateSpeed = 0.04f;
+
+    [Header("Spawn Drop")]
+    [SerializeField] private float dropHeight = 0.3f;
+    [SerializeField] private float dropGravity = 9.8f;
 
     [Header("Audio")]
     [SerializeField] private AudioSource foodDisappearSound;
@@ -22,9 +26,21 @@ public class FoodController : MonoBehaviour
     private float initialY;
 
     private bool eating;
-    private bool foodFinished;
+
+    private bool landed;
+    private float fallSpeed;
 
     private ParticleSystem crumbs = null;
+
+    private void Awake()
+    {
+        // The spawn point is where the food lands; start it up in the air.
+        // Awake runs right on Instantiate, so the food never shows at the landing spot first.
+        initialY = transform.position.y;
+        transform.position += Vector3.up * dropHeight;
+        landed = dropHeight <= 0f;
+        fallSpeed = 0f;
+    }
 
     private void Start()
     {
@@ -40,11 +56,37 @@ public class FoodController : MonoBehaviour
 
         startTime = Time.time;
         eating = false;
-        initialY = transform.position.y;
     }
 
     private void Update()
     {
+        // Fall from the spawn height until reaching the landing point.
+        if (!landed)
+        {
+            fallSpeed += dropGravity * Time.deltaTime;
+            float y = transform.position.y - fallSpeed * Time.deltaTime;
+
+            if (y <= initialY)
+            {
+                y = initialY;
+                landed = true;
+                // Start the hover from the landing height so there's no jump.
+                startTime = Time.time;
+            }
+
+            transform.position = new Vector3(
+                transform.position.x,
+                y,
+                transform.position.z
+            );
+
+            transform.Rotate(
+                Vector3.up,
+                rotateSpeed
+            );
+            return;
+        }
+
         // Hover and rotate while the dog is not eating.
         if (!eating)
         {
@@ -74,7 +116,6 @@ public class FoodController : MonoBehaviour
     {
         if (amount <= 0f || foodAmount <= 0f)
         {
-            foodFinished = true;
             gameManager.RemoveFood();
             foodDisappearSound.Play();
             Destroy(transform.gameObject, 0.1f);

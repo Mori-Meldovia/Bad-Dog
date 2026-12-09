@@ -2738,8 +2738,10 @@ MonoBehaviour:
   - {fileID: 3394800387709398583, guid: 2dfe8d92211056e4cae8db23ee4e539d, type: 3}
   - {fileID: 617894504041986320, guid: 362111ea9419e1e4fbc08329b3baa0b2, type: 3}
   - {fileID: 2438219044263745189, guid: ef17798761c9ba94b89f37da783f7bd2, type: 3}
-  spawnHeight: 0.1
+  spawnHeight: 0.2
   terrain: {fileID: 2025908127}
+  maxSurfaceHeight: 2
+  maxSpawnAttempts: 10
 --- !u!1 &1340658756 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436333356981025, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}

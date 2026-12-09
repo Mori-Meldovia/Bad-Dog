@@ -86,10 +86,10 @@ MeshCollider:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6270551464480110140}
   m_Material: {fileID: 0}
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_Enabled: 1
   serializedVersion: 4
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 4419196552423034584, guid: a7bc9bf66f9e8f84f9ad1b94cdc8a316, type: 3}
 --- !u!82 &3658195149181601165
@@ -202,7 +202,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   foodAmount: 12
   crumbsEffect: {fileID: 3016699576018675018, guid: e8b1ee7859d788440a558d30318aefc6, type: 3}
-  hoverAmplitude: 0.02
-  hoverSpeed: 1.5
+  hoverAmplitude: 0.04
+  hoverSpeed: 2.5
   rotateSpeed: 0.04
+  dropHeight: 3
+  dropGravity: 15
   foodDisappearSound: {fileID: 3658195149181601165}
