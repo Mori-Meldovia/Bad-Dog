@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.44657898, g: 0.4964133, b: 0.5748178, a: 1}
+  m_IndirectSpecularColor: {r: 0.44657844, g: 0.49641258, b: 0.57481694, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -142,6 +142,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -845090837309747972, guid: dc7c853d79003f34d98394f5416d2f86, type: 3}
+--- !u!65 &7843440
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7843435}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.70385236, y: 1.7662569, z: 0.52}
+  m_Center: {x: 0.000977397, y: -0.88312846, z: -0.00953348}
+--- !u!114 &7843441
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7843435}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Swings
+  points: 3
+  messages:
+  - I don't swing that way!
+  - I don't get the swing of it!
 --- !u!1 &25106206 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436333673076139, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -211,6 +241,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -1223118508731240724, guid: dc8927409cc1e95428e8dc71e6ee23f1, type: 3}
+--- !u!65 &26879226
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 26879221}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.062809, y: 1.37, z: 1.1734656}
+  m_Center: {x: 0.0042019486, y: 0.4110374, z: 0.0017822385}
+--- !u!114 &26879227
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 26879221}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Tables and Chairs
+  points: 4
+  messages:
+  - Get off the table!
+  - People eat there!
 --- !u!1 &40723972
 GameObject:
   m_ObjectHideFlags: 0
@@ -529,6 +589,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8092076868154972219, guid: d6783ebd8f4830b45b8143ca8dcd0a2e, type: 3}
+--- !u!65 &113792048
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 113792043}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.1728545, y: 1.37, z: 0.5429915}
+  m_Center: {x: -0.004007519, y: 0.2692217, z: 0.00023300952}
+--- !u!114 &113792049
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 113792043}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Tables and Chairs
+  points: 4
+  messages:
+  - Get off the table!
+  - People eat there!
 --- !u!1 &134800392 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436333520097569, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -685,6 +775,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8092076868154972219, guid: d6783ebd8f4830b45b8143ca8dcd0a2e, type: 3}
+--- !u!65 &197067917
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 197067912}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.1728545, y: 1.37, z: 0.5429915}
+  m_Center: {x: -0.004007519, y: 0.2692217, z: 0.00023205584}
+--- !u!114 &197067918
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 197067912}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Tables and Chairs
+  points: 4
+  messages:
+  - Get off the table!
+  - People eat there!
 --- !u!1 &211574970 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332880063044, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -754,6 +874,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4102600389465316648, guid: 7b2a1c47d3c6e15458abfe9dccf8d995, type: 3}
+--- !u!114 &263775139
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 263775134}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Gazebo
+  points: 3
+  messages:
+  - Get away from the gazebo!
+  - People sit there!
+--- !u!65 &263775140
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 263775134}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 4.1491575, y: 2.5686443, z: 3.71516}
+  m_Center: {x: 0.0018675332, y: 1.2843221, z: -0.0012093189}
 --- !u!1 &266293209 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332617340165, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -875,6 +1025,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 5901545204106219602, guid: fc2b75bcf9fc57a4898ec02726f0fee1, type: 3}
+--- !u!65 &273592058
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 273592053}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 3.1442046, y: 3.256223, z: 0.41079184}
+  m_Center: {x: -0.00000017881393, y: 1.6281115, z: -0.0000013709068}
+--- !u!114 &273592059
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 273592053}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Park Fixture
+  points: 3
+  messages:
+  - This is for kids!
+  - Get away from the playthings!
 --- !u!1 &283598387 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4100784832332830165, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -894,6 +1074,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -845090837309747972, guid: dc7c853d79003f34d98394f5416d2f86, type: 3}
+--- !u!65 &283598392
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 283598387}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.70385236, y: 1.7662569, z: 0.52}
+  m_Center: {x: 0.000977397, y: -0.88312846, z: -0.00953348}
+--- !u!114 &283598393
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 283598387}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Swings
+  points: 3
+  messages:
+  - I don't swing that way!
+  - I don't get the swing of it!
 --- !u!1 &289700650
 GameObject:
   m_ObjectHideFlags: 0
@@ -1028,6 +1238,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 8722190064688095378, guid: 4330edce0a5370b4db730c15bed9e1a9, type: 3}
+--- !u!114 &304406142
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 304406137}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Park Fixtures
+  points: 4
+  messages:
+  - I won't let that slide!
+  - This is not play!
+--- !u!65 &304406143
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 304406137}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 5.675598, y: 2.6263704, z: 4.744143}
+  m_Center: {x: -0.47521865, y: 1.3131852, z: 1.0230258}
 --- !u!1 &341660450 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4243364576048561486, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1047,6 +1287,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 6418907757963391863, guid: 63cec9d0785956e48ad55b092f43b849, type: 3}
+--- !u!65 &341660455
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 341660450}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 5.66, y: 0.53232616, z: 1.13}
+  m_Center: {x: 0.00000051409006, y: 0.26616308, z: 0.0000018626451}
+--- !u!114 &341660456
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 341660450}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Seesaw
+  points: 4
+  messages:
+  - Come back down now!
+  - You're tiring me!
 --- !u!1 &345291174 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332821789375, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1116,6 +1386,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 3363044551982072974, guid: dc7c853d79003f34d98394f5416d2f86, type: 3}
+--- !u!65 &351164151
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 351164146}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 3.2065306, y: 2.2994313, z: 0.52}
+  m_Center: {x: 0, y: 1.1497157, z: 0}
+--- !u!114 &351164152
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 351164146}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Swings
+  points: 3
+  messages:
+  - I don't swing that way!
+  - I don't get the swing of it!
 --- !u!1 &422758138 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 9000483773887365458, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1135,6 +1435,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -4918034156908784772, guid: c3217ca24d3cc3c46a09aba14b11af43, type: 3}
+--- !u!65 &422758143
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 422758138}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 2.32, y: 0.109677196, z: 1.26}
+  m_Center: {x: 0.000000026077036, y: -0.002945369, z: -0.0000038091093}
+--- !u!114 &422758144
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 422758138}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Garbage
+  points: 3
+  messages:
+  - You're trash!
+  - Just like you, garbage!
+  - You both smell!
 --- !u!1 &449544312 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7408424574050827329, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1154,6 +1485,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -6787023856478450318, guid: f00e6a5afe9936f4a9ca79c78d20a9bd, type: 3}
+--- !u!65 &449544317
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 449544312}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.75, y: 0.6134915, z: 0.69}
+  m_Center: {x: 0, y: 0.30674562, z: 0.000000044703484}
+--- !u!114 &449544318
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 449544312}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Garbage
+  points: 3
+  messages:
+  - You're trash!
+  - Just like you, garbage!
+  - You both smell!
 --- !u!1 &496674324 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332173134869, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1173,6 +1535,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -6370483373999040877, guid: fab005863d00d2f4ea1e1db52b2ad988, type: 3}
+--- !u!114 &496674329
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 496674324}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Sidewalk
+  points: 2
+  messages:
+  - Get off the concrete!
+  - Stay on the grass!
+--- !u!65 &496674330
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 496674324}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 10.005014, y: 0.71, z: 20.00001}
+  m_Center: {x: 0.0000038146973, y: 0.10000001, z: 0}
 --- !u!1 &507900900 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332038330495, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1192,6 +1584,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8092076868154972219, guid: d6783ebd8f4830b45b8143ca8dcd0a2e, type: 3}
+--- !u!65 &507900905
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 507900900}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.1728545, y: 1.37, z: 0.5429915}
+  m_Center: {x: -0.004011334, y: 0.2692217, z: 0.00023205584}
+--- !u!114 &507900906
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 507900900}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Tables and Chairs
+  points: 4
+  messages:
+  - Get off the table!
+  - People eat there!
 --- !u!1 &557315154
 GameObject:
   m_ObjectHideFlags: 0
@@ -1353,6 +1775,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -1223118508731240724, guid: dc8927409cc1e95428e8dc71e6ee23f1, type: 3}
+--- !u!65 &602739876
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 602739871}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.062809, y: 1.37, z: 1.1734656}
+  m_Center: {x: 0.0042019486, y: 0.4110374, z: 0.0017822385}
+--- !u!114 &602739877
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 602739871}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Tables and Chairs
+  points: 4
+  messages:
+  - Get off the table!
+  - People eat there!
 --- !u!1 &603514992 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1079985042197498187, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1413,6 +1865,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -700928042098525645, guid: ddee3758adbe8e746a6e9e4e08dadbb3, type: 3}
+--- !u!65 &669887612
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 669887607}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 3.3312173, y: 3.1321514, z: 0.49762478}
+  m_Center: {x: -0.100014925, y: 1.5660757, z: 0.00000044703484}
+--- !u!114 &669887613
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 669887607}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Park Fixture
+  points: 3
+  messages:
+  - This is for kids!
+  - Get away from the playthings!
 --- !u!1 &672398570 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436333376402231, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1509,7 +1991,7 @@ MonoBehaviour:
     ModeOverride: 0
     LensShift: {x: 0, y: 0}
     GateFit: 2
-    m_SensorSize: {x: 1.7777778, y: 1}
+    m_SensorSize: {x: 2.1576705, y: 1}
   m_Transitions:
     m_BlendHint: 0
     m_InheritPosition: 0
@@ -1525,7 +2007,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 674672298}
-  m_LocalRotation: {x: 0.2425357, y: -0, z: -0, w: 0.9701425}
+  m_LocalRotation: {x: 0.24253568, y: -0, z: -0, w: 0.9701425}
   m_LocalPosition: {x: 0, y: 1.0500002, z: -1.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -1553,6 +2035,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -6370483373999040877, guid: fab005863d00d2f4ea1e1db52b2ad988, type: 3}
+--- !u!114 &674970273
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 674970268}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Sidewalk
+  points: 2
+  messages:
+  - Get off the concrete!
+  - Stay on the grass!
+--- !u!65 &674970274
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 674970268}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 10.005014, y: 0.71, z: 20.00001}
+  m_Center: {x: 0.0000038146973, y: 0.10000001, z: 0}
 --- !u!1 &717122037 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332083997262, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1622,6 +2134,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -9036212327400925610, guid: f00e6a5afe9936f4a9ca79c78d20a9bd, type: 3}
+--- !u!65 &723553328
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 723553323}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.75, y: 0.120351195, z: 0.69}
+  m_Center: {x: 0.0021225512, y: -0.060175598, z: 0}
+--- !u!114 &723553329
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 723553323}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Garbage
+  points: 3
+  messages:
+  - You're trash!
+  - Just like you, garbage!
+  - You both smell!
 --- !u!1 &726786868 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1079985042912476047, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1676,6 +2219,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 6510215561043054367, guid: 7040f92d8a0a55340b907ed9d4e802bc, type: 3}
+--- !u!114 &727027857
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 727027852}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Gazebo
+  points: 3
+  messages:
+  - Get away from the gazebo!
+  - People sit there!
+--- !u!65 &727027858
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 727027852}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.7500932, y: 0.9469995, z: 1.5156251}
+  m_Center: {x: -0.00000062584877, y: 0.47349975, z: -0.00084394217}
 --- !u!1 &727626811 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1700253822346049172, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1695,6 +2268,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -6571024497895378285, guid: dc7c853d79003f34d98394f5416d2f86, type: 3}
+--- !u!65 &727626816
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 727626811}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.70385236, y: 1.7662569, z: 0.52}
+  m_Center: {x: 0.000977397, y: -0.88312846, z: -0.00953348}
+--- !u!114 &727626817
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 727626811}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Swings
+  points: 3
+  messages:
+  - I don't swing that way!
+  - I don't get the swing of it!
 --- !u!1 &742013549 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436333766334483, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1814,6 +2417,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -1223118508731240724, guid: dc8927409cc1e95428e8dc71e6ee23f1, type: 3}
+--- !u!65 &809115131
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 809115126}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.062809, y: 1.37, z: 1.1734656}
+  m_Center: {x: 0.0042019486, y: 0.4110374, z: 0.0017822385}
+--- !u!114 &809115132
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 809115126}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Tables and Chairs
+  points: 4
+  messages:
+  - Get off the table!
+  - People eat there!
 --- !u!1 &814091228 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 357863067043553972, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1833,6 +2466,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -6151562579100411256, guid: c3217ca24d3cc3c46a09aba14b11af43, type: 3}
+--- !u!65 &814091233
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 814091228}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 2.32, y: 0.109677196, z: 1.26}
+  m_Center: {x: -0.0000000037252907, y: -0.002945369, z: -0.0000000055879363}
+--- !u!114 &814091234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 814091228}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Garbage
+  points: 3
+  messages:
+  - You're trash!
+  - Just like you, garbage!
+  - You both smell!
 --- !u!1 &825410270 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436331653999588, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1852,6 +2516,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8092076868154972219, guid: d6783ebd8f4830b45b8143ca8dcd0a2e, type: 3}
+--- !u!65 &825410275
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 825410270}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.1728545, y: 1.37, z: 0.5429915}
+  m_Center: {x: -0.004007519, y: 0.2692217, z: 0.00023205584}
+--- !u!114 &825410276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 825410270}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Tables and Chairs
+  points: 4
+  messages:
+  - Get off the table!
+  - People eat there!
 --- !u!1 &882145686 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1700253822174827895, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1871,6 +2565,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -6571024497895378285, guid: dc7c853d79003f34d98394f5416d2f86, type: 3}
+--- !u!65 &882145691
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 882145686}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.70385236, y: 1.7662569, z: 0.52}
+  m_Center: {x: 0.000977397, y: -0.88312846, z: -0.00953348}
+--- !u!114 &882145692
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 882145686}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Swings
+  points: 3
+  messages:
+  - I don't swing that way!
+  - I don't get the swing of it!
 --- !u!1 &897858027 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332040102151, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1940,6 +2664,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8092076868154972219, guid: d6783ebd8f4830b45b8143ca8dcd0a2e, type: 3}
+--- !u!65 &902895304
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 902895299}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.1728545, y: 1.37, z: 0.5429915}
+  m_Center: {x: -0.004007519, y: 0.2692217, z: 0.00023205584}
+--- !u!114 &902895305
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 902895299}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Tables and Chairs
+  points: 4
+  messages:
+  - Get off the table!
+  - People eat there!
 --- !u!1 &955488087 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332704423438, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1959,6 +2713,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -1223118508731240724, guid: dc8927409cc1e95428e8dc71e6ee23f1, type: 3}
+--- !u!65 &955488092
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 955488087}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.062809, y: 1.37, z: 1.1734656}
+  m_Center: {x: 0.0042019486, y: 0.4110374, z: 0.0017822385}
+--- !u!114 &955488093
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 955488087}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Tables and Chairs
+  points: 4
+  messages:
+  - Get off the table!
+  - People eat there!
 --- !u!1 &977071079 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332451452992, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2028,6 +2812,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -4021576253696961882, guid: 148a66f05139d0a438582879e6153664, type: 3}
+--- !u!65 &978638892
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 978638887}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 2.460874, y: 1.3110499, z: 2.5875158}
+  m_Center: {x: 0, y: 0.65552497, z: -0.000000059604645}
+--- !u!114 &978638893
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 978638887}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Park Spinner
+  points: 3
+  messages:
+  - You're spinnin' me crazy!
+  - Stop it!
 --- !u!1 &979045231 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436331843843137, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2047,6 +2861,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -3165834369154522572, guid: 4f500abc50f1c194ca9d5da52c0afe4e, type: 3}
+--- !u!114 &979045236
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 979045231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Climbing Walls
+  points: 3
+  messages:
+  - You can't even climb!
+  - You don't rock!
+--- !u!65 &979045237
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 979045231}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 4.51, y: 3.3424768, z: 1.3}
+  m_Center: {x: -0.00000035763577, y: 1.6712384, z: 0.040386062}
 --- !u!1 &981614174 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332787231615, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2066,6 +2910,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 6426822973965313888, guid: 7e77c2a42c7db3c4a8762942dac79704, type: 3}
+--- !u!114 &981614179
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 981614174}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Park Fixtures
+  points: 4
+  messages:
+  - I won't let that slide!
+  - This is not play!
+--- !u!65 &981614180
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 981614174}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 10.324074, y: 2.8207881, z: 3.627231}
+  m_Center: {x: 0.0033166409, y: 1.3828663, z: 0.021759987}
 --- !u!1 &1046926579 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332482058563, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2085,6 +2959,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8092076868154972219, guid: d6783ebd8f4830b45b8143ca8dcd0a2e, type: 3}
+--- !u!65 &1046926584
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1046926579}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.1728545, y: 1.37, z: 0.5429915}
+  m_Center: {x: -0.004011334, y: 0.2692217, z: 0.0002301485}
+--- !u!114 &1046926585
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1046926579}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Tables and Chairs
+  points: 4
+  messages:
+  - Get off the table!
+  - People eat there!
 --- !u!1 &1113201460 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332885828128, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2104,6 +3008,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8092076868154972219, guid: d6783ebd8f4830b45b8143ca8dcd0a2e, type: 3}
+--- !u!65 &1113201465
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1113201460}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.1728545, y: 1.37, z: 0.5429915}
+  m_Center: {x: -0.004007519, y: 0.2692217, z: 0.00023205584}
+--- !u!114 &1113201466
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1113201460}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Tables and Chairs
+  points: 4
+  messages:
+  - Get off the table!
+  - People eat there!
 --- !u!1 &1120887778 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436333154277759, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2123,6 +3057,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8092076868154972219, guid: d6783ebd8f4830b45b8143ca8dcd0a2e, type: 3}
+--- !u!65 &1120887783
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1120887778}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.1728545, y: 1.37, z: 0.5429915}
+  m_Center: {x: -0.004011334, y: 0.2692217, z: 0.00023205584}
+--- !u!114 &1120887784
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1120887778}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Tables and Chairs
+  points: 4
+  messages:
+  - Get off the table!
+  - People eat there!
 --- !u!1 &1147957346 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332475875422, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2178,6 +3142,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -9202478223212427953, guid: 9dbc618787487c5478a881c041d80d57, type: 3}
+--- !u!65 &1148941187
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1148941182}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.7781726, y: 1.686281, z: 1.4463577}
+  m_Center: {x: 0.007873297, y: 0.83043253, z: -0.00000014901563}
+--- !u!114 &1148941188
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1148941182}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Park Fixture
+  points: 3
+  messages:
+  - This is for kids!
+  - Get away from the playthings!
 --- !u!1 &1152627017 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436331797035886, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2234,6 +3228,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 5901545204106219602, guid: fc2b75bcf9fc57a4898ec02726f0fee1, type: 3}
+--- !u!65 &1155636042
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1155636037}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 3.144205, y: 3.256223, z: 0.41079193}
+  m_Center: {x: -0.0000020861626, y: 1.6281115, z: 0.000001013279}
+--- !u!114 &1155636043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1155636037}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Park Fixture
+  points: 3
+  messages:
+  - This is for kids!
+  - Get away from the playthings!
 --- !u!1 &1186490866
 GameObject:
   m_ObjectHideFlags: 0
@@ -2301,6 +3325,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -6760699085907404621, guid: f6f901da645e72d4aa52dd83b73025f1, type: 3}
+--- !u!65 &1192180740
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1192180735}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.14, y: 0.88101643, z: 0.67}
+  m_Center: {x: -0.000000014893757, y: 0.43708536, z: 0.0006283745}
+--- !u!114 &1192180741
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1192180735}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Garbage
+  points: 3
+  messages:
+  - You're trash!
+  - Just like you, garbage!
+  - You both smell!
 --- !u!1 &1193455960 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 941680676405040207, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2320,6 +3375,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -1634451701248901809, guid: c3217ca24d3cc3c46a09aba14b11af43, type: 3}
+--- !u!65 &1193455965
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1193455960}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 2.32, y: 0.35648945, z: 1.26}
+  m_Center: {x: -0.00000387776, y: -0.14217834, z: 0.40731037}
+--- !u!114 &1193455966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1193455960}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Garbage
+  points: 3
+  messages:
+  - You're trash!
+  - Just like you, garbage!
+  - You both smell!
 --- !u!1 &1204618897 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8770181915536547530, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2339,6 +3425,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -852216975635869679, guid: c3217ca24d3cc3c46a09aba14b11af43, type: 3}
+--- !u!65 &1204618902
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1204618897}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 2.32, y: 0.109677196, z: 1.26}
+  m_Center: {x: -0.00000010989608, y: -0.002945369, z: -0.0000000055879354}
+--- !u!114 &1204618903
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1204618897}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Garbage
+  points: 3
+  messages:
+  - You're trash!
+  - Just like you, garbage!
+  - You both smell!
 --- !u!1 &1207601808 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5434408323839064568, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2358,6 +3475,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -5020765971023035042, guid: c3217ca24d3cc3c46a09aba14b11af43, type: 3}
+--- !u!65 &1207601813
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1207601808}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 2.32, y: 1.4584419, z: 1.26}
+  m_Center: {x: 0.03770617, y: 0.7292209, z: 0.025037158}
+--- !u!114 &1207601814
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1207601808}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Garbage
+  points: 3
+  messages:
+  - You're trash!
+  - Just like you, garbage!
+  - You both smell!
 --- !u!1 &1209356791
 GameObject:
   m_ObjectHideFlags: 0
@@ -2403,8 +3551,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   foodSpawnInterval: 1
-  maxFoodSpawned: 50
-  initialFoodAmount: 30
+  maxFoodSpawned: 0
+  initialFoodAmount: 0
   timeElapsed: 0
   gameRunning: 0
   gamePaused: 0
@@ -2540,7 +3688,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   poopMeterValue: 0
-  maxPoopMeterValue: 20
+  maxPoopMeterValue: 50
 --- !u!1 &1265503646 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436333116670166, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2560,6 +3708,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -3165834369154522572, guid: 4f500abc50f1c194ca9d5da52c0afe4e, type: 3}
+--- !u!114 &1265503651
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1265503646}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Climbing Walls
+  points: 3
+  messages:
+  - You can't even climb!
+  - You don't rock!
+--- !u!65 &1265503652
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1265503646}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 4.51, y: 3.3424768, z: 1.3}
+  m_Center: {x: -0.0000005965511, y: 1.6712384, z: 0.04038644}
 --- !u!1 &1280226699 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1079985044198688344, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2811,6 +3989,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8092076868154972219, guid: d6783ebd8f4830b45b8143ca8dcd0a2e, type: 3}
+--- !u!65 &1348354411
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1348354406}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.1728545, y: 1.37, z: 0.5429915}
+  m_Center: {x: -0.004011334, y: 0.2692217, z: 0.00023205584}
+--- !u!114 &1348354412
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1348354406}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Tables and Chairs
+  points: 4
+  messages:
+  - Get off the table!
+  - People eat there!
 --- !u!1 &1375692271 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436331980238154, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2830,6 +4038,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 6510215561043054367, guid: 7040f92d8a0a55340b907ed9d4e802bc, type: 3}
+--- !u!114 &1375692276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1375692271}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Gazebo
+  points: 3
+  messages:
+  - Get away from the gazebo!
+  - People sit there!
+--- !u!65 &1375692277
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1375692271}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.7500932, y: 0.9469995, z: 1.5156251}
+  m_Center: {x: -0.00000062584877, y: 0.47349975, z: -0.00084394217}
 --- !u!1 &1400846690 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332544680481, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2899,6 +4137,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 961261987902277855, guid: 764a48fe90c4fdd40bb4affe548ad758, type: 3}
+--- !u!65 &1412597641
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1412597636}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.14, y: 0.8838768, z: 0.67}
+  m_Center: {x: -0.030222002, y: 0.43825245, z: 0.018095188}
+--- !u!114 &1412597642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1412597636}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Garbage
+  points: 3
+  messages:
+  - You're trash!
+  - Just like you, garbage!
+  - You both smell!
 --- !u!1 &1417307892
 GameObject:
   m_ObjectHideFlags: 0
@@ -3004,6 +4273,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -1223118508731240724, guid: dc8927409cc1e95428e8dc71e6ee23f1, type: 3}
+--- !u!65 &1445551793
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1445551788}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.062809, y: 1.37, z: 1.1734656}
+  m_Center: {x: 0.0042019486, y: 0.4110374, z: 0.0017822385}
+--- !u!114 &1445551794
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1445551788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Tables and Chairs
+  points: 4
+  messages:
+  - Get off the table!
+  - People eat there!
 --- !u!1 &1474781492 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332662202257, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3023,6 +4322,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -3165834369154522572, guid: 4f500abc50f1c194ca9d5da52c0afe4e, type: 3}
+--- !u!114 &1474781497
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1474781492}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Climbing Walls
+  points: 3
+  messages:
+  - You can't even climb!
+  - You don't rock!
+--- !u!65 &1474781498
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1474781492}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 4.51, y: 3.3424768, z: 1.3}
+  m_Center: {x: 0.000001490291, y: 1.6712384, z: 0.040386066}
 --- !u!1 &1512628333 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4441384981100892613, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3042,6 +4371,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 3142326948799308382, guid: 63cec9d0785956e48ad55b092f43b849, type: 3}
+--- !u!65 &1512628338
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1512628333}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 5.66, y: 0.6073794, z: 1.13}
+  m_Center: {x: 0.0022131205, y: 0.3036897, z: 0.0020355282}
+--- !u!114 &1512628339
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1512628333}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Seesaw
+  points: 4
+  messages:
+  - Come back down now!
+  - You're tiring me!
 --- !u!1 &1524061387 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436331817001076, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3061,6 +4420,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -3271869220735483612, guid: 24cef228ca507d347baa51b4e4840f51, type: 3}
+--- !u!114 &1524061392
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1524061387}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Park Fixtures
+  points: 4
+  messages:
+  - I won't let that slide!
+  - This is not play!
+--- !u!65 &1524061393
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1524061387}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 6.1879435, y: 2.6272435, z: 3.9149842}
+  m_Center: {x: 0.7014645, y: 1.3136218, z: 0.9900763}
 --- !u!1 &1526648572 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332072130969, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3130,6 +4519,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -6202791293847011338, guid: 94ad8dfe4fd1d3544b7ca1a2b4634ed7, type: 3}
+--- !u!65 &1552040834
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1552040829}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.6672025, y: 1.7565621, z: 0.52}
+  m_Center: {x: 0.0000003427267, y: -0.87828094, z: 0.11045173}
+--- !u!114 &1552040835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1552040829}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Swings
+  points: 3
+  messages:
+  - I don't swing that way!
+  - I don't get the swing of it!
 --- !u!1 &1639693783 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3480803371139611566, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3149,6 +4568,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -4245900357204101379, guid: 94ad8dfe4fd1d3544b7ca1a2b4634ed7, type: 3}
+--- !u!65 &1639693788
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1639693783}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.6672025, y: 1.7565621, z: 0.52}
+  m_Center: {x: 0.0000003427267, y: -0.87828094, z: 0.11045173}
+--- !u!114 &1639693789
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1639693783}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Swings
+  points: 3
+  messages:
+  - I don't swing that way!
+  - I don't get the swing of it!
 --- !u!1 &1643634284 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436333604924091, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3168,6 +4617,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -6038886059000559485, guid: 3267869c425cfa24da79ffd053d9e297, type: 3}
+--- !u!65 &1643634289
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1643634284}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 9.11, y: 5.9273767, z: 9.78}
+  m_Center: {x: -0.6375792, y: 2.9439206, z: -0.3123598}
+--- !u!114 &1643634290
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1643634284}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Cabin House
+  points: 4
+  messages:
+  - That's not your house!
+  - Someone lives there!
 --- !u!1 &1652441204 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436331978664765, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3287,6 +4766,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 641853694255187139, guid: 148a66f05139d0a438582879e6153664, type: 3}
+--- !u!65 &1672744930
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1672744925}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.8277785, y: 1.7953945, z: 0.87037784}
+  m_Center: {x: 0, y: 0.89769727, z: 0}
+--- !u!114 &1672744931
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1672744925}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Park Spinner
+  points: 3
+  messages:
+  - You're spinnin' me crazy!
+  - Stop it!
 --- !u!1 &1681256568 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4972213784569066192, guid: c8fab9b65f3071e40812733883e96b52, type: 3}
@@ -3374,6 +4883,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 1617545741242704690, guid: c3217ca24d3cc3c46a09aba14b11af43, type: 3}
+--- !u!65 &1756160159
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1756160154}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 2.32, y: 0.109677196, z: 1.26}
+  m_Center: {x: -0.0000038184226, y: -0.002945369, z: 0.0000000055879363}
+--- !u!114 &1756160160
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1756160154}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Garbage
+  points: 3
+  messages:
+  - You're trash!
+  - Just like you, garbage!
+  - You both smell!
 --- !u!1 &1796749048 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 650883929109230292, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3393,6 +4933,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 641853694255187139, guid: 148a66f05139d0a438582879e6153664, type: 3}
+--- !u!114 &1796749053
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1796749048}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Park Spinner
+  points: 3
+  messages:
+  - You're spinnin' me crazy!
+  - Stop it!
+--- !u!65 &1796749054
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1796749048}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.8277785, y: 1.7953945, z: 0.87037784}
+  m_Center: {x: 0, y: 0.89769727, z: 0}
 --- !u!1 &1838963249 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1079985042579302850, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3498,6 +5068,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -4835644335767428271, guid: 9dbc618787487c5478a881c041d80d57, type: 3}
+--- !u!65 &1850194697
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1850194692}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 2.9992728, y: 2.6004157, z: 1.3493057}
+  m_Center: {x: 0.046190202, y: 1.3002079, z: 0.002029419}
+--- !u!114 &1850194698
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1850194692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Park Fixture
+  points: 3
+  messages:
+  - This is for kids!
+  - Get away from the playthings!
 --- !u!1 &1862431411
 GameObject:
   m_ObjectHideFlags: 0
@@ -3565,6 +5165,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 4102600389465316648, guid: 7b2a1c47d3c6e15458abfe9dccf8d995, type: 3}
+--- !u!114 &1871551031
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1871551026}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Gazebo
+  points: 3
+  messages:
+  - Get away from the gazebo!
+  - People sit there!
+--- !u!65 &1871551032
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1871551026}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 4.1491566, y: 2.5686443, z: 3.715159}
+  m_Center: {x: 0.0018694401, y: 1.2843221, z: -0.0012093186}
 --- !u!4 &1883547854 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7715431879832912716, guid: 80176899373707b48b143249df3af666, type: 3}
@@ -3589,6 +5219,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 2653024691670490399, guid: e09eaa706bd949b488f32692866c9aee, type: 3}
+--- !u!114 &1883677554
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1883677549}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Park Fixtures
+  points: 4
+  messages:
+  - I won't let that slide!
+  - This is not play!
+--- !u!65 &1883677555
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1883677549}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 5.8119283, y: 2.626371, z: 1.9348338}
+  m_Center: {x: 0.4909367, y: 1.3131855, z: -0.000000622037}
 --- !u!1 &1905062145 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6328090624552822313, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3608,6 +5268,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 3363044551982072974, guid: dc7c853d79003f34d98394f5416d2f86, type: 3}
+--- !u!65 &1905062150
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1905062145}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 3.2065306, y: 2.2994313, z: 0.52}
+  m_Center: {x: 0, y: 1.1497157, z: 0}
+--- !u!114 &1905062151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1905062145}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Swings
+  points: 3
+  messages:
+  - I don't swing that way!
+  - I don't get the swing of it!
 --- !u!114 &1925028228 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5314726698601427573, guid: c8fab9b65f3071e40812733883e96b52, type: 3}
@@ -3736,6 +5426,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -4021576253696961882, guid: 148a66f05139d0a438582879e6153664, type: 3}
+--- !u!65 &1961319326
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1961319321}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 2.460874, y: 1.3110499, z: 2.5875158}
+  m_Center: {x: 0, y: 0.65552497, z: -0.000000059604645}
+--- !u!114 &1961319327
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1961319321}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Park Spinner
+  points: 3
+  messages:
+  - You're spinnin' me crazy!
+  - Stop it!
 --- !u!1 &1965009242 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436333592963448, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3755,6 +5475,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8092076868154972219, guid: d6783ebd8f4830b45b8143ca8dcd0a2e, type: 3}
+--- !u!65 &1965009247
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965009242}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.1728545, y: 1.37, z: 0.5429915}
+  m_Center: {x: -0.004007519, y: 0.2692217, z: 0.00023205584}
+--- !u!114 &1965009248
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965009242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Tables and Chairs
+  points: 4
+  messages:
+  - Get off the table!
+  - People eat there!
 --- !u!1 &1970482554
 GameObject:
   m_ObjectHideFlags: 0
@@ -3873,7 +5623,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7715431880253251258, guid: 80176899373707b48b143249df3af666, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.2425357
+      value: 0.24253568
       objectReference: {fileID: 0}
     - target: {fileID: 7715431880253251258, guid: 80176899373707b48b143249df3af666, type: 3}
       propertyPath: m_LocalRotation.y
@@ -3959,6 +5709,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -9315200423591398, guid: 94ad8dfe4fd1d3544b7ca1a2b4634ed7, type: 3}
+--- !u!65 &1995711067
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1995711062}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 3.4298635, y: 2.523556, z: 0.52}
+  m_Center: {x: -0.006563425, y: 1.261778, z: -0.00000047683716}
+--- !u!114 &1995711068
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1995711062}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Swings
+  points: 3
+  messages:
+  - I don't swing that way!
+  - I don't get the swing of it!
 --- !u!1 &2010995057 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332436040860, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3978,6 +5758,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8092076868154972219, guid: d6783ebd8f4830b45b8143ca8dcd0a2e, type: 3}
+--- !u!65 &2010995062
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2010995057}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.1728545, y: 1.37, z: 0.5429915}
+  m_Center: {x: -0.004007519, y: 0.2692217, z: 0.00023205584}
+--- !u!114 &2010995063
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2010995057}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Tables and Chairs
+  points: 4
+  messages:
+  - Get off the table!
+  - People eat there!
 --- !u!1 &2011237806 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332049989959, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -4205,6 +6015,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -1223118508731240724, guid: dc8927409cc1e95428e8dc71e6ee23f1, type: 3}
+--- !u!65 &2075704967
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2075704962}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.062809, y: 1.37, z: 1.1734656}
+  m_Center: {x: 0.0042019486, y: 0.4110374, z: 0.0017822385}
+--- !u!114 &2075704968
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2075704962}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Tables and Chairs
+  points: 4
+  messages:
+  - Get off the table!
+  - People eat there!
 --- !u!1 &2100787081 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436331723138441, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -4310,6 +6150,36 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8092076868154972219, guid: d6783ebd8f4830b45b8143ca8dcd0a2e, type: 3}
+--- !u!65 &2130733751
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2130733746}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.1728545, y: 1.37, z: 0.5429915}
+  m_Center: {x: -0.004011334, y: 0.2692217, z: 0.00023205584}
+--- !u!114 &2130733752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2130733746}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Tables and Chairs
+  points: 4
+  messages:
+  - Get off the table!
+  - People eat there!
 --- !u!1 &2141902560 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436333441302581, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -5425,3 +7295,38 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
+--- !u!1 &1079985043327898764 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1079985043552496376, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
+  m_PrefabInstance: {fileID: 1079985043327898763}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1079985043327898765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1079985043327898764}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Woodchips
+  points: 2
+  messages:
+  - No dogs allowed!
+  - This isn't a playground for you!
+--- !u!65 &1079985043327898766
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1079985043327898764}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.99999994, y: 3, z: 1}
+  m_Center: {x: -0.000000044703484, y: 0, z: 0}
