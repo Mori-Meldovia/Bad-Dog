@@ -13,6 +13,8 @@ public class FoodController : MonoBehaviour
     [SerializeField] private float hoverSpeed = 1.5f;
     [SerializeField] private float rotateSpeed = 0.04f;
 
+    [Header("Audio")]
+    [SerializeField] private AudioSource foodDisappearSound;
     private PoopMeterController poopController;
     private GameManager gameManager;
 
@@ -74,7 +76,8 @@ public class FoodController : MonoBehaviour
         {
             foodFinished = true;
             gameManager.RemoveFood();
-            Destroy(transform.gameObject);
+            foodDisappearSound.Play();
+            Destroy(transform.gameObject, 0.1f);
         }
 
         if (crumbs == null)
