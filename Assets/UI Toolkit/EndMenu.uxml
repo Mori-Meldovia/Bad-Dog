@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="MenuContainer" style="align-items: center; flex-grow: 1;">
+        <ui:VisualElement name="EndMainText" style="flex-grow: 1; width: 100%; align-items: center; justify-content: flex-end;">
+            <ui:Label text="Game Over!" display-tooltip-when-elided="true" name="GamePausedText" style="font-size: 100px; -unity-font: url(&apos;project://database/Assets/Fonts/FontdinerSwanky-Regular.ttf?fileID=12800000&amp;guid=74ee1d59c674f364096da1a31c45cac3&amp;type=3#FontdinerSwanky-Regular&apos;); -unity-font-definition: none;" />
+        </ui:VisualElement>
+        <ui:GroupBox name="Score">
+            <ui:Label text="Your Score: 0" display-tooltip-when-elided="true" name="ScoreText" style="-unity-font: url(&apos;project://database/Assets/Fonts/FontdinerSwanky-Regular.ttf?fileID=12800000&amp;guid=74ee1d59c674f364096da1a31c45cac3&amp;type=3#FontdinerSwanky-Regular&apos;); -unity-font-definition: none; font-size: 50px;" />
+        </ui:GroupBox>
+        <ui:VisualElement name="ButtonsContainer" style="height: 70%; width: 100%; align-items: center;">
+            <ui:Button text="To Main Menu" display-tooltip-when-elided="true" name="Restart" style="width: 479px; height: 75px; font-size: 50px; -unity-font: url(&apos;project://database/Assets/Fonts/FontdinerSwanky-Regular.ttf?fileID=12800000&amp;guid=74ee1d59c674f364096da1a31c45cac3&amp;type=3#FontdinerSwanky-Regular&apos;); -unity-font-definition: none; color: rgba(31, 31, 31, 255); -unity-text-outline-color: rgba(166, 166, 166, 255); -unity-text-outline-width: 1px; background-color: rgba(255, 215, 88, 255);" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

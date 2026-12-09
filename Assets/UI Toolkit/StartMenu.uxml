@@ -1,14 +1,18 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
-    <ui:VisualElement name="Title" style="height: 50%; align-items: center; justify-content: flex-end;">
-        <ui:Label text="BAD DOG" display-tooltip-when-elided="true" name="TitleText" enable-rich-text="true" style="font-size: 150px; color: rgb(0, 0, 0); left: 1px; position: absolute; top: 1px; -unity-font: url(&apos;project://database/Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Medium.ttf?fileID=12800000&amp;guid=a51a3aebb43ac044989270407476b208&amp;type=3#Roboto-Medium&apos;);" />
+    <ui:VisualElement name="Image" style="position: absolute; width: 100%; height: 100%; background-image: url(&apos;project://database/Assets/UI%20Toolkit/Group%201.png?fileID=2800000&amp;guid=30bd643c984b30849a941ab022352a1a&amp;type=3#Group 1&apos;);" />
+    <ui:VisualElement name="Title" style="height: 25%; align-items: flex-start; justify-content: flex-end;">
+        <ui:Label text="BAD DOG" display-tooltip-when-elided="true" name="TitleText" enable-rich-text="true" style="font-size: 100%; color: rgb(255, 255, 255); left: 40px; position: relative; top: auto; -unity-font: url(&apos;project://database/Assets/Fonts/FontdinerSwanky-Regular.ttf?fileID=12800000&amp;guid=74ee1d59c674f364096da1a31c45cac3&amp;type=3#FontdinerSwanky-Regular&apos;); -unity-font-definition: none; -unity-text-outline-color: rgb(152, 150, 150); -unity-text-outline-width: 1px; align-items: auto; justify-content: flex-start; height: auto;" />
     </ui:VisualElement>
-    <ui:VisualElement name="Credits">
-        <ui:Label text="Created by:&#10;Ava, Hanning, Tris, Yoni" display-tooltip-when-elided="true" name="CreditsText" style="color: rgb(0, 0, 0); font-size: 25px; margin-left: 50px;" />
+    <ui:VisualElement name="Subtitle" style="height: 20%; align-items: flex-start; justify-content: flex-end;">
+        <ui:Label text="(The Sh*t List)" display-tooltip-when-elided="true" name="TitleText2" enable-rich-text="true" style="font-size: 50px; color: rgb(255, 255, 255); left: 72px; position: relative; top: 0; -unity-font: url(&apos;project://database/Assets/Fonts/FontdinerSwanky-Regular.ttf?fileID=12800000&amp;guid=74ee1d59c674f364096da1a31c45cac3&amp;type=3#FontdinerSwanky-Regular&apos;); -unity-font-definition: none; -unity-text-outline-color: rgb(118, 118, 118); -unity-text-outline-width: 1px;" />
     </ui:VisualElement>
-    <ui:VisualElement name="BestScore" style="height: 20%; align-items: center;">
-        <ui:Label text="Best Score: 0" display-tooltip-when-elided="true" name="BestScoreText" enable-rich-text="true" style="font-size: 70px; color: rgb(0, 0, 0);" />
+    <ui:VisualElement name="Start" style="height: 15%; align-items: flex-start; -unity-font: url(&apos;project://database/Assets/Fonts/FontdinerSwanky-Regular.ttf?fileID=12800000&amp;guid=74ee1d59c674f364096da1a31c45cac3&amp;type=3#FontdinerSwanky-Regular&apos;); -unity-font-definition: none;">
+        <ui:Button text="Click to Start" display-tooltip-when-elided="true" name="StartButton" style="width: auto; height: auto; font-size: 30px; -unity-text-outline-color: rgb(0, 0, 0); background-color: rgb(255, 215, 56); border-top-left-radius: 10px; border-bottom-left-radius: 10px; border-top-right-radius: 10px; border-bottom-right-radius: 10px; color: rgb(0, 0, 0); -unity-text-outline-width: 1px; left: 15%; border-left-color: rgba(255, 255, 255, 0); border-right-color: rgba(255, 255, 255, 0); border-top-color: rgba(255, 255, 255, 0); border-bottom-color: rgba(255, 255, 255, 0); top: auto;" />
     </ui:VisualElement>
-    <ui:VisualElement name="Start" style="height: 20%; align-items: center;">
-        <ui:Button text="Click to Start" display-tooltip-when-elided="true" name="StartButton" style="width: 30%; height: 50%; font-size: 50px;" />
+    <ui:VisualElement name="BestScore" style="height: 20%; align-items: flex-start; font-size: 40px;">
+        <ui:Label text="Best Score: 0" display-tooltip-when-elided="true" name="BestScoreText" enable-rich-text="true" style="font-size: 60px; color: rgb(255, 215, 56); -unity-font: url(&apos;project://database/Assets/Fonts/FontdinerSwanky-Regular.ttf?fileID=12800000&amp;guid=74ee1d59c674f364096da1a31c45cac3&amp;type=3#FontdinerSwanky-Regular&apos;); -unity-font-definition: none; -unity-text-outline-color: rgb(123, 103, 0); -unity-text-outline-width: 1px; left: 40px;" />
+    </ui:VisualElement>
+    <ui:VisualElement name="Credits" style="color: rgb(255, 255, 255);">
+        <ui:Label text="Created by:&#10;Ava Czarnecki, Hanning Lu, Triston Wong, Yonatan Catran" display-tooltip-when-elided="true" name="CreditsText" style="color: rgb(255, 255, 255); font-size: 30px; margin-left: 50px; -unity-font: url(&apos;project://database/Assets/Fonts/FontdinerSwanky-Regular.ttf?fileID=12800000&amp;guid=74ee1d59c674f364096da1a31c45cac3&amp;type=3#FontdinerSwanky-Regular&apos;); -unity-font-definition: none; -unity-text-outline-width: 1px; -unity-text-outline-color: rgb(171, 171, 171); left: -20px;" />
     </ui:VisualElement>
 </ui:UXML>

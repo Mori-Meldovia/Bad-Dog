@@ -1,8 +1,8 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <ui:VisualElement name="Info" style="height: 10%; flex-direction: row; align-items: stretch; justify-content: center;">
         <ui:VisualElement name="Score" style="width: 10%; left: 3%; position: absolute; height: 100%; top: 30%; align-items: center; justify-content: center;">
-            <ui:Label text="Score: 0" display-tooltip-when-elided="true" name="ScoreText" style="flex-grow: 1; align-items: center; font-size: 50px; justify-content: center; -unity-text-align: upper-center; top: 40%;" />
-            <ui:Label text="Best Score: 0" display-tooltip-when-elided="true" name="BestScoreText" style="flex-grow: 1; align-items: center; font-size: 50px; justify-content: center; -unity-text-align: upper-center; top: 40%; margin-top: 10%; margin-left: 10%;" />
+            <ui:Label text="Score: 0" display-tooltip-when-elided="true" name="ScoreText" style="flex-grow: 1; align-items: center; font-size: 50px; justify-content: center; -unity-text-align: upper-left; top: 40%;" />
+            <ui:Label text="Best Score: 0" display-tooltip-when-elided="true" name="BestScoreText" style="flex-grow: 1; align-items: center; font-size: 50px; justify-content: center; -unity-text-align: upper-left; top: 40%; margin-top: 10%; margin-left: 10%;" />
         </ui:VisualElement>
         <ui:VisualElement name="Time" style="width: 25%; top: auto; align-items: center;">
             <ui:Label text="Time Elapsed" display-tooltip-when-elided="true" name="TimeText" style="top: 30%; font-size: 50px;" />
