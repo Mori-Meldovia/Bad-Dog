@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.44657844, g: 0.49641258, b: 0.57481694, a: 1}
+  m_IndirectSpecularColor: {r: 0.44657898, g: 0.4964133, b: 0.5748178, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -1509,7 +1509,7 @@ MonoBehaviour:
     ModeOverride: 0
     LensShift: {x: 0, y: 0}
     GateFit: 2
-    m_SensorSize: {x: 2.1576705, y: 1}
+    m_SensorSize: {x: 1.7777778, y: 1}
   m_Transitions:
     m_BlendHint: 0
     m_InheritPosition: 0
@@ -1525,7 +1525,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 674672298}
-  m_LocalRotation: {x: 0.24253568, y: 0, z: 0, w: 0.9701425}
+  m_LocalRotation: {x: 0.2425357, y: 0, z: 0, w: 0.9701425}
   m_LocalPosition: {x: 0, y: 8.854, z: -1.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -2403,9 +2403,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   foodSpawnInterval: 1
+  maxFoodSpawned: 50
+  initialFoodAmount: 30
   timeElapsed: 0
   gameRunning: 0
   gamePaused: 0
+  currentFoodCount: 0
 --- !u!1 &1230102219 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332515021926, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3960,7 +3963,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7715431880253251258, guid: 80176899373707b48b143249df3af666, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.24253568
+      value: 0.2425357
       objectReference: {fileID: 0}
     - target: {fileID: 7715431880253251258, guid: 80176899373707b48b143249df3af666, type: 3}
       propertyPath: m_LocalRotation.y

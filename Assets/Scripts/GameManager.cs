@@ -8,6 +8,10 @@ public class GameManager : MonoBehaviour
 {
     [Header("Food Spawning")]
     [SerializeField] private float foodSpawnInterval = 3f;
+    [Tooltip("food will respawn if total goes below this number")]
+    [SerializeField] private int maxFoodSpawned;
+    [Tooltip("this number of food will spawn at the beginning of the game")]
+    [SerializeField] private int initialFoodAmount;
 
     public float timeElapsed;
     public bool gameRunning;
@@ -16,12 +20,16 @@ public class GameManager : MonoBehaviour
     private FoodManager foodManager;
     private UIManager uiManager;
     private PoopMeterController poopMeterController;
+    
+    // Food Spawning
     private bool foodSpawning = true;
+    public int currentFoodCount;
     // Start is called before the first frame update
     void Start()
     {
         gameRunning = false;
         gamePaused = false;
+        foodSpawning = false;
         Time.timeScale = 0f;
         foodManager = GameObject.FindGameObjectWithTag("FoodManager").GetComponent<FoodManager>();
         uiManager = GameObject.FindGameObjectWithTag("UIManager").GetComponent<UIManager>();
@@ -42,6 +50,15 @@ public class GameManager : MonoBehaviour
                 ResumeGame();
             }
         }
+
+        if (currentFoodCount < maxFoodSpawned)
+        {
+            foodSpawning = true;
+        }
+        else
+        {
+            foodSpawning = false;
+        }
     }
     public void StartGame()
     {
@@ -53,12 +70,18 @@ public class GameManager : MonoBehaviour
         }
 
         gameRunning = true;
+        gamePaused = false;
+        foodSpawning = false;
         Time.timeScale = 1f;
+        uiManager.setTime(0);
         // Make sure no loops from a previous round are still alive
         StopAllCoroutines();
-        uiManager.setTime(timeElapsed);
         StartCoroutine(SpawnFood());
         StartCoroutine(IncrementTime());
+        
+        foodManager.SpawnFood(initialFoodAmount);
+        currentFoodCount = initialFoodAmount;
+        
         uiManager.showStartMenu(false);
         uiManager.showStatsUI(true);
     }
@@ -68,6 +91,7 @@ public class GameManager : MonoBehaviour
         gamePaused = true;
         uiManager.showPauseMenu(true);
         gameRunning = false;
+        foodSpawning = false;
         Time.timeScale = 0f;
     }
 
@@ -105,6 +129,8 @@ public class GameManager : MonoBehaviour
             Destroy(food);
         }
 
+        currentFoodCount = 0;
+
         foreach (GameObject poop in poops)
         {
             Destroy(poop);
@@ -140,13 +166,15 @@ public class GameManager : MonoBehaviour
 
     IEnumerator SpawnFood()
     {
-        // Don't check gameRunning here: PauseGame sets it false, which would end this
-        // loop for good. While paused, WaitForSeconds just waits (timeScale is 0), and
         // EndGame/RestartGame stop this coroutine with StopAllCoroutines.
-        while (foodSpawning)
+        while (true)
         {
-            foodManager.SpawnFood();
             yield return new WaitForSeconds(foodSpawnInterval);
+            if (foodSpawning)
+            {
+                currentFoodCount += 1;
+                foodManager.SpawnFood();
+            }
         }
     }
 
@@ -158,5 +186,10 @@ public class GameManager : MonoBehaviour
             timeElapsed += 1;
             uiManager.setTime(timeElapsed);
         }
+    }
+
+    public void RemoveFood()
+    {
+        currentFoodCount -= 1;
     }
 }

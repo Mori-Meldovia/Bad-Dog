@@ -40,6 +40,14 @@ public class FoodManager : MonoBehaviour
         Instantiate(randomFood, hoverSpawn, Quaternion.identity);
     }
 
+    public void SpawnFood(int amount)
+    {
+        for (int i=0; i<amount; i++)
+        {
+            SpawnFood();
+        }
+    }
+
     private Vector3 GetRandomPosition()
     {
         if (terrain)

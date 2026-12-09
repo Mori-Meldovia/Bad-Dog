@@ -14,6 +14,7 @@ public class FoodController : MonoBehaviour
     [SerializeField] private float rotateSpeed = 0.04f;
 
     private PoopMeterController poopController;
+    private GameManager gameManager;
 
     private float startTime;
     private float initialY;
@@ -26,6 +27,7 @@ public class FoodController : MonoBehaviour
     private void Start()
     {
         poopController = FindObjectOfType<PoopMeterController>();
+        gameManager = FindObjectOfType<GameManager>();
         crumbs = Instantiate(crumbsEffect, transform.position, Quaternion.identity);
 
         if (poopController == null)
@@ -42,17 +44,6 @@ public class FoodController : MonoBehaviour
 
     private void Update()
     {
-        // Destroy the food after all of it has been eaten.
-        if (foodAmount <= 0f && !foodFinished)
-        {
-            foodFinished = true;
-
-            Debug.Log("Food completely eaten!");
-
-            Destroy(gameObject);
-            return;
-        }
-
         // Hover and rotate while the dog is not eating.
         if (!eating)
         {
@@ -82,7 +73,9 @@ public class FoodController : MonoBehaviour
     {
         if (amount <= 0f || foodAmount <= 0f)
         {
-            return;
+            foodFinished = true;
+            gameManager.RemoveFood();
+            Destroy(transform.gameObject);
         }
 
         // Only count the amount of food that actually remains.

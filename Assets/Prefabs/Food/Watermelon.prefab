@@ -108,7 +108,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   foodAmount: 6
-  crumbsEffect: {fileID: 0}
+  crumbsEffect: {fileID: 3016699576018675018, guid: e8b1ee7859d788440a558d30318aefc6, type: 3}
   hoverAmplitude: 0.02
   hoverSpeed: 1.5
   rotateSpeed: 0.04
