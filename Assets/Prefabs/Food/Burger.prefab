@@ -75,6 +75,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Burger
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 06e53aad7ffda4f4ba1a464612ac5a67, type: 3}
+      propertyPath: m_TagString
+      value: Food
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 06e53aad7ffda4f4ba1a464612ac5a67, type: 3}
 --- !u!1 &6936942613451413660 stripped

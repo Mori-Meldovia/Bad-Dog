@@ -10,21 +10,19 @@ public class GameManager : MonoBehaviour
 
     public float timeElapsed;
     public bool gameRunning;
+    public bool gamePaused;
 
     private FoodManager foodManager;
     private UIManager uiManager;
-    private GameObject pauseMenu;
     private bool foodSpawning = true;
     // Start is called before the first frame update
     void Start()
     {
-        gameRunning = true;
+        gameRunning = false;
+        gamePaused = false;
+        Time.timeScale = 0f;
         foodManager = GameObject.FindGameObjectWithTag("FoodManager").GetComponent<FoodManager>();
         uiManager = GameObject.FindGameObjectWithTag("UIManager").GetComponent<UIManager>();
-        pauseMenu = GameObject.FindGameObjectWithTag("PauseMenu");
-        pauseMenu.SetActive(false);
-        StartCoroutine(SpawnFood());
-        StartCoroutine(IncrementTime());
     }
 
     // Update is called once per frame
@@ -32,33 +30,75 @@ public class GameManager : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.Escape))
         {
-            if (gameRunning)
+            if (gameRunning && !gamePaused)
             {
                 PauseGame();
             }
-            else
+            else if (gameRunning && gamePaused)
             {
                 ResumeGame();
             }
         }
     }
+    public void StartGame()
+    {
+        gameRunning = true;
+        Time.timeScale = 1f;
+        StartCoroutine(SpawnFood());
+        StartCoroutine(IncrementTime());
+        uiManager.showStartMenu(false);
+        uiManager.showStatsUI(true);
+    }
 
     public void PauseGame()
     {
-        pauseMenu.SetActive(true);
+        gamePaused = true;
+        uiManager.showPauseMenu(true);
         gameRunning = false;
+        // Freezes physics, animations, Time.deltaTime and WaitForSeconds
+        Time.timeScale = 0f;
     }
 
     public void ResumeGame()
     {
-        pauseMenu.SetActive(false);
+        gamePaused = false;
+        uiManager.showPauseMenu(false);
         gameRunning = true;
+        Time.timeScale = 1f;
         Debug.Log("Resume Pressed");
+    }
+
+    public void RestartGame()
+    {
+        uiManager.showPauseMenu(false);
+        uiManager.showStatsUI(false);
+        uiManager.showStartMenu(true);
+        Time.timeScale = 0f;
+        gameRunning = false;
+        gamePaused = false;
+
+        timeElapsed = 0;
+        uiManager.setScore(0);
+        uiManager.setPoopMeter(0f);
+
+        GameObject[] foods = GameObject.FindGameObjectsWithTag("Food");
+        GameObject[] poops = GameObject.FindGameObjectsWithTag("Poop");
+        foreach (GameObject food in foods)
+        {
+            Destroy(food);
+        }
+
+        foreach (GameObject poop in poops)
+        {
+            Destroy(poop);
+        }
     }
 
     IEnumerator SpawnFood()
     {
-        while  (gameRunning && foodSpawning)
+        // WaitForSeconds stops counting while timeScale is 0, so these loops
+        // just wait out the pause instead of exiting
+        while (foodSpawning)
         {
             foodManager.SpawnFood(); 
             yield return new WaitForSeconds(foodSpawnInterval);
@@ -67,7 +107,7 @@ public class GameManager : MonoBehaviour
 
     IEnumerator IncrementTime()
     {
-        while (gameRunning)
+        while (true)
         {
             yield return new WaitForSeconds(1f);
             timeElapsed += 1;
