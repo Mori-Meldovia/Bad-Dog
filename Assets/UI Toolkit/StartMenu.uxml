@@ -1,14 +1,14 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <ui:VisualElement name="Title" style="height: 50%; align-items: center; justify-content: flex-end;">
-        <ui:Label text="BAD DOG" display-tooltip-when-elided="true" name="TitleText" enable-rich-text="true" style="font-size: 150px; color: rgb(0, 0, 0);" />
+        <ui:Label text="BAD DOG" display-tooltip-when-elided="true" name="TitleText" enable-rich-text="true" style="font-size: 150px; color: rgb(0, 0, 0); left: 1px; position: absolute; top: 1px; -unity-font: url(&apos;project://database/Packages/com.unity.searcher/Editor/Resources/FlatSkin/Font/Roboto-Medium.ttf?fileID=12800000&amp;guid=a51a3aebb43ac044989270407476b208&amp;type=3#Roboto-Medium&apos;);" />
+    </ui:VisualElement>
+    <ui:VisualElement name="Credits">
+        <ui:Label text="Created by:&#10;Ava, Hanning, Tris, Yoni" display-tooltip-when-elided="true" name="CreditsText" style="color: rgb(0, 0, 0); font-size: 25px; margin-left: 50px;" />
     </ui:VisualElement>
     <ui:VisualElement name="BestScore" style="height: 20%; align-items: center;">
         <ui:Label text="Best Score: 0" display-tooltip-when-elided="true" name="BestScoreText" enable-rich-text="true" style="font-size: 70px; color: rgb(0, 0, 0);" />
     </ui:VisualElement>
     <ui:VisualElement name="Start" style="height: 20%; align-items: center;">
         <ui:Button text="Click to Start" display-tooltip-when-elided="true" name="StartButton" style="width: 30%; height: 50%; font-size: 50px;" />
-    </ui:VisualElement>
-    <ui:VisualElement name="Credits">
-        <ui:Label text="Created by: Ava, Hanning, Tris, Yoni" display-tooltip-when-elided="true" name="CreditsText" style="color: rgb(0, 0, 0); font-size: 50px; margin-left: 50px;" />
     </ui:VisualElement>
 </ui:UXML>
