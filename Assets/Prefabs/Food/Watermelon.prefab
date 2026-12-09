@@ -12,16 +12,28 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8efcb3f20e476fb499c4c3e26bc05145, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8efcb3f20e476fb499c4c3e26bc05145, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8efcb3f20e476fb499c4c3e26bc05145, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8efcb3f20e476fb499c4c3e26bc05145, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0
+      value: 1.688984
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8efcb3f20e476fb499c4c3e26bc05145, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 7.921633
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8efcb3f20e476fb499c4c3e26bc05145, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: -0.20667136
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8efcb3f20e476fb499c4c3e26bc05145, type: 3}
       propertyPath: m_LocalRotation.w
@@ -74,8 +86,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ebee33f130d456489e2742883a6a8c5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  poopValue: 3
-  foodAmount: 10
+  foodAmount: 6
   hoverAmplitude: 0.02
   hoverSpeed: 1.5
   rotateSpeed: 0.04
+--- !u!135 &1923724351
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2438219044263745189}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.100231916
+  m_Center: {x: 0.00032139942, y: 0, z: 0}

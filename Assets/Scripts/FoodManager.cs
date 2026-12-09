@@ -42,9 +42,20 @@ public class FoodManager : MonoBehaviour
 
     private Vector3 GetRandomPosition()
     {
-        float randomX = Random.Range(_terrainPosition.x, _terrainPosition.x + _terrainSize.x);
-        float randomZ = Random.Range(_terrainPosition.z, _terrainPosition.z + _terrainSize.z);
-        float randomY = terrain.SampleHeight(new Vector3(randomX, 0f, randomZ)) + _terrainPosition.y;
-        return new Vector3(randomX, randomY, randomZ);
+        if (terrain)
+        {
+            float randomX = Random.Range(_terrainPosition.x, _terrainPosition.x + _terrainSize.x);
+            float randomZ = Random.Range(_terrainPosition.z, _terrainPosition.z + _terrainSize.z);
+            float randomY = terrain.SampleHeight(new Vector3(randomX, 0f, randomZ)) + _terrainPosition.y;
+            return new Vector3(randomX, randomY, randomZ);
+        }
+        else
+        {
+            // For testing purposes before terrain is installed
+            float randomX = Random.Range(-10f, 10f);
+            float randomZ = Random.Range(-10f, 10f);
+            float randomY = 0f;
+            return new Vector3(randomX, randomY, randomZ);
+        }
     }
 }

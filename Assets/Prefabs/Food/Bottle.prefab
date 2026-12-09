@@ -12,16 +12,28 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 10d48a841ba47e545a0ceb1654c1256d, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 10d48a841ba47e545a0ceb1654c1256d, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 10d48a841ba47e545a0ceb1654c1256d, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 10d48a841ba47e545a0ceb1654c1256d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0
+      value: 0.5788788
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 10d48a841ba47e545a0ceb1654c1256d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 7.730283
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 10d48a841ba47e545a0ceb1654c1256d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: -0.20993352
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 10d48a841ba47e545a0ceb1654c1256d, type: 3}
       propertyPath: m_LocalRotation.w
@@ -70,6 +82,20 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 10d48a841ba47e545a0ceb1654c1256d, type: 3}
   m_PrefabInstance: {fileID: 6809863246022501766}
   m_PrefabAsset: {fileID: 0}
+--- !u!136 &1397568038
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5926762789768386775}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_Enabled: 1
+  m_Radius: 0.05
+  m_Height: 0.2
+  m_Direction: 1
+  m_Center: {x: 0, y: 0.1, z: 0}
 --- !u!114 &214712665383188517
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -82,8 +108,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ebee33f130d456489e2742883a6a8c5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  poopValue: 1
-  foodAmount: 10
+  foodAmount: 5
   hoverAmplitude: 0.02
   hoverSpeed: 1.5
   rotateSpeed: 0.04

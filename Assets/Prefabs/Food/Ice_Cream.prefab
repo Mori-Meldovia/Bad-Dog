@@ -12,16 +12,28 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f07d596f78a95d64194f632410c99eb8, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f07d596f78a95d64194f632410c99eb8, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f07d596f78a95d64194f632410c99eb8, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f07d596f78a95d64194f632410c99eb8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0
+      value: 0.76118475
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f07d596f78a95d64194f632410c99eb8, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 7.7300105
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f07d596f78a95d64194f632410c99eb8, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: -0.06191063
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: f07d596f78a95d64194f632410c99eb8, type: 3}
       propertyPath: m_LocalRotation.w
@@ -74,8 +86,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ebee33f130d456489e2742883a6a8c5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  poopValue: 6
-  foodAmount: 10
+  foodAmount: 6
   hoverAmplitude: 0.02
   hoverSpeed: 1.5
   rotateSpeed: 0.04
+--- !u!136 &760981538
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4007667469557677227}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_Enabled: 1
+  m_Radius: 0.04
+  m_Height: 0.16176148
+  m_Direction: 1
+  m_Center: {x: -0.00016901828, y: 0.08107989, z: 0.00032670796}

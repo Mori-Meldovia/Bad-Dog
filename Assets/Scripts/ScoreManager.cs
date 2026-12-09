@@ -16,16 +16,20 @@ public class ScoreManager : MonoBehaviour
     // Fires whenever the current score or high score changes
     public event Action<int, int> OnScoreChanged;
     
+    private UIManager uiManager;
+    
     void Awake()
     {
         Instance = this;
         highScore = PlayerPrefs.GetInt(HighScoreKey, 0);
         currentScore = 0;
+        uiManager = GameObject.FindGameObjectWithTag("UIManager").GetComponent<UIManager>();
     }
 
     public void addPoints(int amount)
     {
         currentScore += amount;
+        uiManager.setScore(currentScore);
         OnScoreChanged?.Invoke(currentScore, highScore);
     }
     
