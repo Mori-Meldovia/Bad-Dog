@@ -11,7 +11,8 @@ public class FoodController : MonoBehaviour
     [Header("Food Hover")]
     [SerializeField] private float hoverAmplitude = 0.04f;
     [SerializeField] private float hoverSpeed = 2.5f;
-    [SerializeField] private float rotateSpeed = 0.04f;
+    [Tooltip("Degrees per second")]
+    [SerializeField] private float rotateSpeed = 20f;
 
     [Header("Spawn Drop")]
     [SerializeField] private float dropHeight = 0.3f;
@@ -82,7 +83,7 @@ public class FoodController : MonoBehaviour
 
             transform.Rotate(
                 Vector3.up,
-                rotateSpeed
+                rotateSpeed * Time.deltaTime
             );
             return;
         }
@@ -102,7 +103,7 @@ public class FoodController : MonoBehaviour
 
             transform.Rotate(
                 Vector3.up,
-                rotateSpeed
+                rotateSpeed * Time.deltaTime
             );
         }
     }

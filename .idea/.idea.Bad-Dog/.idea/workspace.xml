@@ -10,23 +10,7 @@
     <configurations />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1c331a75-f80e-450b-ba70-e639801711b7" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Bad-Dog/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Bad-Dog/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Bottle.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Bottle.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Burger.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Burger.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Cake.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Cake.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Chips.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Chips.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/CrumbParticles.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/CrumbParticles.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Donut.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Donut.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Ice_Cream.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Ice_Cream.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Sandwich.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Sandwich.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Shrimp.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Shrimp.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Snack_Bar.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Snack_Bar.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Food/Watermelon.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Food/Watermelon.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Main Scene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Main Scene.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/FoodController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/FoodController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/FoodManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/FoodManager.cs" afterDir="false" />
-    </list>
+    <list default="true" id="1c331a75-f80e-450b-ba70-e639801711b7" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />

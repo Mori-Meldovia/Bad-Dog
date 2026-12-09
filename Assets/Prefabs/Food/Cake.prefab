@@ -204,7 +204,7 @@ MonoBehaviour:
   crumbsEffect: {fileID: 3016699576018675018, guid: e8b1ee7859d788440a558d30318aefc6, type: 3}
   hoverAmplitude: 0.04
   hoverSpeed: 2.5
-  rotateSpeed: 0.04
+  rotateSpeed: 20
   dropHeight: 3
   dropGravity: 15
   foodDisappearSound: {fileID: 3658195149181601165}
