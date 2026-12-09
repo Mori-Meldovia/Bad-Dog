@@ -39,8 +39,9 @@ public class DogController : MonoBehaviour
     [SerializeField, Range(0f, 1f)]
     private float goldenPoopChance = 0.1f;
 
-    [SerializeField] private Vector3 poopRotationOffset =
-        new Vector3(90f, 0f, 0f);
+    [SerializeField]
+    private Vector3 poopRotationOffset =
+        new Vector3(0f, 0f, 0f);
 
     [SerializeField] private float poopSpawnDelay = 0.6f;
 
