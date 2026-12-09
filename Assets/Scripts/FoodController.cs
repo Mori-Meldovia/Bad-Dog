@@ -22,13 +22,12 @@ public class FoodController : MonoBehaviour
     private bool eating;
     private bool foodFinished;
 
-    private ParticleSystem crumbs;
+    private ParticleSystem crumbs = null;
 
     private void Start()
     {
         poopController = FindObjectOfType<PoopMeterController>();
         gameManager = FindObjectOfType<GameManager>();
-        crumbs = Instantiate(crumbsEffect, transform.position, Quaternion.identity);
 
         if (poopController == null)
         {
@@ -78,6 +77,11 @@ public class FoodController : MonoBehaviour
             Destroy(transform.gameObject);
         }
 
+        if (crumbs == null)
+        {
+            crumbs = Instantiate(crumbsEffect, transform.position, Quaternion.identity);
+        }
+
         // Only count the amount of food that actually remains.
         float amountEaten = Mathf.Min(amount, foodAmount);
 
@@ -86,10 +90,7 @@ public class FoodController : MonoBehaviour
         crumbs.Play();
 
         // Add the actual food eaten to the poop meter.
-        if (poopController != null)
-        {
-            poopController.incrementMeter(amountEaten);
-        }
+        poopController.incrementMeter(amountEaten);
 
         Debug.Log("Food eaten: " + amountEaten);
         Debug.Log("Food remaining: " + foodAmount);

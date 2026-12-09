@@ -2540,7 +2540,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   poopMeterValue: 0
-  maxPoopMeterValue: 50
+  maxPoopMeterValue: 20
 --- !u!1 &1265503646 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436333116670166, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
