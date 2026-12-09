@@ -63,6 +63,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 2af336a242294ee438b9b3aced879173, type: 3}
+      propertyPath: m_ProbeAnchor
+      value: 
+      objectReference: {fileID: 3016699576018675017, guid: e8b1ee7859d788440a558d30318aefc6, type: 3}
     - target: {fileID: 919132149155446097, guid: 2af336a242294ee438b9b3aced879173, type: 3}
       propertyPath: m_Name
       value: Snack_Bar
@@ -104,6 +108,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   foodAmount: 3
+  crumbsEffect: {fileID: 0}
   hoverAmplitude: 0.02
   hoverSpeed: 1.5
   rotateSpeed: 0.04

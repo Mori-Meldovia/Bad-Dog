@@ -38,4 +38,10 @@ public class PoopMeterController : MonoBehaviour
         float percentage = poopMeterValue / maxPoopMeterValue * 100f;
         uiManager.setPoopMeter(percentage);
     }
+
+    public void ResetMeter()
+    {
+        poopMeterValue = 0f;
+        uiManager.setPoopMeter(0f);
+    }
 }

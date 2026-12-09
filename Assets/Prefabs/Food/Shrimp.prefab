@@ -63,6 +63,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: a099500afd6e6bf4996c6a527fd82050, type: 3}
+      propertyPath: m_ProbeAnchor
+      value: 
+      objectReference: {fileID: 3016699576018675017, guid: e8b1ee7859d788440a558d30318aefc6, type: 3}
     - target: {fileID: 919132149155446097, guid: a099500afd6e6bf4996c6a527fd82050, type: 3}
       propertyPath: m_Name
       value: Shrimp
@@ -104,6 +108,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   foodAmount: 2
+  crumbsEffect: {fileID: 3016699576018675018, guid: e8b1ee7859d788440a558d30318aefc6, type: 3}
   hoverAmplitude: 0.02
   hoverSpeed: 1.5
   rotateSpeed: 0.04

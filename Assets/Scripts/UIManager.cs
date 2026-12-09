@@ -26,6 +26,7 @@ public class UIManager : MonoBehaviour
     private Label bestScoreGameText;
     private Button startMenuButton;
     private Button endMenuButton;
+    private Label endMenuScoreText;
 
     // Start is called before the first frame update
     void Start()
@@ -46,6 +47,7 @@ public class UIManager : MonoBehaviour
         startMenuButton.clicked += gameManager.StartGame;
 
         endMenuButton = endMenuDocument.rootVisualElement.Q<Button>("Restart");
+        endMenuScoreText = endMenuDocument.rootVisualElement.Q<Label>("ScoreText");
         endMenuButton.clicked += gameManager.RestartGame;
 
         showPauseMenu(false);
@@ -103,6 +105,7 @@ public class UIManager : MonoBehaviour
     public void setScore(int amount)
     {
         score.text = "Score: " + amount;
+        endMenuScoreText.text = "Your Score: " + amount;
     }
 
     public void setTime(float elapsedTime)

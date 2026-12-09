@@ -15,6 +15,7 @@ public class GameManager : MonoBehaviour
 
     private FoodManager foodManager;
     private UIManager uiManager;
+    private PoopMeterController poopMeterController;
     private bool foodSpawning = true;
     // Start is called before the first frame update
     void Start()
@@ -24,6 +25,7 @@ public class GameManager : MonoBehaviour
         Time.timeScale = 0f;
         foodManager = GameObject.FindGameObjectWithTag("FoodManager").GetComponent<FoodManager>();
         uiManager = GameObject.FindGameObjectWithTag("UIManager").GetComponent<UIManager>();
+        poopMeterController = GameObject.FindGameObjectWithTag("PoopMeter").GetComponent<PoopMeterController>();
     }
 
     // Update is called once per frame
@@ -94,7 +96,7 @@ public class GameManager : MonoBehaviour
         uiManager.setTime(0);
         // Resets the stored score too, not just the label
         ScoreManager.Instance.resetScore();
-        uiManager.setPoopMeter(0f);
+        poopMeterController.ResetMeter();
 
         GameObject[] foods = GameObject.FindGameObjectsWithTag("Food");
         GameObject[] poops = GameObject.FindGameObjectsWithTag("Poop");
@@ -107,11 +109,41 @@ public class GameManager : MonoBehaviour
         {
             Destroy(poop);
         }
+        OwnerController owner = GameObject.FindGameObjectWithTag("Owner").GetComponent<OwnerController>();
+        if (owner != null)
+        {
+            Debug.Log("Owner Controller Found and Restarted");
+        }
+        owner.Restart();
+        DogController dog = GameObject.FindGameObjectWithTag("Player").GetComponent<DogController>();
+        dog.Restart();
+    }
+
+    public void EndGame()
+    {
+        // The swipe event can fire more than once; only end a round that's actually running
+        if (!gameRunning)
+        {
+            return;
+        }
+
+        StopAllCoroutines();
+        // Saves the best score to disk
+        ScoreManager.Instance.endRound();
+        Time.timeScale = 0f;
+        uiManager.showPauseMenu(false);
+        uiManager.showStatsUI(false);
+        uiManager.showEndMenu(true);
+        gameRunning = false;
+        gamePaused = false;
     }
 
     IEnumerator SpawnFood()
     {
-        while (gameRunning && foodSpawning)
+        // Don't check gameRunning here: PauseGame sets it false, which would end this
+        // loop for good. While paused, WaitForSeconds just waits (timeScale is 0), and
+        // EndGame/RestartGame stop this coroutine with StopAllCoroutines.
+        while (foodSpawning)
         {
             foodManager.SpawnFood();
             yield return new WaitForSeconds(foodSpawnInterval);

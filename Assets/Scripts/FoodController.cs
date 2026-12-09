@@ -6,6 +6,8 @@ public class FoodController : MonoBehaviour
     [Header("Food Settings")]
     [SerializeField] private float foodAmount = 10f;
 
+    [SerializeField] private ParticleSystem crumbsEffect;
+
     [Header("Food Hover")]
     [SerializeField] private float hoverAmplitude = 0.02f;
     [SerializeField] private float hoverSpeed = 1.5f;
@@ -19,9 +21,12 @@ public class FoodController : MonoBehaviour
     private bool eating;
     private bool foodFinished;
 
+    private ParticleSystem crumbs;
+
     private void Start()
     {
         poopController = FindObjectOfType<PoopMeterController>();
+        crumbs = Instantiate(crumbsEffect, transform.position, Quaternion.identity);
 
         if (poopController == null)
         {
@@ -84,6 +89,8 @@ public class FoodController : MonoBehaviour
         float amountEaten = Mathf.Min(amount, foodAmount);
 
         foodAmount -= amountEaten;
+        
+        crumbs.Play();
 
         // Add the actual food eaten to the poop meter.
         if (poopController != null)

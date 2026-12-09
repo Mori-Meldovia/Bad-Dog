@@ -100,9 +100,15 @@ public class DogController : MonoBehaviour
 
     // Footstep variables.
     private float footstepTimer;
+    
+    private Vector3 startingPosition;
+    private Quaternion startingRotation;
 
     private void Start()
     {
+        startingPosition = transform.position;
+        startingRotation = transform.rotation;
+        
         if (characterController == null)
         {
             characterController = GetComponent<CharacterController>();
@@ -753,5 +759,26 @@ public class DogController : MonoBehaviour
         }
 
         isPooping = false;
+    }
+
+    public void Restart()
+    {
+        // Stop anything the dog was in the middle of
+        StopEating();
+        if (poopRoutine != null)
+        {
+            StopCoroutine(poopRoutine);
+            poopRoutine = null;
+        }
+        isPooping = false;
+        isJumping = false;
+        currentSpeed = 0f;
+        verticalVelocity = 0f;
+
+        // A CharacterController keeps its own copy of the position and overwrites
+        // transform.position on its next Move(), so turn it off while teleporting
+        characterController.enabled = false;
+        transform.SetPositionAndRotation(startingPosition, startingRotation);
+        characterController.enabled = true;
     }
 }
