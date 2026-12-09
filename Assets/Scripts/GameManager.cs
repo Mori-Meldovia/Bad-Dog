@@ -42,8 +42,18 @@ public class GameManager : MonoBehaviour
     }
     public void StartGame()
     {
+        // Ignore extra Start clicks/submits while a round is already going,
+        // otherwise each one adds another timer loop
+        if (gameRunning || gamePaused)
+        {
+            return;
+        }
+
         gameRunning = true;
         Time.timeScale = 1f;
+        // Make sure no loops from a previous round are still alive
+        StopAllCoroutines();
+        uiManager.setTime(timeElapsed);
         StartCoroutine(SpawnFood());
         StartCoroutine(IncrementTime());
         uiManager.showStartMenu(false);
@@ -77,8 +87,12 @@ public class GameManager : MonoBehaviour
         gameRunning = false;
         gamePaused = false;
 
+        // Stop this round's timer and food loops so StartGame doesn't stack new ones on top
+        StopAllCoroutines();
         timeElapsed = 0;
-        uiManager.setScore(0);
+        uiManager.setTime(0);
+        // Resets the stored score too, not just the label
+        ScoreManager.Instance.resetScore();
         uiManager.setPoopMeter(0f);
 
         GameObject[] foods = GameObject.FindGameObjectsWithTag("Food");

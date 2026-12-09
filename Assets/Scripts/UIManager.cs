@@ -47,6 +47,12 @@ public class UIManager : MonoBehaviour
         showStartMenu(true);
 
         score.text = "Score: 0";
+
+        // Show the best score loaded from PlayerPrefs (ScoreManager.Awake has already run)
+        if (ScoreManager.Instance != null)
+        {
+            updateBestScore(ScoreManager.Instance.highScore);
+        }
     }
 
     // Hide the menu instead of deactivating its GameObject: re-enabling a

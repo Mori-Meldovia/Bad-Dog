@@ -15,9 +15,12 @@ public class ScoreManager : MonoBehaviour
 
     // Fires whenever the current score or high score changes
     public event Action<int, int> OnScoreChanged;
-    
+
     private UIManager uiManager;
-    
+
+    // True once this round's score has beaten the previous best
+    private bool newHighScoreThisRound;
+
     void Awake()
     {
         Instance = this;
@@ -33,31 +36,36 @@ public class ScoreManager : MonoBehaviour
         if (currentScore > highScore)
         {
             highScore = currentScore;
+            newHighScoreThisRound = true;
             uiManager.updateBestScore(highScore);
+            // Store it right away so it isn't lost if the round never "ends"
+            PlayerPrefs.SetInt(HighScoreKey, highScore);
         }
         OnScoreChanged?.Invoke(currentScore, highScore);
     }
-    
+
     // Call when owner catches dog
-    // Returns true if the player set a new high score
+    // Returns true if the player set a new high score this round
     public bool endRound()
     {
-        bool isNewHighScore = currentScore > highScore;
-        if (isNewHighScore)
-        {
-            highScore = currentScore;
-            uiManager.updateBestScore(highScore);
-            PlayerPrefs.SetInt(HighScoreKey, highScore);
-            PlayerPrefs.Save();
-        }
+        PlayerPrefs.Save();
         OnScoreChanged?.Invoke(currentScore, highScore);
-        return isNewHighScore;
+        return newHighScoreThisRound;
     }
-    
+
     // Call at the start of a new round, high score is kept
     public void resetScore()
     {
+        PlayerPrefs.Save();
         currentScore = 0;
+        newHighScoreThisRound = false;
+        uiManager.setScore(currentScore);
         OnScoreChanged?.Invoke(currentScore, highScore);
+    }
+
+    // Write to disk when the game closes (also when you stop Play mode in the Editor)
+    void OnApplicationQuit()
+    {
+        PlayerPrefs.Save();
     }
 }
