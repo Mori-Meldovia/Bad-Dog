@@ -47,6 +47,7 @@ public class GameManager : MonoBehaviour
     {
         pauseMenu.SetActive(true);
         gameRunning = false;
+        Time.timeScale = 0f;
     }
 
     public void ResumeGame()
@@ -54,13 +55,14 @@ public class GameManager : MonoBehaviour
         pauseMenu.SetActive(false);
         gameRunning = true;
         Debug.Log("Resume Pressed");
+        Time.timeScale = 1f;
     }
 
     IEnumerator SpawnFood()
     {
-        while  (gameRunning && foodSpawning)
+        while (gameRunning && foodSpawning)
         {
-            foodManager.SpawnFood(); 
+            foodManager.SpawnFood();
             yield return new WaitForSeconds(foodSpawnInterval);
         }
     }
