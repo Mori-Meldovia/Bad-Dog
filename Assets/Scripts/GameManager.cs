@@ -65,7 +65,6 @@ public class GameManager : MonoBehaviour
         gamePaused = true;
         uiManager.showPauseMenu(true);
         gameRunning = false;
-        // Freezes physics, animations, Time.deltaTime and WaitForSeconds
         Time.timeScale = 0f;
     }
 
@@ -76,6 +75,7 @@ public class GameManager : MonoBehaviour
         gameRunning = true;
         Time.timeScale = 1f;
         Debug.Log("Resume Pressed");
+        Time.timeScale = 1f;
     }
 
     public void RestartGame()
@@ -110,11 +110,9 @@ public class GameManager : MonoBehaviour
 
     IEnumerator SpawnFood()
     {
-        // WaitForSeconds stops counting while timeScale is 0, so these loops
-        // just wait out the pause instead of exiting
-        while (foodSpawning)
+        while (gameRunning && foodSpawning)
         {
-            foodManager.SpawnFood(); 
+            foodManager.SpawnFood();
             yield return new WaitForSeconds(foodSpawnInterval);
         }
     }

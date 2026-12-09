@@ -21,7 +21,7 @@ public class OwnerController : MonoBehaviour
     [SerializeField]
     private float currSpeed;
 
-    private float startSpeed = 0.8f;
+    private float startSpeed = 1.5f;
 
     private float maxSpeed = 10.0f;
 
@@ -124,11 +124,12 @@ public class OwnerController : MonoBehaviour
 
     private void UpdateSpeed()
     {
-        if (timeClock >= timeInterval && currSpeed <= maxSpeed)
+        if (timeClock >= timeInterval && currSpeed < maxSpeed)
         {
             timeClock = 0;
             currSpeed += speedIncrement;
             agent.speed = currSpeed;
+            Debug.Log("Current Speed: " + agent.speed);
         }
     }
 
