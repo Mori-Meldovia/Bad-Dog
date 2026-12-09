@@ -122,7 +122,7 @@ NavMeshSettings:
     preserveTilesOutsideBounds: 0
     debug:
       m_Flags: 0
-  m_NavMeshData: {fileID: 23800000, guid: ab2e92daad5868643a3d33d06e8ac812, type: 2}
+  m_NavMeshData: {fileID: 23800000, guid: 686ef2e10c87f4962b0a30073a6f0ab4, type: 2}
 --- !u!1 &7843435 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4100784831835059766, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -161,6 +161,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7623387784219491441, guid: 6585d76206a90a04294d942caa6ce0ed, type: 3}
+--- !u!65 &25106214
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 25106206}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.91704243, y: 7.383595, z: 0.91704243}
+  m_Center: {x: 0, y: 3.6917975, z: 0}
+--- !u!114 &25106215
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 25106206}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Lamp Post
+  points: 2
+  messages:
+  - So not lit!
+  - I don't see that light!
+  - I don't take this lightly!
 --- !u!1 &26879221 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436331858051324, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -363,6 +394,72 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &70671302
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 70671294}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.9, y: 0.9667063, z: 0.96}
+  m_Center: {x: -0.017428339, y: 0.48274052, z: -0.059845194}
+--- !u!114 &70671303
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 70671294}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
+--- !u!1 &93452728 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1079985043444892517, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
+  m_PrefabInstance: {fileID: 1079985043327898763}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &93452733
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 93452728}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 53.88439, y: 1.5, z: 27.182192}
+  m_Center: {x: 0, y: 0, z: 0.38568974}
+--- !u!114 &93452734
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 93452728}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Soccer Field
+  points: 2
+  messages:
+  - This will cause a turf war!
+  - You're on my turf!
 --- !u!1 &96172948 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332923242897, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -382,6 +479,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7623387784219491441, guid: 6585d76206a90a04294d942caa6ce0ed, type: 3}
+--- !u!65 &96172956
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 96172948}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.91704243, y: 7.383595, z: 0.91704243}
+  m_Center: {x: 0, y: 3.6917975, z: 0}
+--- !u!114 &96172957
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 96172948}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Lamp Post
+  points: 2
+  messages:
+  - So not lit!
+  - I don't see that light!
+  - I don't take this lightly!
 --- !u!1 &113792043 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332259282103, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -420,6 +548,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &134800400
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 134800392}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.88, y: 0.9667063, z: 1.18}
+  m_Center: {x: -0.017428342, y: 0.48274052, z: -0.05984521}
+--- !u!114 &134800401
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 134800392}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &158062012 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332851585734, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -439,6 +598,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &158062020
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 158062012}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.9, y: 0.9667063, z: 0.96}
+  m_Center: {x: -0.017428339, y: 0.48274052, z: -0.059845194}
+--- !u!114 &158062021
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 158062012}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &190065807 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332135109413, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -458,6 +648,24 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8092076868154972219, guid: d6783ebd8f4830b45b8143ca8dcd0a2e, type: 3}
+--- !u!114 &190065815
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 190065807}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &197067912 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436331956345236, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -496,6 +704,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &211574978
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 211574970}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.9, y: 0.9667063, z: 0.96}
+  m_Center: {x: -0.017428339, y: 0.48274052, z: -0.059845194}
+--- !u!114 &211574979
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 211574970}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &263775134 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436333360316632, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -534,6 +773,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &266293217
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 266293209}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.77, y: 0.9667063, z: 0.9}
+  m_Center: {x: -0.017428339, y: 0.48274052, z: -0.059845194}
+--- !u!114 &266293218
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 266293209}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &267112166
 GameObject:
   m_ObjectHideFlags: 0
@@ -796,6 +1066,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &345291182
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 345291174}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.77, y: 0.9667063, z: 0.9}
+  m_Center: {x: -0.017428339, y: 0.48274052, z: -0.059845194}
+--- !u!114 &345291183
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 345291174}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &351164146 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6328090624312985034, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -954,6 +1255,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7623387784219491441, guid: 6585d76206a90a04294d942caa6ce0ed, type: 3}
+--- !u!65 &593098200
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 593098192}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.91704243, y: 7.383595, z: 0.91704243}
+  m_Center: {x: 0, y: 3.6917975, z: 0}
+--- !u!114 &593098201
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 593098192}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Lamp Post
+  points: 2
+  messages:
+  - So not lit!
+  - I don't see that light!
+  - I don't take this lightly!
 --- !u!1 &602432874
 GameObject:
   m_ObjectHideFlags: 0
@@ -1021,6 +1353,42 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -1223118508731240724, guid: dc8927409cc1e95428e8dc71e6ee23f1, type: 3}
+--- !u!1 &603514992 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1079985042197498187, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
+  m_PrefabInstance: {fileID: 1079985043327898763}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &603514997
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 603514992}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Park object
+  points: 4
+  messages:
+  - That is not the goal!
+  - No one is cheering for you!
+  - Brown card!
+--- !u!65 &603514998
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 603514992}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 3.63, y: 2.0331674, z: 6.4}
+  m_Center: {x: 0.22, y: 1.0025043, z: 0.00000011920929}
 --- !u!4 &624971001 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7715431880268899702, guid: 80176899373707b48b143249df3af666, type: 3}
@@ -1064,6 +1432,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &672398578
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 672398570}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.9, y: 0.9667063, z: 0.96}
+  m_Center: {x: -0.017428339, y: 0.48274052, z: -0.059845194}
+--- !u!114 &672398579
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 672398570}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &674672298
 GameObject:
   m_ObjectHideFlags: 0
@@ -1173,6 +1572,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &717122045
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 717122037}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.77, y: 0.9667063, z: 0.9}
+  m_Center: {x: -0.017428339, y: 0.48274052, z: -0.059845194}
+--- !u!114 &717122046
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 717122037}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &723553323 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3731635997720778706, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1192,6 +1622,41 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -9036212327400925610, guid: f00e6a5afe9936f4a9ca79c78d20a9bd, type: 3}
+--- !u!1 &726786868 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1079985042912476047, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
+  m_PrefabInstance: {fileID: 1079985043327898763}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &726786873
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 726786868}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Basketball Court
+  points: 2
+  messages:
+  - This is not a game!
+  - Get away from those lines!
+--- !u!65 &726786874
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 726786868}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 39.357586, y: 1.5, z: 19.854086}
+  m_Center: {x: 0.0000009536743, y: 0, z: -0.0000038146973}
 --- !u!1 &727027852 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332505390409, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1249,6 +1714,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &742013557
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 742013549}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.9, y: 0.9667063, z: 0.96}
+  m_Center: {x: -0.017428339, y: 0.48274052, z: -0.059845194}
+--- !u!114 &742013558
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 742013549}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &790687876 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436331749445292, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1268,6 +1764,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &790687884
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 790687876}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.9, y: 0.9667063, z: 0.96}
+  m_Center: {x: -0.017428339, y: 0.48274052, z: -0.059845194}
+--- !u!114 &790687885
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 790687876}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &809115126 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332034692913, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1363,6 +1890,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7623387784219491441, guid: 6585d76206a90a04294d942caa6ce0ed, type: 3}
+--- !u!65 &897858035
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 897858027}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.91704243, y: 7.383595, z: 0.91704243}
+  m_Center: {x: 0, y: 3.6917975, z: 0}
+--- !u!114 &897858036
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 897858027}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Lamp Post
+  points: 2
+  messages:
+  - So not lit!
+  - I don't see that light!
+  - I don't take this lightly!
 --- !u!1 &902895299 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332518871237, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1420,6 +1978,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &977071087
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 977071079}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.88, y: 0.9667063, z: 1.18}
+  m_Center: {x: -0.01743025, y: 0.48274052, z: -0.0598433}
+--- !u!114 &977071088
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 977071079}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &978638887 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 895820140197353733, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1534,6 +2123,42 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8092076868154972219, guid: d6783ebd8f4830b45b8143ca8dcd0a2e, type: 3}
+--- !u!1 &1147957346 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 161436332475875422, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
+  m_PrefabInstance: {fileID: 1079985043327898763}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1147957350
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1147957346}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.72, y: 0.9667063, z: 0.87}
+  m_Center: {x: -0.017426435, y: 0.48274052, z: -0.059847116}
+--- !u!114 &1147957351
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1147957346}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &1148941182 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4424879614702534973, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1572,6 +2197,24 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8092076868154972219, guid: d6783ebd8f4830b45b8143ca8dcd0a2e, type: 3}
+--- !u!114 &1152627025
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1152627017}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &1155636037 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332620606456, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1782,6 +2425,73 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &1230102227
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1230102219}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.77, y: 0.9667063, z: 0.9}
+  m_Center: {x: -0.017428339, y: 0.48274052, z: -0.059845194}
+--- !u!114 &1230102228
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1230102219}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
+--- !u!1 &1247075449 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1079985043349599909, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
+  m_PrefabInstance: {fileID: 1079985043327898763}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1247075454
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1247075449}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 2.721238, y: 3.8597536, z: 1.8016231}
+  m_Center: {x: 1.1555789, y: 1.9298768, z: 0.038324513}
+--- !u!114 &1247075455
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1247075449}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Basketball Basket
+  points: 4
+  messages:
+  - That was not a slam dunk!
+  - You dropped the ball!
+  - You're a basket case!
 --- !u!1 &1248760696
 GameObject:
   m_ObjectHideFlags: 0
@@ -1847,6 +2557,42 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -3165834369154522572, guid: 4f500abc50f1c194ca9d5da52c0afe4e, type: 3}
+--- !u!1 &1280226699 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1079985044198688344, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
+  m_PrefabInstance: {fileID: 1079985043327898763}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1280226704
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1280226699}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Park object
+  points: 4
+  messages:
+  - That is not the goal!
+  - No one is cheering for you!
+  - Brown card!
+--- !u!65 &1280226705
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1280226699}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 3.63, y: 2.0331674, z: 6.4}
+  m_Center: {x: -0.39, y: 1.0025043, z: 0.00000011920929}
 --- !u!1 &1287262114 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436331960126248, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1866,6 +2612,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7623387784219491441, guid: 6585d76206a90a04294d942caa6ce0ed, type: 3}
+--- !u!65 &1287262122
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1287262114}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.91704243, y: 7.383595, z: 0.91704243}
+  m_Center: {x: 0, y: 3.6917975, z: 0}
+--- !u!114 &1287262123
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1287262114}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Lamp Post
+  points: 2
+  messages:
+  - So not lit!
+  - I don't see that light!
+  - I don't take this lightly!
 --- !u!1 &1299187567 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332970000548, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -1885,6 +2662,24 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8092076868154972219, guid: d6783ebd8f4830b45b8143ca8dcd0a2e, type: 3}
+--- !u!114 &1299187575
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1299187567}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &1327273104
 GameObject:
   m_ObjectHideFlags: 0
@@ -1961,6 +2756,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &1340658764
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1340658756}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.88, y: 0.9667063, z: 1.18}
+  m_Center: {x: -0.017429296, y: 0.48274052, z: -0.05984521}
+--- !u!114 &1340658765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1340658756}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &1348354406 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436331665317710, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2018,6 +2844,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &1400846698
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1400846690}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.9, y: 0.9667063, z: 0.96}
+  m_Center: {x: -0.017428339, y: 0.48274052, z: -0.059845194}
+--- !u!114 &1400846699
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1400846690}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &1412597636 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436333307768119, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2092,6 +2949,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &1437876517
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1437876509}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.77, y: 0.9667063, z: 0.9}
+  m_Center: {x: -0.017428339, y: 0.48274052, z: -0.059845194}
+--- !u!114 &1437876518
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1437876509}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &1445551788 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332324337293, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2187,6 +3075,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &1526648580
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1526648572}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.9, y: 0.9667063, z: 0.96}
+  m_Center: {x: -0.017428339, y: 0.48274052, z: -0.059845194}
+--- !u!114 &1526648581
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1526648572}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &1552040829 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6064619947654713217, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2263,6 +3182,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7623387784219491441, guid: 6585d76206a90a04294d942caa6ce0ed, type: 3}
+--- !u!65 &1652441212
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1652441204}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.91704243, y: 7.383595, z: 0.91704243}
+  m_Center: {x: 0, y: 3.6917975, z: 0}
+--- !u!114 &1652441213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1652441204}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Lamp Post
+  points: 2
+  messages:
+  - So not lit!
+  - I don't see that light!
+  - I don't take this lightly!
 --- !u!1 &1668642320 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436333436703350, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2282,6 +3232,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7623387784219491441, guid: 6585d76206a90a04294d942caa6ce0ed, type: 3}
+--- !u!65 &1668642328
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1668642320}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.91704243, y: 7.383595, z: 0.91704243}
+  m_Center: {x: 0, y: 3.6917975, z: 0}
+--- !u!114 &1668642329
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1668642320}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Lamp Post
+  points: 2
+  messages:
+  - So not lit!
+  - I don't see that light!
+  - I don't take this lightly!
 --- !u!1 &1672744925 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 650883930529574794, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2338,6 +3319,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &1715427323
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1715427315}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.77, y: 0.9667063, z: 0.9}
+  m_Center: {x: -0.017428339, y: 0.48274052, z: -0.059845194}
+--- !u!114 &1715427324
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1715427315}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &1719500738
 GameObject:
   m_ObjectHideFlags: 0
@@ -2473,6 +3485,42 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 641853694255187139, guid: 148a66f05139d0a438582879e6153664, type: 3}
+--- !u!1 &1838963249 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1079985042579302850, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
+  m_PrefabInstance: {fileID: 1079985043327898763}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1838963254
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1838963249}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 2.721238, y: 3.8597536, z: 1.8016231}
+  m_Center: {x: -1.155575, y: 1.9298768, z: 0.038324513}
+--- !u!114 &1838963255
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1838963249}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Basketball Basket
+  points: 4
+  messages:
+  - That was not a slam dunk!
+  - You dropped the ball!
+  - You're a basket case!
 --- !u!1 &1843697044 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332178877588, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2492,6 +3540,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7623387784219491441, guid: 6585d76206a90a04294d942caa6ce0ed, type: 3}
+--- !u!65 &1843697052
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1843697044}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.91704243, y: 7.383595, z: 0.91704243}
+  m_Center: {x: 0, y: 3.6917975, z: 0}
+--- !u!114 &1843697053
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1843697044}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Lamp Post
+  points: 2
+  messages:
+  - So not lit!
+  - I don't see that light!
+  - I don't take this lightly!
 --- !u!1 &1850194692 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5521648363441581333, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2646,6 +3725,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &1935777499
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1935777491}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.9, y: 0.9667063, z: 0.96}
+  m_Center: {x: -0.017428339, y: 0.48274052, z: -0.059845194}
+--- !u!114 &1935777500
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1935777491}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &1944986336
 GameObject:
   m_ObjectHideFlags: 0
@@ -2886,6 +3996,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7623387784219491441, guid: 6585d76206a90a04294d942caa6ce0ed, type: 3}
+--- !u!65 &1984886931
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1984886923}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.91704243, y: 7.383595, z: 0.91704243}
+  m_Center: {x: 0, y: 3.6917975, z: 0}
+--- !u!114 &1984886932
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1984886923}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Lamp Post
+  points: 2
+  messages:
+  - So not lit!
+  - I don't see that light!
+  - I don't take this lightly!
 --- !u!1 &1995711062 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1006419533793646307, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -2924,6 +4065,42 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -8092076868154972219, guid: d6783ebd8f4830b45b8143ca8dcd0a2e, type: 3}
+--- !u!1 &2011237806 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 161436332049989959, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
+  m_PrefabInstance: {fileID: 1079985043327898763}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &2011237810
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2011237806}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.72, y: 0.9667063, z: 0.87}
+  m_Center: {x: -0.017429296, y: 0.48274052, z: -0.059847116}
+--- !u!114 &2011237811
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2011237806}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!218 &2025908127 stripped
 Terrain:
   m_CorrespondingSourceObject: {fileID: 1079985042702883643, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3065,6 +4242,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7623387784219491441, guid: 6585d76206a90a04294d942caa6ce0ed, type: 3}
+--- !u!65 &2063805805
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2063805797}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.91704243, y: 7.383595, z: 0.91704243}
+  m_Center: {x: 0, y: 3.6917975, z: 0}
+--- !u!114 &2063805806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2063805797}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Lamp Post
+  points: 2
+  messages:
+  - So not lit!
+  - I don't see that light!
+  - I don't take this lightly!
 --- !u!1 &2075704962 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436332777859612, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3084,6 +4292,42 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -1223118508731240724, guid: dc8927409cc1e95428e8dc71e6ee23f1, type: 3}
+--- !u!1 &2100787081 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 161436331723138441, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
+  m_PrefabInstance: {fileID: 1079985043327898763}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &2100787085
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2100787081}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.72, y: 0.9667063, z: 0.87}
+  m_Center: {x: -0.017427865, y: 0.48274052, z: -0.059847116}
+--- !u!114 &2100787086
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2100787081}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1 &2106131900 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436333038332266, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3103,6 +4347,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7623387784219491441, guid: 6585d76206a90a04294d942caa6ce0ed, type: 3}
+--- !u!65 &2106131908
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2106131900}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.91704243, y: 7.383595, z: 0.91704243}
+  m_Center: {x: 0, y: 3.6917975, z: 0}
+--- !u!114 &2106131909
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2106131900}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Lamp Post
+  points: 2
+  messages:
+  - So not lit!
+  - I don't see that light!
+  - I don't take this lightly!
 --- !u!1 &2130733746 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436333347426694, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3141,6 +4416,37 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -7692785568082542904, guid: d5361007ea23c5a4aa01be8cb3effce3, type: 3}
+--- !u!65 &2141902568
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2141902560}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 1.77, y: 0.9667063, z: 0.9}
+  m_Center: {x: -0.017428339, y: 0.48274052, z: -0.059845194}
+--- !u!114 &2141902569
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2141902560}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4148f7e9f384090952d40c6a3adcba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: Bench
+  points: 3
+  messages:
+  - Son of a bench!
+  - Sit, dog, sit!
+  - This is the edge of my seat!
 --- !u!1001 &1079985043327898763
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3154,7 +4460,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436331653999588, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436331659747292, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3162,7 +4468,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436331659747292, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436331665317710, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3170,7 +4476,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436331665317710, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436331723138441, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3178,7 +4484,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436331723138441, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436331727433714, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3186,7 +4492,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436331727433714, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436331749445292, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3194,7 +4500,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436331749445292, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436331797035886, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3202,7 +4508,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436331797035886, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436331817001076, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3210,7 +4516,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436331817001076, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436331843843137, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3218,7 +4524,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436331843843137, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436331858051324, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3226,7 +4532,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436331858051324, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436331912268020, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3234,7 +4540,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436331912268020, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436331922188679, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3242,7 +4548,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436331922188679, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436331956345236, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3250,7 +4556,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436331956345236, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436331960126248, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3258,7 +4564,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436331960126248, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436331968605225, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3266,7 +4572,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436331968605225, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436331978664765, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3274,7 +4580,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436331978664765, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436331980238154, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3282,7 +4588,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436331980238154, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332009586096, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3290,7 +4596,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332009586096, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332012459920, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3298,7 +4604,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332012459920, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332034692913, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3306,7 +4612,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332034692913, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332038330495, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3314,7 +4620,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332038330495, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332040102151, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3322,7 +4628,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332040102151, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332049989959, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3330,7 +4636,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332049989959, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332072130969, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3338,7 +4644,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332072130969, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332073870165, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3346,7 +4652,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332073870165, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332083997262, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3354,7 +4660,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332083997262, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332111832958, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3362,7 +4668,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332111832958, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332135109413, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3370,7 +4676,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332135109413, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332144918793, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3378,7 +4684,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332144918793, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332156647968, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3386,7 +4692,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332156647968, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332167271242, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3394,7 +4700,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332167271242, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332173134869, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3402,7 +4708,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332173134869, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332178877588, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3410,7 +4716,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332178877588, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332247085544, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3418,7 +4724,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332247085544, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332259282103, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3426,7 +4732,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332259282103, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332324337293, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3434,7 +4740,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332324337293, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332324586829, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3442,7 +4748,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332324586829, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332413770999, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3450,7 +4756,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332413770999, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332436040860, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3458,7 +4764,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332436040860, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332451452992, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3466,7 +4772,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332451452992, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332475875422, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3474,7 +4780,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332475875422, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332482058563, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3482,7 +4788,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332482058563, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332505390409, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3490,7 +4796,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332505390409, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332515021926, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3498,7 +4804,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332515021926, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332518871237, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3506,7 +4812,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332518871237, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332544680481, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3514,7 +4820,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332544680481, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332617340165, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3522,7 +4828,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332617340165, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332620606456, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3530,7 +4836,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332620606456, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332662202257, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3538,7 +4844,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332662202257, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332675608745, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3546,7 +4852,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332675608745, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332704423438, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3554,7 +4860,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332704423438, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332741927150, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3562,7 +4868,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332741927150, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332777859612, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3570,7 +4876,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332777859612, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332787231615, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3578,7 +4884,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332787231615, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332803873444, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3586,7 +4892,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332803873444, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332821789375, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3594,7 +4900,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332821789375, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332850369779, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3602,7 +4908,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332850369779, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332851585734, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3610,7 +4916,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332851585734, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332880063044, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3618,7 +4924,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332880063044, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332885828128, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3626,7 +4932,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332885828128, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332923242897, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3634,7 +4940,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332923242897, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436332970000548, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3642,7 +4948,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436332970000548, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333038332266, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3650,7 +4956,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333038332266, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333116670166, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3658,7 +4964,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333116670166, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333154277759, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3666,7 +4972,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333154277759, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333237143322, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3674,7 +4980,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333237143322, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333307768119, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3682,7 +4988,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333307768119, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333347426694, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3690,7 +4996,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333347426694, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333356981025, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3698,7 +5004,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333356981025, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333360316632, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3706,7 +5012,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333360316632, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333369340968, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3714,7 +5020,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333369340968, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333376402231, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3722,7 +5028,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333376402231, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333407893963, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3730,7 +5036,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333407893963, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333436703350, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3738,7 +5044,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333436703350, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333441302581, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3746,7 +5052,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333441302581, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333446500166, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3754,7 +5060,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333446500166, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333507113837, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3762,7 +5068,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333507113837, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333520097569, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3770,7 +5076,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333520097569, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333592963448, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3778,7 +5084,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333592963448, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333604924091, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3786,7 +5092,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333604924091, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333673076139, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3794,7 +5100,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333673076139, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 161436333766334483, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3802,7 +5108,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 161436333766334483, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 357863067043553972, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3810,7 +5116,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 357863067043553972, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 650883929109230292, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3818,7 +5124,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 650883929109230292, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 650883930529574794, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3826,7 +5132,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 650883930529574794, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 895820138781328475, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3834,7 +5140,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 895820138781328475, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 895820140197353733, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3842,7 +5148,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 895820140197353733, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 941680676405040207, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3850,7 +5156,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 941680676405040207, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1006419533793646307, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3858,7 +5164,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1006419533793646307, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1079985042197498187, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3866,7 +5172,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1079985042197498187, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1079985042364187433, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3874,7 +5180,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1079985042364187433, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1079985042579302850, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3882,7 +5188,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1079985042579302850, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1079985042702883621, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3890,7 +5196,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1079985042702883621, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1079985042854272499, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3898,7 +5204,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1079985042854272499, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1079985042912476047, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3906,7 +5212,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1079985042912476047, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043292608364, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3914,7 +5220,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043292608364, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043349599909, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3922,7 +5228,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043349599909, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043406058623, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3930,7 +5236,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043406058623, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043444892517, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3938,7 +5244,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043444892517, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043552496376, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3946,7 +5252,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043552496376, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043624256315, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3954,7 +5260,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043624256315, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043753246863, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3962,7 +5268,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043753246863, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043842976003, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3970,7 +5276,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043842976003, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043859738413, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3978,7 +5284,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043859738413, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043972551303, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3986,7 +5292,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1079985043972551303, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1079985044170398646, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -3994,7 +5300,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1079985044170398646, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1079985044198688344, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4002,7 +5308,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1079985044198688344, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1700253822174827895, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4010,7 +5316,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1700253822174827895, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 1700253822346049172, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4018,7 +5324,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1700253822346049172, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3480803371139611566, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4026,7 +5332,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3480803371139611566, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3731635997720778706, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4034,7 +5340,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3731635997720778706, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 4100784831835059766, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4042,7 +5348,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4100784831835059766, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 4100784832332830165, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4050,7 +5356,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4100784832332830165, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 4243364576048561486, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4058,7 +5364,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4243364576048561486, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 4424879614702534973, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4066,7 +5372,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4424879614702534973, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 4441384981100892613, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4074,7 +5380,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4441384981100892613, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 4543893297795972552, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_RootOrder
@@ -4130,7 +5436,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5001698318298236846, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 5434408323839064568, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4138,7 +5444,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5434408323839064568, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 5521648363441581333, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4146,7 +5452,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5521648363441581333, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 6064619947654713217, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4154,7 +5460,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6064619947654713217, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 6328090624312985034, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4162,7 +5468,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6328090624312985034, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 6328090624552822313, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4170,7 +5476,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6328090624552822313, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 7408424574050827329, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4178,7 +5484,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7408424574050827329, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 7721443073237891557, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4186,7 +5492,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7721443073237891557, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 8770181915536547530, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4194,7 +5500,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8770181915536547530, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 9000483773887365458, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
@@ -4202,7 +5508,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9000483773887365458, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 0
+      value: 8
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
