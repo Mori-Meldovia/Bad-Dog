@@ -30,6 +30,11 @@ public class ScoreManager : MonoBehaviour
     {
         currentScore += amount;
         uiManager.setScore(currentScore);
+        if (currentScore > highScore)
+        {
+            highScore = currentScore;
+            uiManager.updateBestScore(highScore);
+        }
         OnScoreChanged?.Invoke(currentScore, highScore);
     }
     
@@ -41,6 +46,7 @@ public class ScoreManager : MonoBehaviour
         if (isNewHighScore)
         {
             highScore = currentScore;
+            uiManager.updateBestScore(highScore);
             PlayerPrefs.SetInt(HighScoreKey, highScore);
             PlayerPrefs.Save();
         }
