@@ -24,6 +24,10 @@ public class OwnerController : MonoBehaviour
     [SerializeField]
     private float currSpeed;
 
+    private Vector3 startingPosition;
+    private Quaternion startingRotation;
+    private float startingAgentSpeed;
+
     private float startSpeed = 1.5f;
 
     private float maxSpeed = 10.0f;
@@ -53,6 +57,9 @@ public class OwnerController : MonoBehaviour
         timeClock = 0.0f;
         trackDogTimer = 0.0f;
         isOnPoop = false;
+        startingPosition = transform.position;
+        startingRotation = transform.rotation;
+        startingAgentSpeed = agent.speed;
     }
 
     // Update is called once per frame
@@ -72,6 +79,29 @@ public class OwnerController : MonoBehaviour
 
         UpdateAnimator(playerSpeed);
         UpdateSpeed();
+    }
+
+    public void Restart()
+    {
+        // Cancel a poop stumble in progress
+        StopAllCoroutines();
+        isOnPoop = false;
+        ownerAnimator.SetBool("isOnPoop", false);
+        ownerAnimator.SetBool("isNearPlayer", false);
+        ownerAnimator.SetBool("isMoving", false);
+
+        // Back to round-one speed
+        currSpeed = startSpeed;
+        agent.speed = startingAgentSpeed;
+        timeClock = 0f;
+        trackDogTimer = 0f;
+
+        // A NavMeshAgent drives the transform itself and snaps it back to its own
+        // position, so setting transform.position does nothing. Warp moves the agent.
+        agent.ResetPath();
+        agent.Warp(startingPosition);
+        transform.rotation = startingRotation;
+        agent.isStopped = false;
     }
 
     public IEnumerator activatePoopAnimation(GameObject poopObject)
@@ -156,11 +186,24 @@ public class OwnerController : MonoBehaviour
 
     }
 
+    // Called by an Animation Event on the swipe clip (relayed through
+    // OwnerHelperAnimationReceiver, which sits on the same object as the Animator)
     public void OnSwipeAnimationFinished()
     {
-        if (uiManager != null)
+        // Only count the hit if the dog is still in range, so dodging the swipe works
+        if (isOnPoop || getPlayerProximity() > swipeDistance)
         {
-            uiManager.ShowEndScreen();
+            return;
+        }
+
+        GameObject gameManagerObject = GameObject.FindGameObjectWithTag("GameManager");
+        if (gameManagerObject != null)
+        {
+            gameManagerObject.GetComponent<GameManager>().EndGame();
+        }
+        else
+        {
+            Debug.LogWarning("Owner swiped the dog but no GameManager was found!");
         }
     }
 }

@@ -11,6 +11,7 @@ TagManager:
   - FoodManager
   - PauseMenu
   - GameManager
+  - Owner
   layers:
   - Default
   - TransparentFX
