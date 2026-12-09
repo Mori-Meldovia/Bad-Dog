@@ -65,7 +65,6 @@ public class OwnerController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-
         timeClock += Time.deltaTime;
         trackDogTimer += Time.deltaTime;
 
@@ -193,6 +192,7 @@ public class OwnerController : MonoBehaviour
         // Only count the hit if the dog is still in range, so dodging the swipe works
         if (isOnPoop || getPlayerProximity() > swipeDistance)
         {
+            agent.isStopped = false;
             return;
         }
 
