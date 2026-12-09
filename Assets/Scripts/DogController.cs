@@ -146,6 +146,12 @@ public class DogController : MonoBehaviour
 
     private void Update()
     {
+        // Ignore controls while the game is paused
+        if (Time.timeScale == 0f)
+        {
+            return;
+        }
+
         HandleMovement();
         DetectFood();
         HandlePooping();

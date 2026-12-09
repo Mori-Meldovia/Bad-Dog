@@ -67,6 +67,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Chips
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: dc167779ee7cb1d49982aa413c21693e, type: 3}
+      propertyPath: m_TagString
+      value: Food
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: dc167779ee7cb1d49982aa413c21693e, type: 3}
 --- !u!1 &4698790389319236130 stripped

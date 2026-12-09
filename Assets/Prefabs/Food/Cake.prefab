@@ -67,6 +67,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cake
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a7bc9bf66f9e8f84f9ad1b94cdc8a316, type: 3}
+      propertyPath: m_TagString
+      value: Food
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a7bc9bf66f9e8f84f9ad1b94cdc8a316, type: 3}
 --- !u!1 &6270551464480110140 stripped
@@ -74,6 +78,20 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a7bc9bf66f9e8f84f9ad1b94cdc8a316, type: 3}
   m_PrefabInstance: {fileID: 6612428313856658285}
   m_PrefabAsset: {fileID: 0}
+--- !u!64 &2103947155
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6270551464480110140}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_Enabled: 1
+  serializedVersion: 4
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4419196552423034584, guid: a7bc9bf66f9e8f84f9ad1b94cdc8a316, type: 3}
 --- !u!114 &-2566192674022601003
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -90,17 +108,3 @@ MonoBehaviour:
   hoverAmplitude: 0.02
   hoverSpeed: 1.5
   rotateSpeed: 0.04
---- !u!64 &2103947155
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6270551464480110140}
-  m_Material: {fileID: 0}
-  m_IsTrigger: 0
-  m_Enabled: 1
-  serializedVersion: 4
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4419196552423034584, guid: a7bc9bf66f9e8f84f9ad1b94cdc8a316, type: 3}

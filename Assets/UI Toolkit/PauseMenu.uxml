@@ -5,7 +5,7 @@
         </ui:VisualElement>
         <ui:VisualElement name="ButtonsContainer" style="height: 70%; width: 100%; align-items: center;">
             <ui:Button text="Resume Game" display-tooltip-when-elided="true" name="Resume" style="width: 40%; height: 15%; font-size: 50px;" />
-            <ui:Button text="Main Menu" display-tooltip-when-elided="true" name="Menu" style="width: 40%; height: 15%; font-size: 50px;" />
+            <ui:Button text="Restart" display-tooltip-when-elided="true" name="Restart" style="width: 40%; height: 15%; font-size: 50px;" />
             <ui:Button text="Settings" display-tooltip-when-elided="true" name="Settings" style="width: 40%; height: 15%; font-size: 50px;" />
         </ui:VisualElement>
     </ui:VisualElement>
