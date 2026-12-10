@@ -49,13 +49,12 @@ public class PoopScorer : MonoBehaviour
         if (isGolden)
         {
             points *= goldenMultiplier;
-            message = "GOLDEN! " + message;
         }
 
         ScoreManager.Instance.addPoints(points);
         if (messagePopup != null && message != null)
         {
-            messagePopup.show(message);
+            messagePopup.show(message, isGolden);
         }
         Debug.Log("Poop scored: " + points + " near " + (best != null ? best.DisplayName : "grass"));
     }

@@ -271,6 +271,54 @@ MonoBehaviour:
   messages:
   - Get off the table!
   - People eat there!
+--- !u!1 &34398211
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 34398212}
+  - component: {fileID: 34398213}
+  m_Layer: 5
+  m_Name: MessagePopup
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &34398212
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 34398211}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 1.0916328, y: -6.1843376, z: 2.7637882}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1417307893}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &34398213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 34398211}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b47ca59765f8f4c09a9ca740c862808c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  uiDocument: {fileID: 602432875}
+  labelName: message-label
+  showTime: 2
+  fadeTime: 0.5
 --- !u!1 &40723972
 GameObject:
   m_ObjectHideFlags: 0
@@ -1004,7 +1052,7 @@ MonoBehaviour:
   - That's one way to mark your territory.
   - The grass will recover. Probably.
   goldenMultiplier: 2
-  messagePopup: {fileID: 0}
+  messagePopup: {fileID: 34398213}
   testPoopPoint: {fileID: 0}
 --- !u!1 &273592053 stripped
 GameObject:
@@ -1754,7 +1802,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1417307893}
-  m_RootOrder: 0
+  m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &602739871 stripped
 GameObject:
@@ -1991,7 +2039,7 @@ MonoBehaviour:
     ModeOverride: 0
     LensShift: {x: 0, y: 0}
     GateFit: 2
-    m_SensorSize: {x: 2.1576705, y: 1}
+    m_SensorSize: {x: 1.7777778, y: 1}
   m_Transitions:
     m_BlendHint: 0
     m_InheritPosition: 0
@@ -3288,7 +3336,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1417307893}
-  m_RootOrder: 2
+  m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1186490868
 MonoBehaviour:
@@ -3551,8 +3599,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   foodSpawnInterval: 1
-  maxFoodSpawned: 0
-  initialFoodAmount: 0
+  maxFoodSpawned: 50
+  initialFoodAmount: 30
   timeElapsed: 0
   gameRunning: 0
   gamePaused: 0
@@ -4196,6 +4244,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 34398212}
   - {fileID: 602432876}
   - {fileID: 1944986337}
   - {fileID: 1186490867}
@@ -5144,7 +5193,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1417307893}
-  m_RootOrder: 3
+  m_RootOrder: 4
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1871551026 stripped
 GameObject:
@@ -5389,7 +5438,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1417307893}
-  m_RootOrder: 1
+  m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1944986338
 MonoBehaviour:
@@ -5596,6 +5645,10 @@ PrefabInstance:
     - target: {fileID: 7715431879832912716, guid: 80176899373707b48b143249df3af666, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7715431879832912718, guid: 80176899373707b48b143249df3af666, type: 3}
+      propertyPath: goldenPoopChance
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 7715431879832912718, guid: 80176899373707b48b143249df3af666, type: 3}
       propertyPath: goldenPoopPrefab
@@ -5859,7 +5912,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1417307893}
-  m_RootOrder: 4
+  m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &2026617308
 MonoBehaviour:

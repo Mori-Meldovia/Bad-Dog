@@ -15,17 +15,17 @@ public class MessagePopup : MonoBehaviour
     private Label _label;
     private Coroutine _routine;
     
-    public void show(string message)
+    public void show(string message, bool golden = false)
     {
         // A new message replaces the old one instead of stacking
         if (_routine != null)
         {
             StopCoroutine(_routine);
         }
-        _routine = StartCoroutine(ShowRoutine(message));
+        _routine = StartCoroutine(ShowRoutine(message, golden));
     }
 
-    IEnumerator ShowRoutine(string message)
+    IEnumerator ShowRoutine(string message, bool golden)
     {
         Label label = GetLabel();
         if (label == null)
@@ -34,6 +34,10 @@ public class MessagePopup : MonoBehaviour
             _routine = null;
             yield break;
         }
+
+        label.style.backgroundColor = golden
+            ? new Color(1f, 0.82f, 0.2f, 0.95f)
+            : new Color(1f, 1f, 1f, 0.75f);
 
         label.text = message;
         label.style.opacity = 1f;
@@ -64,18 +68,35 @@ public class MessagePopup : MonoBehaviour
             _label = root.Q<Label>(labelName);
             if (_label == null)
             {
+                // Full-width row used only to center the label, so the label fits its text
+                VisualElement holder = new VisualElement();
+                holder.pickingMode = PickingMode.Ignore;
+                holder.style.position = Position.Absolute;
+                holder.style.left = 0;
+                holder.style.right = 0;
+                holder.style.bottom = new Length(8, LengthUnit.Percent);
+                holder.style.flexDirection = FlexDirection.Row;
+                holder.style.justifyContent = Justify.Center;
+                root.Add(holder);
+
                 _label = new Label();
                 _label.name = labelName;
                 _label.pickingMode = PickingMode.Ignore;
-                _label.style.position = Position.Absolute;
-                _label.style.left = 0;
-                _label.style.right = 0;
-                _label.style.top = new Length(15, LengthUnit.Percent);
                 _label.style.unityTextAlign = TextAnchor.MiddleCenter;
                 _label.style.fontSize = 32;
-                _label.style.color = Color.white;
+                _label.style.color = Color.black;
+                _label.style.backgroundColor = new Color(1f, 1f, 1f, 0.75f);
+                _label.style.paddingTop = 6;
+                _label.style.paddingBottom = 6;
+                _label.style.paddingLeft = 16;
+                _label.style.paddingRight = 16;
+                _label.style.borderTopLeftRadius = 12;
+                _label.style.borderTopRightRadius = 12;
+                _label.style.borderBottomLeftRadius = 12;
+                _label.style.borderBottomRightRadius = 12;
+                _label.style.maxWidth = new Length(80, LengthUnit.Percent);
                 _label.style.opacity = 0f;
-                root.Add(_label);
+                holder.Add(_label);
             }
         }
         return _label;
