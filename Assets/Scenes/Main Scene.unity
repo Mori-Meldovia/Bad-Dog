@@ -319,6 +319,7 @@ MonoBehaviour:
   labelName: message-label
   showTime: 2
   fadeTime: 0.5
+  font: {fileID: 12800000, guid: 74ee1d59c674f364096da1a31c45cac3, type: 3}
 --- !u!1 &40723972
 GameObject:
   m_ObjectHideFlags: 0
@@ -7014,6 +7015,14 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 8
       objectReference: {fileID: 0}
+    - target: {fileID: 1079985042197498191, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1079985042197498191, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.3
+      objectReference: {fileID: 0}
     - target: {fileID: 1079985042364187433, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer
       value: 3
@@ -7149,6 +7158,14 @@ PrefabInstance:
     - target: {fileID: 1079985044198688344, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1079985044198688348, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 55.94
+      objectReference: {fileID: 0}
+    - target: {fileID: 1079985044198688348, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.3
       objectReference: {fileID: 0}
     - target: {fileID: 1700253822174827895, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
       propertyPath: m_Layer

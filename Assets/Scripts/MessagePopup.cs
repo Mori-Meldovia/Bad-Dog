@@ -12,6 +12,8 @@ public class MessagePopup : MonoBehaviour
     [SerializeField] private float showTime = 2.0f;
     [SerializeField] private float fadeTime = 0.5f;
 
+    [SerializeField] private Font font;
+    
     private Label _label;
     private Coroutine _routine;
     
@@ -84,6 +86,10 @@ public class MessagePopup : MonoBehaviour
                 _label.pickingMode = PickingMode.Ignore;
                 _label.style.unityTextAlign = TextAnchor.MiddleCenter;
                 _label.style.fontSize = 32;
+                if (font != null)
+                {
+                    _label.style.unityFontDefinition = FontDefinition.FromFont(font);
+                }
                 _label.style.color = Color.black;
                 _label.style.backgroundColor = new Color(1f, 1f, 1f, 0.75f);
                 _label.style.paddingTop = 6;
