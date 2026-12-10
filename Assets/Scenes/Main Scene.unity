@@ -1054,6 +1054,10 @@ MonoBehaviour:
   goldenMultiplier: 2
   messagePopup: {fileID: 34398213}
   testPoopPoint: {fileID: 0}
+  audioSource: {fileID: 0}
+  scoreSound: {fileID: 0}
+  goldenSound: {fileID: 0}
+  soundVolume: 1
 --- !u!1 &273592053 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 161436331922188679, guid: 9c5deb884ee3bdc4894f2cb6aeeb8e6a, type: 3}
@@ -3599,7 +3603,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   foodSpawnInterval: 1
-  maxFoodSpawned: 50
+  maxFoodSpawned: 20
   initialFoodAmount: 30
   timeElapsed: 0
   gameRunning: 0
