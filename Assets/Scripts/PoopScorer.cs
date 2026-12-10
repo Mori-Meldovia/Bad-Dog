@@ -25,6 +25,12 @@ public class PoopScorer : MonoBehaviour
     [Header("Testing (Context menu: Test Score)")]
     [SerializeField] private Transform testPoopPoint;
     
+    [Header("Audio")]
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip scoreSound;
+    [SerializeField] private AudioClip goldenSound;
+    [SerializeField, Range(0f, 1f)] private float soundVolume = 1f;
+    
     public void scorePoop(Vector3 poopPosition, bool isGolden)
     {
         // Find every scoring object near the poop and keep the most disruptive one
@@ -52,6 +58,12 @@ public class PoopScorer : MonoBehaviour
         }
 
         ScoreManager.Instance.addPoints(points);
+        AudioClip clip = (isGolden && goldenSound != null) ? goldenSound : scoreSound;
+        if (audioSource != null && clip != null)
+        {
+            audioSource.PlayOneShot(clip, soundVolume);
+        }
+        
         if (messagePopup != null && message != null)
         {
             messagePopup.show(message, isGolden);
